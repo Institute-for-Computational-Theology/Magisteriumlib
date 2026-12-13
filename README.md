@@ -1,2 +1,2 @@
 # Magisteriumlib
-A formal ontology of the Magisterium in Lean4
+A formal ontology of the Magisterium in LEAN4
