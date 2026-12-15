@@ -1,0 +1,123 @@
+{
+ "_notice": "EXPERIMENTAL – AI generated, provided as-is, no warranty. DRAFT – NOT REVIEWED. Alignment of source passages to Lean declarations, chosen by the AI (Claude Opus 5.5) from the names, docstrings and citations in the code; in need of human review. Specified by:  Institute for Computational Theology. Copyright © 2026 Institute for Computational Theology. SPDX-License-Identifier: Apache-2.0. Distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND.",
+ "id": "RomanCatechism_PartIII_Ch00",
+ "group": "Catechism of the Council of Trent, Part III: the Decalogue",
+ "short": "III: Decalogue",
+ "title": "Catechism of the Council of Trent, Part III: The Decalogue",
+ "codeLabel": "the Catechism's Decalogue module, Magisteriumlib 0.75.0, with the Prima Secundae and Secunda Secundae, which formalize the moral content of the commandments",
+ "sourceLabel": "The Catechism of the Council of Trent, translated by J. Donovan (New York, Catholic Publication Society), public domain",
+ "sourceNote": "",
+ "onlineText": "https://archive.org/details/cu31924029395799",
+ "modules": [],
+ "segments": [
+  {
+   "id": "epitome",
+   "locus": "Roman Catechism, Part III, The Decalogue",
+   "heading": "The Decalogue sums up the whole Law; two tables, two loves",
+   "src": [
+    {
+     "cat": [
+      "III.00.p01"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Catechism.Commandment.thereAreTenCommandments",
+    "Magisteriumlib.Catechism.Commandment.everyCommandmentIsListed",
+    "Magisteriumlib.Catechism.Commandment.table",
+    "Magisteriumlib.Catechism.Commandment.sizesOfTheTwoTables",
+    "Magisteriumlib.Catechism.ObjectOfLove"
+   ],
+   "note": "",
+   "gap": ""
+  },
+  {
+   "id": "author",
+   "locus": "Roman Catechism, Part III, The Decalogue",
+   "heading": "God is the author of the Law, written and unwritten",
+   "src": [
+    {
+     "cat": [
+      "III.00.p02"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Summa.PrimaSecundae.everyCommandmentHasANaturalLawPrecept"
+   ],
+   "note": "",
+   "gap": ""
+  },
+  {
+   "id": "natural-law",
+   "locus": "Roman Catechism, Part III, The Decalogue",
+   "heading": "The commandments bind as natural law, not because Moses gave them",
+   "src": [
+    {
+     "cat": [
+      "III.00.p03"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Summa.PrimaSecundae.everyCommandmentHasANaturalLawPrecept",
+    "Magisteriumlib.Summa.PrimaSecundae.theDecalogueRemainsSaveTheDayOfTheSabbath",
+    "Magisteriumlib.Summa.PrimaSecundae.theTwoLawsCompared"
+   ],
+   "note": "",
+   "gap": ""
+  },
+  {
+   "id": "motives",
+   "locus": "Roman Catechism, Part III, The Decalogue",
+   "heading": "Motives for keeping the Law; it is not impossible",
+   "src": [
+    {
+     "cat": [
+      "III.00.p04",
+      "III.00.p05",
+      "III.00.p06",
+      "III.00.p07"
+     ]
+    }
+   ],
+   "decls": [],
+   "note": "",
+   "gap": "Not formalized: exhortation and pastoral application."
+  },
+  {
+   "id": "necessary",
+   "locus": "Roman Catechism, Part III, The Decalogue",
+   "heading": "Keeping the Law is necessary for salvation",
+   "src": [
+    {
+     "cat": [
+      "III.00.p08"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Summa.PrimaSecundae.evilInSpeciesExactlyWhenADecaloguePreceptForbids"
+   ],
+   "note": "",
+   "gap": "The necessity for salvation (Trent, Session VI, can. 18-21) is in the Justification module's canons, not stated here."
+  },
+  {
+   "id": "fruits",
+   "locus": "Roman Catechism, Part III, The Decalogue",
+   "heading": "The fruits and the reward of keeping the Law",
+   "src": [
+    {
+     "cat": [
+      "III.00.p09",
+      "III.00.p10",
+      "III.00.p11"
+     ]
+    }
+   ],
+   "decls": [],
+   "note": "",
+   "gap": "Not formalized: exhortation and pastoral application."
+  }
+ ]
+}

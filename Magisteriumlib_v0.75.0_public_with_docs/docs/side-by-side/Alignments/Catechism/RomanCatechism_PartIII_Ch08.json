@@ -1,0 +1,116 @@
+{
+ "_notice": "EXPERIMENTAL – AI generated, provided as-is, no warranty. DRAFT – NOT REVIEWED. Alignment of source passages to Lean declarations, chosen by the AI (Claude Opus 5.5) from the names, docstrings and citations in the code; in need of human review. Specified by:  Institute for Computational Theology. Copyright © 2026 Institute for Computational Theology. SPDX-License-Identifier: Apache-2.0. Distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND.",
+ "id": "RomanCatechism_PartIII_Ch08",
+ "group": "Catechism of the Council of Trent, Part III: the Decalogue",
+ "short": "III: VIII: false witness",
+ "title": "Catechism of the Council of Trent, Part III: The Eighth Commandment",
+ "codeLabel": "the Catechism's Decalogue module, Magisteriumlib 0.75.0, with the Prima Secundae and Secunda Secundae, which formalize the moral content of the commandments",
+ "sourceLabel": "The Catechism of the Council of Trent, translated by J. Donovan (New York, Catholic Publication Society), public domain",
+ "sourceNote": "",
+ "onlineText": "https://archive.org/details/cu31924029395799",
+ "modules": [],
+ "segments": [
+  {
+   "id": "text",
+   "locus": "Roman Catechism, Part III, The Eighth Commandment",
+   "heading": "The text; the evils of the tongue",
+   "src": [
+    {
+     "cat": [
+      "III.08.p01",
+      "III.08.p02",
+      "III.08.p03"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Catechism.Commandment.commandmentText",
+    "Magisteriumlib.Catechism.Commandment.notBearingFalseWitness"
+   ],
+   "note": "",
+   "gap": ""
+  },
+  {
+   "id": "court",
+   "locus": "Roman Catechism, Part III, The Eighth Commandment",
+   "heading": "False testimony in court; who is our neighbour",
+   "src": [
+    {
+     "cat": [
+      "III.08.p04",
+      "III.08.p05"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Summa.SecundaSecundae.falseWitnessIsEvilInSpecies"
+   ],
+   "note": "",
+   "gap": ""
+  },
+  {
+   "id": "lies",
+   "locus": "Roman Catechism, Part III, The Eighth Commandment",
+   "heading": "Lies, detraction, flattery and dissimulation",
+   "src": [
+    {
+     "cat": [
+      "III.08.p06",
+      "III.08.p07",
+      "III.08.p08",
+      "III.08.p09",
+      "III.08.p10",
+      "III.08.p11"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Summa.SecundaSecundae.everyLieIsEvilInSpeciesWithoutException",
+    "Magisteriumlib.Summa.SecundaSecundae.everyLieIsASinButNotEveryLieIsMortal",
+    "Magisteriumlib.Summa.SecundaSecundae.theGravityOfInjuriesByWord"
+   ],
+   "note": "D-23: the Thomist definition of a lie, evil in species without exception, matches the Catechism's rule that jocose and officious lies are forbidden.",
+   "gap": ""
+  },
+  {
+   "id": "commands",
+   "locus": "Roman Catechism, Part III, The Eighth Commandment",
+   "heading": "What it commands: just judgment and true testimony",
+   "src": [
+    {
+     "cat": [
+      "III.08.p12",
+      "III.08.p13",
+      "III.08.p14"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Summa.SecundaSecundae.falseWitnessIsEvilInSpecies"
+   ],
+   "note": "",
+   "gap": ""
+  },
+  {
+   "id": "evils",
+   "locus": "Roman Catechism, Part III, The Eighth Commandment",
+   "heading": "The evils of lying; excuses refuted",
+   "src": [
+    {
+     "cat": [
+      "III.08.p15",
+      "III.08.p16",
+      "III.08.p17",
+      "III.08.p18",
+      "III.08.p19"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Summa.SecundaSecundae.everyLieIsEvilInSpeciesWithoutException"
+   ],
+   "note": "",
+   "gap": "Not formalized: exhortation and pastoral application."
+  }
+ ]
+}

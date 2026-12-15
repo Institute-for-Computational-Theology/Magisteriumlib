@@ -1,0 +1,93 @@
+{
+ "_notice": "EXPERIMENTAL – AI generated, provided as-is, no warranty. DRAFT – NOT REVIEWED. Alignment of source passages to Lean declarations, chosen by the AI (Claude Opus 5.5) from the names, docstrings and citations in the code; in need of human review. Specified by:  Institute for Computational Theology. Copyright © 2026 Institute for Computational Theology. SPDX-License-Identifier: Apache-2.0. Distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND.",
+ "id": "RomanCatechism_PartIII_Ch09",
+ "group": "Catechism of the Council of Trent, Part III: the Decalogue",
+ "short": "III: IX-X: coveting",
+ "title": "Catechism of the Council of Trent, Part III: The Ninth and Tenth Commandments",
+ "codeLabel": "the Catechism's Decalogue module, Magisteriumlib 0.75.0, with the Prima Secundae and Secunda Secundae, which formalize the moral content of the commandments",
+ "sourceLabel": "The Catechism of the Council of Trent, translated by J. Donovan (New York, Catholic Publication Society), public domain",
+ "sourceNote": "",
+ "onlineText": "https://archive.org/details/cu31924029395799",
+ "modules": [],
+ "segments": [
+  {
+   "id": "text",
+   "locus": "Roman Catechism, Part III, The Ninth and Tenth Commandments",
+   "heading": "The text; why these two were given",
+   "src": [
+    {
+     "cat": [
+      "III.09.p01",
+      "III.09.p02",
+      "III.09.p03",
+      "III.09.p04",
+      "III.09.p05",
+      "III.09.p06"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Catechism.Commandment.commandmentText",
+    "Magisteriumlib.Catechism.Commandment.notCovetingNeighboursWife",
+    "Magisteriumlib.Catechism.Commandment.notCovetingNeighboursGoods",
+    "Magisteriumlib.Catechism.Commandment.sizesOfTheTwoTables"
+   ],
+   "note": "The Catechism (with St. Augustine) counts these as two commandments, as the Commandment type does.",
+   "gap": ""
+  },
+  {
+   "id": "concupiscence",
+   "locus": "Roman Catechism, Part III, The Ninth and Tenth Commandments",
+   "heading": "What concupiscence is forbidden",
+   "src": [
+    {
+     "cat": [
+      "III.09.p07",
+      "III.09.p08",
+      "III.09.p09"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Catechism.EffectsOfBaptism.concupiscenceRemains",
+    "Magisteriumlib.Summa.PrimaSecundae.ConditionsOfAgency.concupiscenceDoesNotCauseInvoluntariness"
+   ],
+   "note": "That concupiscence is not sin until consented to (Trent, Session V) is the Baptism module's concupiscenceRemains with its field concupiscenceIsSinProperlySoCalled set false.",
+   "gap": ""
+  },
+  {
+   "id": "words",
+   "locus": "Roman Catechism, Part III, The Ninth and Tenth Commandments",
+   "heading": "The words of the commandments explained",
+   "src": [
+    {
+     "cat": [
+      "III.09.p10",
+      "III.09.p11",
+      "III.09.p12",
+      "III.09.p13"
+     ]
+    }
+   ],
+   "decls": [],
+   "note": "",
+   "gap": "Not formalized."
+  },
+  {
+   "id": "remedies",
+   "locus": "Roman Catechism, Part III, The Ninth and Tenth Commandments",
+   "heading": "What they command; remedies against covetousness",
+   "src": [
+    {
+     "cat": [
+      "III.09.p14",
+      "III.09.p15"
+     ]
+    }
+   ],
+   "decls": [],
+   "note": "",
+   "gap": "Not formalized: exhortation and pastoral application."
+  }
+ ]
+}

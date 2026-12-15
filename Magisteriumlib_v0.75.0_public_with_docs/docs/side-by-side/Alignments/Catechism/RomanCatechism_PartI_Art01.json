@@ -1,0 +1,248 @@
+{
+ "_notice": "EXPERIMENTAL – AI generated, provided as-is, no warranty. DRAFT – NOT REVIEWED. Alignment of source passages to Lean declarations, chosen by the AI (Claude Opus 5.5) from the citations and docstrings in the code; in need of human review. Specified by:  Institute for Computational Theology. Copyright © 2026 Institute for Computational Theology. SPDX-License-Identifier: Apache-2.0. Distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND.",
+ "id": "RomanCatechism_PartI_Art01",
+ "title": "Catechism of the Council of Trent, Part I, Article 1: \"I believe in God, the Father Almighty, Creator of heaven and earth\"",
+ "codeLabel": "the Catechism modules, Magisteriumlib 0.75.0, and the Prima Pars where the Summa formalizes the same teaching",
+ "sourceLabel": "The Catechism of the Council of Trent, translated by J. Donovan (New York, Catholic Publication Society), public domain",
+ "sourceNote": "",
+ "onlineText": "https://archive.org/details/cu31924029395799",
+ "modules": [],
+ "segments": [
+  {
+   "id": "intro",
+   "locus": "Roman Catechism, Part I, Art. 1 (opening)",
+   "heading": "The Creed and its division; the meaning of the first article",
+   "src": [
+    {
+     "cat": "I.01.intro"
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Catechism.PartOfTheCatechism",
+    "Magisteriumlib.Catechism.ArticleOfTheCreed",
+    "Magisteriumlib.Catechism.ArticleOfTheCreed.articleText",
+    "Magisteriumlib.Catechism.ArticleOfTheCreed.principalPerson",
+    "Magisteriumlib.Catechism.ArticleOfTheCreed.thereAreTwelveArticles",
+    "Magisteriumlib.Catechism.ArticleOfTheCreed.sizesOfTheThreeParts",
+    "Magisteriumlib.Catechism.everyArticleConcernsAPersonWhoIsGod",
+    "Magisteriumlib.Catechism.theThreePartsConcernThreeDistinctPersonsOneGod"
+   ],
+   "note": "The three principal parts of the Creed (Father and creation; Son and redemption; Holy Ghost and sanctification) are encoded as the principal Person of each article, and the twelve articles as a closed list.",
+   "gap": ""
+  },
+  {
+   "id": "believe",
+   "locus": "Roman Catechism, Part I, Art. 1, \"I believe\"",
+   "heading": "\"I believe\": the certainty and the profession of faith",
+   "src": [
+    {
+     "cat": "I.01.believe"
+    }
+   ],
+   "decls": [],
+   "note": "",
+   "gap": "Not formalized in the Catechism modules. The Summa's treatise on faith (ST II-II, qq. 1-16) is formalized in the Secunda Secundae (rewrite phase 5, rev57); this page shows the Catechism's side only."
+  },
+  {
+   "id": "ingod",
+   "locus": "Roman Catechism, Part I, Art. 1, \"In God\"",
+   "heading": "\"In God\": what reason reaches and what faith adds",
+   "src": [
+    {
+     "cat": "I.01.ingod"
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Catechism.theOneGodOfTheCreedIsTheBeingReachedByReason",
+    "Magisteriumlib.Summa.PrimaPars.naturalReasonKnowsGodFromHisEffectsWithoutComprehendingHim",
+    "Magisteriumlib.Grounding.noCreatedIntellectComprehendsTheGodhead"
+   ],
+   "note": "The Catechism contrasts the philosophers' knowledge of God from created things with the knowledge of faith. The formalization proves the bridge: the one God of the Creed is the being the Five Ways reach (see the page on ST I, q. 2), and natural reason knows God from effects without comprehending him (Vatican I, DH 3004, 3026).",
+   "gap": ""
+  },
+  {
+   "id": "unity",
+   "locus": "Roman Catechism, Part I, Art. 1",
+   "heading": "There is but one God",
+   "src": [
+    {
+     "cat": "I.01.unity"
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Catechism.TrinityInTheCreed.theGodhead",
+    "Magisteriumlib.Catechism.TrinityInTheCreed.thePersonsAreOneGod",
+    "Magisteriumlib.Catechism.TrinityInTheCreed.everyPersonHasTheOneDivineNature",
+    "Magisteriumlib.Summa.PrimaPars.thereIsExactlyOneSubsistentExistence",
+    "Magisteriumlib.Grounding.theGodheadIsTheOnlySubsistentExistence"
+   ],
+   "note": "The Catechism argues from supreme perfection that what is supreme cannot be common to many. The Summa's version (ST I, q. 11, a. 3) is proved in the rewrite; the Godhead version carries the de fide grade from Lateran IV and Vatican I.",
+   "gap": ""
+  },
+  {
+   "id": "father",
+   "locus": "Roman Catechism, Part I, Art. 1, \"The Father\"",
+   "heading": "\"The Father\": creator and governor; Father of Christians by adoption",
+   "src": [
+    {
+     "cat": "I.01.father"
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Catechism.DivinePerson",
+    "Magisteriumlib.Catechism.creedPerson"
+   ],
+   "note": "",
+   "gap": "The common title (creation and conservation) and the special one (spiritual adoption) are not formalized as names. Adoption belongs to grace (Catechism module Justification)."
+  },
+  {
+   "id": "trinity",
+   "locus": "Roman Catechism, Part I, Art. 1, \"The Father\"",
+   "heading": "The name \"Father\" implies a distinction of Persons: the Trinity",
+   "src": [
+    {
+     "cat": "I.01.trinity"
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Catechism.TrinityInTheCreed",
+    "Magisteriumlib.Catechism.TrinityInTheCreed.everyPersonIsGod",
+    "Magisteriumlib.Catechism.TrinityInTheCreed.noPersonIsACreature",
+    "Magisteriumlib.Catechism.RelationOfOrigin",
+    "Magisteriumlib.Catechism.RelationOfOrigin.isOpposedTo",
+    "Magisteriumlib.Catechism.RelationOfOrigin.oppositionIsSymmetric",
+    "Magisteriumlib.Catechism.creedLabelsNameDistinctPersons",
+    "Magisteriumlib.Catechism.creedPersonAgreesWithTheSumma"
+   ],
+   "note": "\"Distinct only in their peculiar relations\": the Catechism's Trinity class states the Persons, their origins and their one nature; opposed relations of origin are encoded from Florence (DH 1330); a bridge proves the Creed's Persons agree with the Summa's (ST I, qq. 27-43).",
+   "gap": ""
+  },
+  {
+   "id": "almighty",
+   "locus": "Roman Catechism, Part I, Art. 1, \"Almighty\"",
+   "heading": "\"Almighty\": what omnipotence includes and excludes",
+   "src": [
+    {
+     "cat": "I.01.almighty"
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Summa.PrimaPars.IsOmnipotent",
+    "Magisteriumlib.Summa.PrimaPars.subsistentExistenceIsOmnipotent",
+    "Magisteriumlib.Summa.PrimaPars.noAgentCanBringAboutAContradiction",
+    "Magisteriumlib.Summa.PrimaPars.DescribedStateOfAffairs.contradictionIsNotAbsolutelyPossible"
+   ],
+   "note": "\"He cannot lie ... or cease to exist\": the Summa's reading (ST I, q. 25, a. 3) that omnipotence extends to all that is absolutely possible, and a contradiction is not, is proved in the rewrite. The Catechism's point that the Son and the Holy Ghost are equally almighty follows from the one nature (see the Trinity row).",
+   "gap": ""
+  },
+  {
+   "id": "creator",
+   "locus": "Roman Catechism, Part I, Art. 1, \"Creator of heaven and earth\"",
+   "heading": "\"Creator of heaven and earth\": from nothing, freely",
+   "src": [
+    {
+     "cat": "I.01.creator"
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Summa.PrimaPars.thereIsOneCreatorOfAllThings",
+    "Magisteriumlib.Summa.PrimaPars.onlyCreationPresupposesNothing",
+    "Magisteriumlib.Summa.PrimaPars.everyCreatureIsFromTheOneGod",
+    "Magisteriumlib.Summa.PrimaPars.whatIsCreatedHasBeingByParticipation",
+    "Magisteriumlib.Summa.PrimaPars.noCreatureCreates",
+    "Magisteriumlib.Summa.PrimaPars.theCreatorIsTheGodhead",
+    "Magisteriumlib.Summa.PrimaPars.noCreatureIsWithoutBeginning"
+   ],
+   "note": "Creation from nothing and the one Creator are formalized in the rewrite's Prima Pars (ST I, qq. 44-46; Lateran IV, DH 800). The Catechism module itself has no creation declarations; these rows come from the Summa.",
+   "gap": ""
+  },
+  {
+   "id": "angels",
+   "locus": "Roman Catechism, Part I, Art. 1",
+   "heading": "The angels: created with grace; the fall",
+   "src": [
+    {
+     "cat": "I.01.angels"
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Summa.PrimaPars.everyAngelIsCreated",
+    "Magisteriumlib.Summa.PrimaPars.theCreatorOfTheAngelsIsTheGodhead",
+    "Magisteriumlib.Summa.PrimaPars.noAngelWasCreatedBlessed",
+    "Magisteriumlib.Summa.PrimaPars.beatitudeIsReachedOnlyFromGrace",
+    "Magisteriumlib.Summa.PrimaPars.noAngelIsEvilByItsNature",
+    "Magisteriumlib.Summa.PrimaPars.theFallenAreObstinate",
+    "Magisteriumlib.Summa.PrimaPars.noSequenceOfActsRestoresAFallenAngel"
+   ],
+   "note": "The Summa's angels (ST I, qq. 50-64), rebuilt in rev54. Its module notes cite this article of the Catechism for the creation of the angels and the fall.",
+   "gap": ""
+  },
+  {
+   "id": "earthman",
+   "locus": "Roman Catechism, Part I, Art. 1",
+   "heading": "The earth; the creation of man",
+   "src": [
+    {
+     "cat": "I.01.earthman"
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Summa.PrimaPars.everySoulIsCreatedByGodAndNotTransmitted",
+    "Magisteriumlib.Summa.PrimaPars.theCreatorOfTheSoulIsTheGodhead",
+    "Magisteriumlib.Summa.PrimaPars.theFirstStateIsIntegralNature",
+    "Magisteriumlib.Summa.PrimaPars.GiftOfOriginalJustice",
+    "Magisteriumlib.Summa.PrimaPars.theGiftsWereGratuitousAndLostButNatureRemains"
+   ],
+   "note": "\"Immortal and impassible, not by the strength of nature, but by the bounty of God ... original righteousness\": the rewrite's treatise on man (ST I, qq. 90-102) encodes the gifts of the first state as gratuitous. theFirstStateIsIntegralNature was cut from the Prima Pars and brought back with grace in phase 4 (rev56).",
+   "gap": ""
+  },
+  {
+   "id": "visible",
+   "locus": "Roman Catechism, Part I, Art. 1",
+   "heading": "All things visible and invisible",
+   "src": [
+    {
+     "cat": "I.01.visible"
+    }
+   ],
+   "decls": [],
+   "note": "",
+   "gap": "Not formalized as a separate claim: the rows on creation quantify over every creature, bodily or spiritual."
+  },
+  {
+   "id": "providence",
+   "locus": "Roman Catechism, Part I, Art. 1",
+   "heading": "Conservation and government; God moves secondary causes",
+   "src": [
+    {
+     "cat": "I.01.providence"
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Summa.PrimaPars.everyCreatureIsConservedByGodHereAndNow",
+    "Magisteriumlib.Summa.PrimaPars.theCreatureDependsOnItsCreatorHereAndNow",
+    "Magisteriumlib.Summa.PrimaPars.annihilationIsPossibleButDoesNotHappen",
+    "Magisteriumlib.Summa.PrimaPars.ConcurrencePremises",
+    "Magisteriumlib.Summa.PrimaPars.allThingsAreUnderDivineProvidence"
+   ],
+   "note": "\"Unless preserved continually ... they should instantly return into their original nothing\": conservation here and now (ST I, q. 104, a. 1; Vatican I, DH 3003). Concurrence is kept as the Thomist position (decision D-10).",
+   "gap": ""
+  },
+  {
+   "id": "common",
+   "locus": "Roman Catechism, Part I, Art. 1 (close)",
+   "heading": "Creation the common work of the three Persons",
+   "src": [
+    {
+     "cat": "I.01.common"
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Summa.PrimaPars.creationIsTheWorkOfTheThreePersons",
+    "Magisteriumlib.Summa.PrimaPars.theWorksTowardCreaturesAreCommonToTheThree"
+   ],
+   "note": "Florence (DH 1331) and ST I, q. 45, a. 6.",
+   "gap": ""
+  }
+ ]
+}

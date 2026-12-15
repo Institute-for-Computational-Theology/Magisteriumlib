@@ -1,0 +1,90 @@
+{
+ "_notice": "EXPERIMENTAL – AI generated, provided as-is, no warranty. DRAFT – NOT REVIEWED. Alignment of source passages to Lean declarations, chosen by the AI (Claude Opus 5.5) from the names, docstrings and citations in the code; in need of human review. Specified by:  Institute for Computational Theology. Copyright © 2026 Institute for Computational Theology. SPDX-License-Identifier: Apache-2.0. Distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND.",
+ "id": "RomanCatechism_PartIII_Ch06",
+ "group": "Catechism of the Council of Trent, Part III: the Decalogue",
+ "short": "III: VI: adultery",
+ "title": "Catechism of the Council of Trent, Part III: The Sixth Commandment",
+ "codeLabel": "the Catechism's Decalogue module, Magisteriumlib 0.75.0, with the Prima Secundae and Secunda Secundae, which formalize the moral content of the commandments",
+ "sourceLabel": "The Catechism of the Council of Trent, translated by J. Donovan (New York, Catholic Publication Society), public domain",
+ "sourceNote": "",
+ "onlineText": "https://archive.org/details/cu31924029395799",
+ "modules": [],
+ "segments": [
+  {
+   "id": "text",
+   "locus": "Roman Catechism, Part III, The Sixth Commandment",
+   "heading": "The text; the caution needed in explaining it",
+   "src": [
+    {
+     "cat": [
+      "III.06.p01",
+      "III.06.p02",
+      "III.06.p03"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Catechism.Commandment.commandmentText",
+    "Magisteriumlib.Catechism.Commandment.notCommittingAdultery"
+   ],
+   "note": "",
+   "gap": ""
+  },
+  {
+   "id": "forbids",
+   "locus": "Roman Catechism, Part III, The Sixth Commandment",
+   "heading": "What it forbids: adultery and every sin against chastity",
+   "src": [
+    {
+     "cat": [
+      "III.06.p04",
+      "III.06.p05"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Summa.SecundaSecundae.theSpeciesOfLust",
+    "Magisteriumlib.Catechism.adulteryNeverDissolvesTheBond"
+   ],
+   "note": "",
+   "gap": ""
+  },
+  {
+   "id": "chastity",
+   "locus": "Roman Catechism, Part III, The Sixth Commandment",
+   "heading": "What it commands: chastity; the evil of impurity",
+   "src": [
+    {
+     "cat": [
+      "III.06.p06",
+      "III.06.p07",
+      "III.06.p08",
+      "III.06.p09"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Summa.SecundaSecundae.virginityIsMoreExcellentThanMarriage"
+   ],
+   "note": "",
+   "gap": ""
+  },
+  {
+   "id": "remedies",
+   "locus": "Roman Catechism, Part III, The Sixth Commandment",
+   "heading": "Remedies against impurity",
+   "src": [
+    {
+     "cat": [
+      "III.06.p10",
+      "III.06.p11",
+      "III.06.p12"
+     ]
+    }
+   ],
+   "decls": [],
+   "note": "",
+   "gap": "Not formalized: exhortation and pastoral application."
+  }
+ ]
+}

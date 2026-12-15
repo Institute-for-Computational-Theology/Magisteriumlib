@@ -1,0 +1,342 @@
+{
+ "_notice": "EXPERIMENTAL – AI generated, provided as-is, no warranty. DRAFT – NOT REVIEWED. Alignment of source passages to Lean declarations, chosen by the AI (Claude Opus 5.5) from the names, docstrings and citations in the code; in need of human review. Specified by:  Institute for Computational Theology. Copyright © 2026 Institute for Computational Theology. SPDX-License-Identifier: Apache-2.0. Distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND.",
+ "id": "RomanCatechism_PartII_Ch01",
+ "group": "Catechism of the Council of Trent, Part II: the Sacraments",
+ "short": "II: Baptism",
+ "title": "Catechism of the Council of Trent, Part II: Baptism",
+ "codeLabel": "the Catechism modules, Magisteriumlib 0.75.0, with the Tertia Pars and Supplement where they formalize or check the same teaching",
+ "sourceLabel": "The Catechism of the Council of Trent, translated by J. Donovan (New York, Catholic Publication Society), public domain",
+ "sourceNote": "",
+ "onlineText": "https://archive.org/details/cu31924029395799",
+ "modules": [],
+ "segments": [
+  {
+   "id": "intro",
+   "locus": "Roman Catechism, Part II, Baptism",
+   "heading": "When Baptism is to be explained",
+   "src": [
+    {
+     "cat": [
+      "II.01.p01"
+     ]
+    }
+   ],
+   "decls": [],
+   "note": "",
+   "gap": "Not formalized: exhortation and pastoral application."
+  },
+  {
+   "id": "definition",
+   "locus": "Roman Catechism, Part II, Baptism",
+   "heading": "The name and the definition of Baptism",
+   "src": [
+    {
+     "cat": [
+      "II.01.p02",
+      "II.01.p03"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Catechism.BaptismAsCelebrated",
+    "Magisteriumlib.Catechism.BaptismAsCelebrated.IsValid",
+    "Magisteriumlib.Catechism.WordsOfBaptism"
+   ],
+   "note": "The definition (the sacrament of regeneration by water in the word) is the structure of a celebrated baptism with its washing and words.",
+   "gap": "The name is not formalized."
+  },
+  {
+   "id": "matter",
+   "locus": "Roman Catechism, Part II, Baptism",
+   "heading": "The matter: natural water",
+   "src": [
+    {
+     "cat": [
+      "II.01.p04",
+      "II.01.p05",
+      "II.01.p06"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Catechism.isCertainlyTheMatterOfBaptism",
+    "Magisteriumlib.Catechism.BaptismAsCelebrated.onlyTrueWaterBaptizes",
+    "Magisteriumlib.Catechism.LiquidUsed"
+   ],
+   "note": "The figures and fittingness of water are not formalized; the validity rule is.",
+   "gap": ""
+  },
+  {
+   "id": "form",
+   "locus": "Roman Catechism, Part II, Baptism",
+   "heading": "The form",
+   "src": [
+    {
+     "cat": [
+      "II.01.p07",
+      "II.01.p08"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Catechism.latinFormOfBaptism",
+    "Magisteriumlib.Catechism.WordsOfBaptism.keepTheForm",
+    "Magisteriumlib.Catechism.BaptismAsCelebrated.noBaptismWithoutTheThreePersons"
+   ],
+   "note": "The Greek form (paragraph 8) is not modelled separately; keepTheForm asks for the act of baptizing and the three Persons.",
+   "gap": ""
+  },
+  {
+   "id": "ablution",
+   "locus": "Roman Catechism, Part II, Baptism",
+   "heading": "The manner of the ablution",
+   "src": [
+    {
+     "cat": [
+      "II.01.p09",
+      "II.01.p10"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Catechism.WayOfWashing",
+    "Magisteriumlib.Catechism.BaptismAsCelebrated.washing"
+   ],
+   "note": "",
+   "gap": ""
+  },
+  {
+   "id": "institution",
+   "locus": "Roman Catechism, Part II, Baptism",
+   "heading": "The institution of Baptism, and when the law began to bind",
+   "src": [
+    {
+     "cat": [
+      "II.01.p11",
+      "II.01.p12",
+      "II.01.p13"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Catechism.baptismIsNecessaryForSalvation",
+    "Magisteriumlib.Catechism.onlyBaptismIsNecessaryForEveryone",
+    "Magisteriumlib.Summa.TertiaPars.johnsBaptismDidNotConferGrace"
+   ],
+   "note": "The two periods (institution at Christ's baptism, binding after the Resurrection) are not dated in the code.",
+   "gap": ""
+  },
+  {
+   "id": "ministers",
+   "locus": "Roman Catechism, Part II, Baptism",
+   "heading": "The ministers of Baptism",
+   "src": [
+    {
+     "cat": [
+      "II.01.p14",
+      "II.01.p15",
+      "II.01.p16",
+      "II.01.p17",
+      "II.01.p18"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Catechism.BaptismAsCelebrated.anyoneMayBaptizeValidly",
+    "Magisteriumlib.Catechism.BaptismAsCelebrated.baptismByAHereticIsValid",
+    "Magisteriumlib.Catechism.BaptismAsCelebrated.anInfantBaptizedInNecessity",
+    "Magisteriumlib.Catechism.PowerOfTheMinister.includes"
+   ],
+   "note": "The order among ministers (bishop, priest, deacon, then anyone in necessity) is discipline and is not modelled; validity is.",
+   "gap": ""
+  },
+  {
+   "id": "sponsors",
+   "locus": "Roman Catechism, Part II, Baptism",
+   "heading": "Sponsors",
+   "src": [
+    {
+     "cat": [
+      "II.01.p19",
+      "II.01.p20",
+      "II.01.p21"
+     ]
+    }
+   ],
+   "decls": [],
+   "note": "",
+   "gap": "Sponsors and spiritual affinity are not formalized."
+  },
+  {
+   "id": "infants",
+   "locus": "Roman Catechism, Part II, Baptism",
+   "heading": "Who are to be baptized: infants",
+   "src": [
+    {
+     "cat": [
+      "II.01.p22",
+      "II.01.p23",
+      "II.01.p24"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Catechism.infantsNeedNoActOfWill",
+    "Magisteriumlib.Catechism.BaptismAsCelebrated.theInfantsBaptismIsValidAndConfersGrace",
+    "Magisteriumlib.Summa.TertiaPars.theCoreOnTheBaptismOfChildrenOfUnbelievers"
+   ],
+   "note": "D-30 (core rule on the children of unbelievers) is checked against the Summa; the Catechism's urging not to delay baptism is pastoral.",
+   "gap": ""
+  },
+  {
+   "id": "dispositions",
+   "locus": "Roman Catechism, Part II, Baptism",
+   "heading": "Dispositions of adults",
+   "src": [
+    {
+     "cat": [
+      "II.01.p25",
+      "II.01.p26",
+      "II.01.p27"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Catechism.noSacramentAgainstTheWill",
+    "Magisteriumlib.Catechism.WillOfTheRecipient.suffices",
+    "Magisteriumlib.Catechism.baptismInPretenceRevives"
+   ],
+   "note": "",
+   "gap": ""
+  },
+  {
+   "id": "remission",
+   "locus": "Roman Catechism, Part II, Baptism",
+   "heading": "The effects: remission of all sin; concupiscence remains",
+   "src": [
+    {
+     "cat": [
+      "II.01.p28",
+      "II.01.p29",
+      "II.01.p30",
+      "II.01.p31"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Catechism.baptismRemitsAllSinButConcupiscenceRemains",
+    "Magisteriumlib.Catechism.effectsOfBaptism",
+    "Magisteriumlib.Catechism.EffectsOfBaptism.remitsOriginalSin",
+    "Magisteriumlib.Catechism.EffectsOfBaptism.remitsAllActualSins",
+    "Magisteriumlib.Catechism.EffectsOfBaptism.concupiscenceRemains"
+   ],
+   "note": "",
+   "gap": ""
+  },
+  {
+   "id": "punishment",
+   "locus": "Roman Catechism, Part II, Baptism",
+   "heading": "The effects: remission of all punishment",
+   "src": [
+    {
+     "cat": [
+      "II.01.p32",
+      "II.01.p33",
+      "II.01.p34",
+      "II.01.p35",
+      "II.01.p36"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Catechism.EffectsOfBaptism.remitsAllPunishment"
+   ],
+   "note": "",
+   "gap": "Why bodily suffering and death remain after baptism (paragraphs 34-36) is not formalized."
+  },
+  {
+   "id": "grace",
+   "locus": "Roman Catechism, Part II, Baptism",
+   "heading": "The effects: grace, the virtues, union with Christ",
+   "src": [
+    {
+     "cat": [
+      "II.01.p37",
+      "II.01.p38",
+      "II.01.p39"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Catechism.EffectsOfBaptism.infusesGraceAndTheVirtues",
+    "Magisteriumlib.Catechism.EffectsOfBaptism.incorporatesIntoChrist",
+    "Magisteriumlib.Catechism.effectsAgreeWithTheGeneralAccount",
+    "Magisteriumlib.Summa.TertiaPars.theSummaOnTheEffectsOfBaptismAgreesWithRev20"
+   ],
+   "note": "",
+   "gap": ""
+  },
+  {
+   "id": "character",
+   "locus": "Roman Catechism, Part II, Baptism",
+   "heading": "The character; Baptism is not repeated; conditional baptism",
+   "src": [
+    {
+     "cat": [
+      "II.01.p40",
+      "II.01.p41",
+      "II.01.p42",
+      "II.01.p43",
+      "II.01.p44"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Catechism.onlyBaptismOfWaterImprintsTheCharacter",
+    "Magisteriumlib.Catechism.BaptismAsCelebrated.baptismIsNotRepeated",
+    "Magisteriumlib.Catechism.WayOfReceivingTheGraceOfBaptism",
+    "Magisteriumlib.Summa.TertiaPars.theSummaOnTheThreeBaptismsAgreesWithRev20"
+   ],
+   "note": "",
+   "gap": "Conditional baptism and the opening of heaven (paragraph 43) are not formalized."
+  },
+  {
+   "id": "ceremonies",
+   "locus": "Roman Catechism, Part II, Baptism",
+   "heading": "The ceremonies of Baptism",
+   "src": [
+    {
+     "cat": [
+      "II.01.p45",
+      "II.01.p46",
+      "II.01.p47",
+      "II.01.p48",
+      "II.01.p49",
+      "II.01.p50",
+      "II.01.p51",
+      "II.01.p52",
+      "II.01.p53"
+     ]
+    }
+   ],
+   "decls": [],
+   "note": "",
+   "gap": "Not formalized: the ceremonies are described, not modelled (the code lists kinds of rite components only)."
+  },
+  {
+   "id": "close",
+   "locus": "Roman Catechism, Part II, Baptism",
+   "heading": "Conclusion",
+   "src": [
+    {
+     "cat": [
+      "II.01.p54"
+     ]
+    }
+   ],
+   "decls": [],
+   "note": "",
+   "gap": "Not formalized: exhortation and pastoral application."
+  }
+ ]
+}

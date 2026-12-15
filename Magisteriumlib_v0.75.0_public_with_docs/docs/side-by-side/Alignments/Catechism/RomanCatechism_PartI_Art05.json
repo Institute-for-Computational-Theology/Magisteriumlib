@@ -1,0 +1,158 @@
+{
+ "_notice": "EXPERIMENTAL – AI generated, provided as-is, no warranty. DRAFT – NOT REVIEWED. Alignment of source passages to Lean declarations, chosen by the AI (Claude Opus 5.5) from the names, docstrings and citations in the code; in need of human review. Specified by:  Institute for Computational Theology. Copyright © 2026 Institute for Computational Theology. SPDX-License-Identifier: Apache-2.0. Distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND.",
+ "id": "RomanCatechism_PartI_Art05",
+ "title": "Catechism of the Council of Trent, Part I, Article V: \"He descended into hell, the third day he arose again from the dead\"",
+ "codeLabel": "the Catechism modules, Magisteriumlib 0.75.0, with the Summa modules (Prima Pars, Tertia Pars and Supplement) where they formalize the same teaching",
+ "sourceLabel": "The Catechism of the Council of Trent, translated by J. Donovan (New York, Catholic Publication Society), public domain",
+ "sourceNote": "",
+ "onlineText": "https://archive.org/details/cu31924029395799",
+ "modules": [],
+ "segments": [
+  {
+   "id": "descended",
+   "locus": "Roman Catechism, Part I, Art. V",
+   "heading": "\"He descended into hell\": the soul in limbo, the body in the tomb, the Godhead with both",
+   "src": [
+    {
+     "cat": [
+      "I.05.p01",
+      "I.05.p02"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Catechism.christsSoulWentInEssenceTo",
+    "Magisteriumlib.Catechism.inEssenceToOnePlaceByEffectToAll",
+    "Magisteriumlib.Summa.TertiaPars.christInTheThreeDays",
+    "Magisteriumlib.Summa.TertiaPars.theUnionInTheDeathOfChrist"
+   ],
+   "note": "",
+   "gap": ""
+  },
+  {
+   "id": "hell",
+   "locus": "Roman Catechism, Part I, Art. V",
+   "heading": "The meaning of \"hell\": three abodes",
+   "src": [
+    {
+     "cat": [
+      "I.05.p03",
+      "I.05.p04"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Catechism.StateAfterDeath.nextStates",
+    "Magisteriumlib.Catechism.purgatoryEndsInHeaven",
+    "Magisteriumlib.Catechism.noOnePassesFromHell",
+    "Magisteriumlib.Summa.everyPassingLeadsToHeaven",
+    "Magisteriumlib.Summa.noOnePassesOutOfHeavenOrHell"
+   ],
+   "note": "The Catechism names three abodes (hell of the damned, purgatory, bosom of Abraham); the Summa keeps St. Thomas's five receptacles. See tensions T-98 and T-101 in the code.",
+   "gap": ""
+  },
+  {
+   "id": "why-descended",
+   "locus": "Roman Catechism, Part I, Art. V",
+   "heading": "Why Christ descended: to free the just and to show His power",
+   "src": [
+    {
+     "cat": [
+      "I.05.p05",
+      "I.05.p06",
+      "I.05.p07"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Catechism.theDescentDeliveredOnlyTheHolyFathers",
+    "Magisteriumlib.Catechism.effectOfTheDescent",
+    "Magisteriumlib.Catechism.whereTheSoulWentInEssenceItDelivered",
+    "Magisteriumlib.Catechism.theDescentAgreesWithFinality",
+    "Magisteriumlib.Summa.TertiaPars.theDescentAgreesWithRev27"
+   ],
+   "note": "",
+   "gap": ""
+  },
+  {
+   "id": "rose",
+   "locus": "Roman Catechism, Part I, Art. V",
+   "heading": "\"He arose again\": by His own power, the first to rise to immortal life",
+   "src": [
+    {
+     "cat": [
+      "I.05.p08",
+      "I.05.p09"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Catechism.HistoricalClaimsOfTheCreedDeFidePremises.roseOnTheThirdDay",
+    "Magisteriumlib.Summa.TertiaPars.christRoseByHisOwnPowerAsGodAndWasRaisedByTheFatherAsMan",
+    "Magisteriumlib.Summa.TertiaPars.christIsTheFirstToRiseToImmortalLife",
+    "Magisteriumlib.Summa.TertiaPars.theResurrectionOfChrist"
+   ],
+   "note": "",
+   "gap": ""
+  },
+  {
+   "id": "third-day",
+   "locus": "Roman Catechism, Part I, Art. V",
+   "heading": "\"The third day\"; \"according to the Scriptures\"",
+   "src": [
+    {
+     "cat": [
+      "I.05.p10",
+      "I.05.p11"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Summa.TertiaPars.theThirdDayWasFitting",
+    "Magisteriumlib.Catechism.HistoricalClaimsOfTheCreed.theTombWasEmpty",
+    "Magisteriumlib.Catechism.HistoricalClaimsOfTheCreed.withoutTheResurrectionThePaschalMysteryFails"
+   ],
+   "note": "St. Paul's conditional (1 Cor 15:14-17), quoted here, is stated as logic in the code.",
+   "gap": ""
+  },
+  {
+   "id": "necessity",
+   "locus": "Roman Catechism, Part I, Art. V",
+   "heading": "Why He had to rise",
+   "src": [
+    {
+     "cat": [
+      "I.05.p12",
+      "I.05.p13"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Summa.TertiaPars.theExaltationOfChrist"
+   ],
+   "note": "",
+   "gap": "The reasons of fittingness (justice of God, our faith and hope) are not formalized one by one."
+  },
+  {
+   "id": "advantages",
+   "locus": "Roman Catechism, Part I, Art. V",
+   "heading": "What the Resurrection gives us: efficient cause and model of our rising",
+   "src": [
+    {
+     "cat": [
+      "I.05.p14",
+      "I.05.p15",
+      "I.05.p16",
+      "I.05.p17"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Summa.TertiaPars.theCausalityOfTheResurrection",
+    "Magisteriumlib.Catechism.ResurrectionOfTheDead.theFirstfruitsHaveRisen"
+   ],
+   "note": "",
+   "gap": ""
+  }
+ ]
+}

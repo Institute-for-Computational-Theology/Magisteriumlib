@@ -1,0 +1,145 @@
+{
+ "_notice": "EXPERIMENTAL – AI generated, provided as-is, no warranty. DRAFT – NOT REVIEWED. Alignment of source passages to Lean declarations, chosen by the AI (Claude Opus 5.5) from the names, docstrings and citations in the code; in need of human review. Specified by:  Institute for Computational Theology. Copyright © 2026 Institute for Computational Theology. SPDX-License-Identifier: Apache-2.0. Distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND.",
+ "id": "RomanCatechism_PartI_Art03",
+ "title": "Catechism of the Council of Trent, Part I, Article III: \"Who was conceived of the Holy Ghost, born of the Virgin Mary\"",
+ "codeLabel": "the Catechism modules, Magisteriumlib 0.75.0, with the Summa modules (Prima Pars, Tertia Pars and Supplement) where they formalize the same teaching",
+ "sourceLabel": "The Catechism of the Council of Trent, translated by J. Donovan (New York, Catholic Publication Society), public domain",
+ "sourceNote": "",
+ "onlineText": "https://archive.org/details/cu31924029395799",
+ "modules": [],
+ "segments": [
+  {
+   "id": "conceived",
+   "locus": "Roman Catechism, Part I, Art. III",
+   "heading": "\"Conceived of the Holy Ghost\": the Word made flesh",
+   "src": [
+    {
+     "cat": [
+      "I.03.p01",
+      "I.03.p02"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Catechism.Incarnation.theSonAssumedAHumanNature",
+    "Magisteriumlib.Catechism.Incarnation.onlyTheSonAssumedIt",
+    "Magisteriumlib.Catechism.Incarnation.theFatherDidNotBecomeMan",
+    "Magisteriumlib.Catechism.Incarnation.theHolyGhostDidNotBecomeMan",
+    "Magisteriumlib.Catechism.Incarnation.christIsOnePerson",
+    "Magisteriumlib.Catechism.Incarnation.theTwoNaturesAreDistinct",
+    "Magisteriumlib.Catechism.Incarnation.theHumanNatureRemainsCreated",
+    "Magisteriumlib.Catechism.MarianDoctrines.virginalConception"
+   ],
+   "note": "The rule that the works of God outside Himself are common to the three Persons is used, not stated, here: the Incarnation is the Son's alone as to the term (onlyTheSonAssumedIt).",
+   "gap": ""
+  },
+  {
+   "id": "appropriated",
+   "locus": "Roman Catechism, Part I, Art. III",
+   "heading": "Why the Incarnation is attributed to the Holy Ghost",
+   "src": [
+    {
+     "cat": [
+      "I.03.p03"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Catechism.Incarnation.theHolyGhostIsNotTheFatherOfChrist"
+   ],
+   "note": "Appropriation itself is not a defined notion in the Catechism modules.",
+   "gap": ""
+  },
+  {
+   "id": "instant",
+   "locus": "Roman Catechism, Part I, Art. III",
+   "heading": "In one instant: body formed, soul created, Godhead united; Mother of God; fulness of grace",
+   "src": [
+    {
+     "cat": [
+      "I.03.p04"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Summa.TertiaPars.christWasAnimatedInTheFirstInstant",
+    "Magisteriumlib.Summa.TertiaPars.christWasPerfectFromTheFirstInstant",
+    "Magisteriumlib.Catechism.maryIsTheMotherOfGod",
+    "Magisteriumlib.Summa.TertiaPars.theGraceOfTheHeadIsHabitualGrace"
+   ],
+   "note": "",
+   "gap": ""
+  },
+  {
+   "id": "adoption",
+   "locus": "Roman Catechism, Part I, Art. III",
+   "heading": "Christ is not an adopted son",
+   "src": [
+    {
+     "cat": [
+      "I.03.p05"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Summa.TertiaPars.christAsManIsNotAnAdoptedSon"
+   ],
+   "note": "",
+   "gap": ""
+  },
+  {
+   "id": "fruit-conception",
+   "locus": "Roman Catechism, Part I, Art. III",
+   "heading": "Fruit of the mystery of the conception",
+   "src": [
+    {
+     "cat": [
+      "I.03.p06"
+     ]
+    }
+   ],
+   "decls": [],
+   "note": "",
+   "gap": "Not formalized: exhortation and pastoral application."
+  },
+  {
+   "id": "born",
+   "locus": "Roman Catechism, Part I, Art. III",
+   "heading": "\"Born of the Virgin Mary\": virginity in the birth; the second Eve",
+   "src": [
+    {
+     "cat": [
+      "I.03.p07",
+      "I.03.p08"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Catechism.MarianDoctrines.perpetualVirginity",
+    "Magisteriumlib.Summa.TertiaPars.theThreeMomentsOfVirginity",
+    "Magisteriumlib.Catechism.maryIsTheMotherOfGod",
+    "Magisteriumlib.Summa.TertiaPars.twoNativitiesOfOnePerson"
+   ],
+   "note": "",
+   "gap": "The comparisons Christ/Adam and Mary/Eve are not formalized."
+  },
+  {
+   "id": "types",
+   "locus": "Roman Catechism, Part I, Art. III",
+   "heading": "Types and prophecies; lessons of the Nativity",
+   "src": [
+    {
+     "cat": [
+      "I.03.p09",
+      "I.03.p10",
+      "I.03.p11",
+      "I.03.p12"
+     ]
+    }
+   ],
+   "decls": [],
+   "note": "",
+   "gap": "Figures of the Old Testament and the moral lessons of the Nativity are not formalized."
+  }
+ ]
+}

@@ -1,0 +1,90 @@
+{
+ "_notice": "EXPERIMENTAL – AI generated, provided as-is, no warranty. DRAFT – NOT REVIEWED. Alignment of source passages to Lean declarations, chosen by the AI (Claude Opus 5.5) from the names, docstrings and citations in the code; in need of human review. Specified by:  Institute for Computational Theology. Copyright © 2026 Institute for Computational Theology. SPDX-License-Identifier: Apache-2.0. Distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND.",
+ "id": "RomanCatechism_PartI_Art07",
+ "title": "Catechism of the Council of Trent, Part I, Article VII: \"From thence he shall come to judge the living and the dead\"",
+ "codeLabel": "the Catechism modules, Magisteriumlib 0.75.0, with the Summa modules (Prima Pars, Tertia Pars and Supplement) where they formalize the same teaching",
+ "sourceLabel": "The Catechism of the Council of Trent, translated by J. Donovan (New York, Catholic Publication Society), public domain",
+ "sourceNote": "",
+ "onlineText": "https://archive.org/details/cu31924029395799",
+ "modules": [],
+ "segments": [
+  {
+   "id": "judge",
+   "locus": "Roman Catechism, Part I, Art. VII",
+   "heading": "Christ the Judge; His two comings",
+   "src": [
+    {
+     "cat": [
+      "I.07.p01"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Summa.Supplementum.factsOfTheGeneralJudgement",
+    "Magisteriumlib.Summa.Supplementum.FactsOfTheGeneralJudgement.christJudgesInHisHumanForm"
+   ],
+   "note": "",
+   "gap": ""
+  },
+  {
+   "id": "two-judgements",
+   "locus": "Roman Catechism, Part I, Art. VII",
+   "heading": "The particular and the general judgement; why a general judgement",
+   "src": [
+    {
+     "cat": [
+      "I.07.p02",
+      "I.07.p03",
+      "I.07.p04",
+      "I.07.p05"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Catechism.StateAtDeath.destination",
+    "Magisteriumlib.Summa.Supplementum.FactsOfTheGeneralJudgement.everyDeedIsManifested",
+    "Magisteriumlib.Catechism.afterTheJudgementOnlyEternalStatesRemain",
+    "Magisteriumlib.Summa.Supplementum.theJudgementAgreesWithRev27"
+   ],
+   "note": "The signs before the judgement (preaching of the Gospel, apostasy, Antichrist) are not formalized.",
+   "gap": ""
+  },
+  {
+   "id": "sentence",
+   "locus": "Roman Catechism, Part I, Art. VII",
+   "heading": "The sentence: the pain of loss and the pain of sense, eternal",
+   "src": [
+    {
+     "cat": [
+      "I.07.p06",
+      "I.07.p07"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Catechism.actualMortalSinLeadsToEternalPunishment",
+    "Magisteriumlib.Catechism.StateAtDeath.punishment",
+    "Magisteriumlib.Summa.Supplementum.factsOfThePunishmentOfTheDamned",
+    "Magisteriumlib.Catechism.noOnePassesFromHell",
+    "Magisteriumlib.Catechism.moreMeritMoreGlory"
+   ],
+   "note": "",
+   "gap": ""
+  },
+  {
+   "id": "fruit",
+   "locus": "Roman Catechism, Part I, Art. VII",
+   "heading": "Fruit of this article",
+   "src": [
+    {
+     "cat": [
+      "I.07.p08"
+     ]
+    }
+   ],
+   "decls": [],
+   "note": "",
+   "gap": "Not formalized: exhortation and pastoral application."
+  }
+ ]
+}

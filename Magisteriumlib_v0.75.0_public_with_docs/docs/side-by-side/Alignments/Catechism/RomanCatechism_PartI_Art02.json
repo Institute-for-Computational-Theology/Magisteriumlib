@@ -1,0 +1,121 @@
+{
+ "_notice": "EXPERIMENTAL – AI generated, provided as-is, no warranty. DRAFT – NOT REVIEWED. Alignment of source passages to Lean declarations, chosen by the AI (Claude Opus 5.5) from the names, docstrings and citations in the code; in need of human review. Specified by:  Institute for Computational Theology. Copyright © 2026 Institute for Computational Theology. SPDX-License-Identifier: Apache-2.0. Distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND.",
+ "id": "RomanCatechism_PartI_Art02",
+ "title": "Catechism of the Council of Trent, Part I, Article II: \"And in Jesus Christ, his only Son, our Lord\"",
+ "codeLabel": "the Catechism modules, Magisteriumlib 0.75.0, with the Summa modules (Prima Pars, Tertia Pars and Supplement) where they formalize the same teaching",
+ "sourceLabel": "The Catechism of the Council of Trent, translated by J. Donovan (New York, Catholic Publication Society), public domain",
+ "sourceNote": "",
+ "onlineText": "https://archive.org/details/cu31924029395799",
+ "modules": [],
+ "segments": [
+  {
+   "id": "intro",
+   "locus": "Roman Catechism, Part I, Art. II",
+   "heading": "The blessings of this article; the fall and the promise of a Saviour",
+   "src": [
+    {
+     "cat": [
+      "I.02.intro"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Catechism.theIncarnationWasNecessaryForRestoringMan",
+    "Magisteriumlib.Catechism.theIncarnationWasNotAbsolutelyNecessary",
+    "Magisteriumlib.Catechism.onlyTheWordIncarnateSatisfiesCondignly",
+    "Magisteriumlib.Summa.TertiaPars.christsDescentFromAdam"
+   ],
+   "note": "The promise and the types of the Old Testament are not modelled; the code states why a Redeemer was needed and who alone could satisfy.",
+   "gap": ""
+  },
+  {
+   "id": "jesus",
+   "locus": "Roman Catechism, Part I, Art. II",
+   "heading": "\"Jesus\": the name of Saviour",
+   "src": [
+    {
+     "cat": [
+      "I.02.jesus"
+     ]
+    }
+   ],
+   "decls": [],
+   "note": "",
+   "gap": "The meaning of the name and its Old Testament bearers are not formalized."
+  },
+  {
+   "id": "christ",
+   "locus": "Roman Catechism, Part I, Art. II",
+   "heading": "\"Christ\": prophet, priest and king",
+   "src": [
+    {
+     "cat": [
+      "I.02.christ"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Summa.TertiaPars.christIsThePriestOfTheNewLaw",
+    "Magisteriumlib.Summa.TertiaPars.theSonIsTheOneMediator"
+   ],
+   "note": "",
+   "gap": "The three offices of prophet and king are not formalized; only the priesthood and mediation are."
+  },
+  {
+   "id": "only-son",
+   "locus": "Roman Catechism, Part I, Art. II",
+   "heading": "\"His only Son\": eternal generation and one Person in two natures",
+   "src": [
+    {
+     "cat": [
+      "I.02.only-son"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Catechism.Incarnation.christIsGod",
+    "Magisteriumlib.Catechism.TrinityInTheCreed.sonIsBegottenByTheFather",
+    "Magisteriumlib.Catechism.TrinityInTheCreed.onlyTheSonIsBegottenAndOnlyByTheFather",
+    "Magisteriumlib.Catechism.Incarnation.christIsOnePerson",
+    "Magisteriumlib.Catechism.Incarnation.theSonHasBothNatures",
+    "Magisteriumlib.Summa.TertiaPars.twoNativitiesOfOnePerson",
+    "Magisteriumlib.Catechism.godIsManButTheDivinityIsNotTheHumanity"
+   ],
+   "note": "",
+   "gap": ""
+  },
+  {
+   "id": "our-lord",
+   "locus": "Roman Catechism, Part I, Art. II",
+   "heading": "\"Our Lord\"",
+   "src": [
+    {
+     "cat": [
+      "I.02.our-lord"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Catechism.thisManIsTheCreator",
+    "Magisteriumlib.Summa.TertiaPars.christIsHeadOfAllMenInDegrees"
+   ],
+   "note": "Lordship as God is read through the communication of idioms (this man is the creator); lordship as man through Christ's headship.",
+   "gap": ""
+  },
+  {
+   "id": "exhortation",
+   "locus": "Roman Catechism, Part I, Art. II",
+   "heading": "Exhortation",
+   "src": [
+    {
+     "cat": [
+      "I.02.exhortation"
+     ]
+    }
+   ],
+   "decls": [],
+   "note": "",
+   "gap": "Not formalized: exhortation and pastoral application."
+  }
+ ]
+}

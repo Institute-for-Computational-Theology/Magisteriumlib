@@ -1,0 +1,119 @@
+{
+ "_notice": "EXPERIMENTAL – AI generated, provided as-is, no warranty. DRAFT – NOT REVIEWED. Alignment of source passages to Lean declarations, chosen by the AI (Claude Opus 5.5) from the names, docstrings and citations in the code; in need of human review. Specified by:  Institute for Computational Theology. Copyright © 2026 Institute for Computational Theology. SPDX-License-Identifier: Apache-2.0. Distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND.",
+ "id": "RomanCatechism_PartIV_Ch05",
+ "group": "Catechism of the Council of Trent, Part IV: Prayer and the Lord's Prayer",
+ "short": "IV: 4: bread",
+ "title": "Catechism of the Council of Trent, Part IV: The Fourth Petition: \"Give us this day our daily bread\"",
+ "codeLabel": "the Catechism's modules on prayer and the Lord's Prayer, and their bridge, Magisteriumlib 0.75.0, with the Summa modules they cite (Prima Pars, Prima Secundae, Secunda Secundae, Tertia Pars)",
+ "sourceLabel": "The Catechism of the Council of Trent, translated by J. Donovan (New York, Catholic Publication Society), public domain",
+ "sourceNote": "",
+ "onlineText": "https://archive.org/details/cu31924029395799",
+ "modules": [],
+ "segments": [
+  {
+   "id": "order",
+   "locus": "Roman Catechism, Part IV, The Fourth Petition: \"Give us this day our daily bread\"",
+   "heading": "The fourth and following petitions concern our needs",
+   "src": [
+    {
+     "cat": [
+      "IV.05.p01"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Catechism.Petition.petitionText",
+    "Magisteriumlib.Catechism.Petition.giveUsOurDailyBread",
+    "Magisteriumlib.Catechism.ConcernOfPetition.ourNeeds",
+    "Magisteriumlib.Catechism.Petition.roleInTheOrder",
+    "Magisteriumlib.Catechism.RoleInTheOrder.meansInstrumentally"
+   ],
+   "note": "",
+   "gap": ""
+  },
+  {
+   "id": "temporal",
+   "locus": "Roman Catechism, Part IV, The Fourth Petition: \"Give us this day our daily bread\"",
+   "heading": "How we are to pray for temporal things; why we need them since the Fall",
+   "src": [
+    {
+     "cat": [
+      "IV.05.p02",
+      "IV.05.p03",
+      "IV.05.p04",
+      "IV.05.p05"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Catechism.ThingAskedFor.temporalGood",
+    "Magisteriumlib.Catechism.PetitionaryPrayer.aPrayerForTemporalGoodsIsNotInfalliblyHeard"
+   ],
+   "note": "",
+   "gap": ""
+  },
+  {
+   "id": "words",
+   "locus": "Roman Catechism, Part IV, The Fourth Petition: \"Give us this day our daily bread\"",
+   "heading": "\"Bread\", \"our\", \"daily\", \"give us\", \"this day\"",
+   "src": [
+    {
+     "cat": [
+      "IV.05.p06",
+      "IV.05.p07",
+      "IV.05.p08",
+      "IV.05.p09",
+      "IV.05.p10",
+      "IV.05.p11",
+      "IV.05.p12"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Summa.SecundaSecundae.whenAlmsgivingIsOfPrecept",
+    "Magisteriumlib.Summa.SecundaSecundae.theftAndRobbery"
+   ],
+   "note": "\"Our\" bread is bread obtained \"not by fraud, or injustice, or theft\"; the duty of the rich to share is the precept of alms.",
+   "gap": ""
+  },
+  {
+   "id": "spiritual",
+   "locus": "Roman Catechism, Part IV, The Fourth Petition: \"Give us this day our daily bread\"",
+   "heading": "The spiritual bread: the word of God, Christ, the Eucharist",
+   "src": [
+    {
+     "cat": [
+      "IV.05.p13",
+      "IV.05.p14"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Catechism.eucharistIsMostExcellent",
+    "Magisteriumlib.Catechism.effectsOfTheEucharist",
+    "Magisteriumlib.Catechism.theEucharistMayBeReceivedAgain",
+    "Magisteriumlib.Catechism.theEucharistIsASacramentOfTheLiving"
+   ],
+   "note": "\"We should, also, receive it daily\": the code says the Eucharist may be received again, not how often.",
+   "gap": ""
+  },
+  {
+   "id": "confidence",
+   "locus": "Roman Catechism, Part IV, The Fourth Petition: \"Give us this day our daily bread\"",
+   "heading": "Confidence in God; the duty of the rich",
+   "src": [
+    {
+     "cat": [
+      "IV.05.p15",
+      "IV.05.p16"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Summa.SecundaSecundae.whenAlmsgivingIsOfPrecept"
+   ],
+   "note": "",
+   "gap": "Not formalized: exhortation and pastoral application."
+  }
+ ]
+}

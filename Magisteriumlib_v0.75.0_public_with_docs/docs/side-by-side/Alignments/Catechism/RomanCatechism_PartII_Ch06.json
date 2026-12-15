@@ -1,0 +1,291 @@
+{
+ "_notice": "EXPERIMENTAL – AI generated, provided as-is, no warranty. DRAFT – NOT REVIEWED. Alignment of source passages to Lean declarations, chosen by the AI (Claude Opus 5.5) from the names, docstrings and citations in the code; in need of human review. Specified by:  Institute for Computational Theology. Copyright © 2026 Institute for Computational Theology. SPDX-License-Identifier: Apache-2.0. Distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND.",
+ "id": "RomanCatechism_PartII_Ch06",
+ "group": "Catechism of the Council of Trent, Part II: the Sacraments",
+ "short": "II: Holy Orders",
+ "title": "Catechism of the Council of Trent, Part II: Holy Orders",
+ "codeLabel": "the Catechism modules, Magisteriumlib 0.75.0, with the Tertia Pars and Supplement where they formalize or check the same teaching",
+ "sourceLabel": "The Catechism of the Council of Trent, translated by J. Donovan (New York, Catholic Publication Society), public domain",
+ "sourceNote": "",
+ "onlineText": "https://archive.org/details/cu31924029395799",
+ "modules": [],
+ "segments": [
+  {
+   "id": "intro",
+   "locus": "Roman Catechism, Part II, Holy Orders",
+   "heading": "Why Orders must be explained",
+   "src": [
+    {
+     "cat": [
+      "II.06.p01"
+     ]
+    }
+   ],
+   "decls": [],
+   "note": "",
+   "gap": "Not formalized: exhortation and pastoral application."
+  },
+  {
+   "id": "dignity",
+   "locus": "Roman Catechism, Part II, Holy Orders",
+   "heading": "The dignity of the priesthood",
+   "src": [
+    {
+     "cat": [
+      "II.06.p02"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Catechism.Order.thePriestCanConsecrateAndAbsolve"
+   ],
+   "note": "",
+   "gap": ""
+  },
+  {
+   "id": "call",
+   "locus": "Roman Catechism, Part II, Holy Orders",
+   "heading": "The call to Orders and the right intention",
+   "src": [
+    {
+     "cat": [
+      "II.06.p03",
+      "II.06.p04"
+     ]
+    }
+   ],
+   "decls": [],
+   "note": "",
+   "gap": "Not formalized."
+  },
+  {
+   "id": "power",
+   "locus": "Roman Catechism, Part II, Holy Orders",
+   "heading": "The power of orders and the power of jurisdiction",
+   "src": [
+    {
+     "cat": [
+      "II.06.p05",
+      "II.06.p06"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Catechism.Order.powerConferred",
+    "Magisteriumlib.Catechism.Order.thePriestCanConsecrateAndAbsolve",
+    "Magisteriumlib.Catechism.PenanceAsCelebrated.noAbsolutionWithoutJurisdiction"
+   ],
+   "note": "",
+   "gap": ""
+  },
+  {
+   "id": "sacrament",
+   "locus": "Roman Catechism, Part II, Holy Orders",
+   "heading": "Orders is a Sacrament",
+   "src": [
+    {
+     "cat": [
+      "II.06.p07"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Catechism.OrdinationAsCelebrated.IsValid",
+    "Magisteriumlib.Catechism.OrdinationAsCelebrated.thePriestlyOrdinationIsValid",
+    "Magisteriumlib.Catechism.OrdinationAsCelebrated.noOrdinationWithoutTheImpositionOfHands",
+    "Magisteriumlib.Catechism.OrdinationAsCelebrated.theInstrumentsAreNotRequired",
+    "Magisteriumlib.Summa.Supplementum.theSupplementAndSacramentumOrdinisDifferOnTheMatter"
+   ],
+   "note": "TENSION: the Catechism names the handing of the chalice and paten; the code follows Pius XII, Sacramentum Ordinis (1947), which fixes the matter as the imposition of hands (D-31, T-84). The page shows both.",
+   "gap": ""
+  },
+  {
+   "id": "number",
+   "locus": "Roman Catechism, Part II, Holy Orders",
+   "heading": "The number of orders: seven, minor and holy",
+   "src": [
+    {
+     "cat": [
+      "II.06.p08"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Catechism.Order.thereAreSevenOrdersBelowTheEpiscopate",
+    "Magisteriumlib.Catechism.Order.allOrders",
+    "Magisteriumlib.Catechism.Order.isMajor",
+    "Magisteriumlib.Catechism.Order.everySacramentalOrderIsMajor",
+    "Magisteriumlib.Catechism.Order.theOrdersThatAreCertainlyTheSacrament"
+   ],
+   "note": "",
+   "gap": ""
+  },
+  {
+   "id": "tonsure",
+   "locus": "Roman Catechism, Part II, Holy Orders",
+   "heading": "The tonsure",
+   "src": [
+    {
+     "cat": [
+      "II.06.p09"
+     ]
+    }
+   ],
+   "decls": [],
+   "note": "",
+   "gap": "Not formalized (tonsure is not an order)."
+  },
+  {
+   "id": "minor",
+   "locus": "Roman Catechism, Part II, Holy Orders",
+   "heading": "The minor orders: porter, reader, exorcist, acolyte",
+   "src": [
+    {
+     "cat": [
+      "II.06.p10",
+      "II.06.p11",
+      "II.06.p12",
+      "II.06.p13"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Catechism.Order.status",
+    "Magisteriumlib.Catechism.Order.StatusOfAnOrder"
+   ],
+   "note": "",
+   "gap": "The functions of each order are not formalized."
+  },
+  {
+   "id": "holy",
+   "locus": "Roman Catechism, Part II, Holy Orders",
+   "heading": "The holy orders: sub-deacon and deacon",
+   "src": [
+    {
+     "cat": [
+      "II.06.p14",
+      "II.06.p15"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Catechism.Order.isMajor",
+    "Magisteriumlib.Catechism.Order.status"
+   ],
+   "note": "",
+   "gap": "The functions and the law of continence are not formalized."
+  },
+  {
+   "id": "priesthood",
+   "locus": "Roman Catechism, Part II, Holy Orders",
+   "heading": "The priesthood: internal and external",
+   "src": [
+    {
+     "cat": [
+      "II.06.p16",
+      "II.06.p17",
+      "II.06.p18",
+      "II.06.p19"
+     ]
+    }
+   ],
+   "decls": [],
+   "note": "",
+   "gap": "Not formalized."
+  },
+  {
+   "id": "office",
+   "locus": "Roman Catechism, Part II, Holy Orders",
+   "heading": "The office of the priest and the rite of his ordination",
+   "src": [
+    {
+     "cat": [
+      "II.06.p20",
+      "II.06.p21"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Catechism.WordsOfOrdination.keepTheForm",
+    "Magisteriumlib.Catechism.OrdinationAsCelebrated.aPriestlyOrdination",
+    "Magisteriumlib.Catechism.OrdinationAsCelebrated.aDefectOfFormNullifies"
+   ],
+   "note": "",
+   "gap": ""
+  },
+  {
+   "id": "degrees",
+   "locus": "Roman Catechism, Part II, Holy Orders",
+   "heading": "The degrees of the priesthood; the Sovereign Pontiff",
+   "src": [
+    {
+     "cat": [
+      "II.06.p22",
+      "II.06.p23",
+      "II.06.p24"
+     ]
+    }
+   ],
+   "decls": [],
+   "note": "",
+   "gap": "The hierarchy of jurisdiction is not formalized here."
+  },
+  {
+   "id": "minister",
+   "locus": "Roman Catechism, Part II, Holy Orders",
+   "heading": "The minister of Orders: the bishop",
+   "src": [
+    {
+     "cat": [
+      "II.06.p25"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Catechism.Order.onlyBishopsOrdain",
+    "Magisteriumlib.Catechism.OrdinationAsCelebrated.onlyABishopOrdainsValidly"
+   ],
+   "note": "",
+   "gap": ""
+  },
+  {
+   "id": "candidates",
+   "locus": "Roman Catechism, Part II, Holy Orders",
+   "heading": "The qualifications of candidates",
+   "src": [
+    {
+     "cat": [
+      "II.06.p26",
+      "II.06.p27",
+      "II.06.p28",
+      "II.06.p29"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Catechism.OrdinationAsCelebrated.onlyABaptizedManIsOrdained"
+   ],
+   "note": "",
+   "gap": "Integrity of life, learning, age and irregularities are discipline and are not formalized."
+  },
+  {
+   "id": "effects",
+   "locus": "Roman Catechism, Part II, Holy Orders",
+   "heading": "The effects of Orders: grace and the character",
+   "src": [
+    {
+     "cat": [
+      "II.06.p30"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Catechism.onceAPriestNeverALaymanAgain",
+    "Magisteriumlib.Catechism.OrdinationAsCelebrated.anOrderIsNotConferredTwice",
+    "Magisteriumlib.Catechism.Sacrament.threeSacramentsImprintACharacter"
+   ],
+   "note": "",
+   "gap": ""
+  }
+ ]
+}

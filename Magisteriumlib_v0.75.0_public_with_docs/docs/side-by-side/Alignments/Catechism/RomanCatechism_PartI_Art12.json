@@ -1,0 +1,128 @@
+{
+ "_notice": "EXPERIMENTAL – AI generated, provided as-is, no warranty. DRAFT – NOT REVIEWED. Alignment of source passages to Lean declarations, chosen by the AI (Claude Opus 5.5) from the names, docstrings and citations in the code; in need of human review. Specified by:  Institute for Computational Theology. Copyright © 2026 Institute for Computational Theology. SPDX-License-Identifier: Apache-2.0. Distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND.",
+ "id": "RomanCatechism_PartI_Art12",
+ "title": "Catechism of the Council of Trent, Part I, Article XII: \"Life everlasting\"",
+ "codeLabel": "the Catechism modules, Magisteriumlib 0.75.0, with the Summa modules (Prima Pars, Tertia Pars and Supplement) where they formalize the same teaching",
+ "sourceLabel": "The Catechism of the Council of Trent, translated by J. Donovan (New York, Catholic Publication Society), public domain",
+ "sourceNote": "",
+ "onlineText": "https://archive.org/details/cu31924029395799",
+ "modules": [],
+ "segments": [
+  {
+   "id": "meaning",
+   "locus": "Roman Catechism, Part I, Art. XII",
+   "heading": "\"Life everlasting\": everlasting happiness, not mere continuance",
+   "src": [
+    {
+     "cat": [
+      "I.12.p01",
+      "I.12.p02",
+      "I.12.p03"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Catechism.StateAfterDeath.isEternal"
+   ],
+   "note": "",
+   "gap": ""
+  },
+  {
+   "id": "not-lost",
+   "locus": "Roman Catechism, Part I, Art. XII",
+   "heading": "Happiness once attained is never lost",
+   "src": [
+    {
+     "cat": [
+      "I.12.p04",
+      "I.12.p05"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Summa.PrimaPars.noSequenceOfActsTakesTheBlessedOutOfBeatitude",
+    "Magisteriumlib.Catechism.afterTheJudgementOnlyEternalStatesRemain"
+   ],
+   "note": "",
+   "gap": ""
+  },
+  {
+   "id": "no-evil",
+   "locus": "Roman Catechism, Part I, Art. XII",
+   "heading": "Freedom from every evil, enjoyment of every good",
+   "src": [
+    {
+     "cat": [
+      "I.12.p06",
+      "I.12.p07"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Catechism.everyoneWhoDiesInGraceReachesHeaven"
+   ],
+   "note": "",
+   "gap": ""
+  },
+  {
+   "id": "essential",
+   "locus": "Roman Catechism, Part I, Art. XII",
+   "heading": "Essential happiness: the vision of God, by the light of glory",
+   "src": [
+    {
+     "cat": [
+      "I.12.p08",
+      "I.12.p09",
+      "I.12.p10"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Summa.Supplementum.factsOfTheBeatificVision",
+    "Magisteriumlib.Summa.Supplementum.FactsOfTheBeatificVision.needTheLightOfGlory",
+    "Magisteriumlib.Summa.PrimaPars.noCreatedIntellectComprehendsSubsistentExistence",
+    "Magisteriumlib.Grounding.noCreatedIntellectComprehendsTheGodhead",
+    "Magisteriumlib.Catechism.everyoneWhoDiesInGraceHasGlory"
+   ],
+   "note": "",
+   "gap": ""
+  },
+  {
+   "id": "accessory",
+   "locus": "Roman Catechism, Part I, Art. XII",
+   "heading": "Accessory goods: glory, honour, peace; many mansions",
+   "src": [
+    {
+     "cat": [
+      "I.12.p11",
+      "I.12.p12",
+      "I.12.p13"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Catechism.degreeOfGlory",
+    "Magisteriumlib.Catechism.moreMeritMoreGlory"
+   ],
+   "note": "",
+   "gap": ""
+  },
+  {
+   "id": "means",
+   "locus": "Roman Catechism, Part I, Art. XII",
+   "heading": "How to attain it",
+   "src": [
+    {
+     "cat": [
+      "I.12.p14"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Catechism.onlyCharityRemainsInGlory"
+   ],
+   "note": "",
+   "gap": "Not formalized: exhortation and pastoral application."
+  }
+ ]
+}

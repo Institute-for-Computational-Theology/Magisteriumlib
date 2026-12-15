@@ -1,0 +1,247 @@
+{
+ "_notice": "EXPERIMENTAL – AI generated, provided as-is, no warranty. DRAFT – NOT REVIEWED. Alignment of source passages to Lean declarations, chosen by the AI (Claude Opus 5.5) from the names, docstrings and citations in the code; in need of human review. Specified by:  Institute for Computational Theology. Copyright © 2026 Institute for Computational Theology. SPDX-License-Identifier: Apache-2.0. Distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND.",
+ "id": "RomanCatechism_PartII_Ch00",
+ "group": "Catechism of the Council of Trent, Part II: the Sacraments",
+ "short": "II: Sacraments in general",
+ "title": "Catechism of the Council of Trent, Part II: The Sacraments in general",
+ "codeLabel": "the Catechism modules, Magisteriumlib 0.75.0, with the Tertia Pars and Supplement where they formalize or check the same teaching",
+ "sourceLabel": "The Catechism of the Council of Trent, translated by J. Donovan (New York, Catholic Publication Society), public domain",
+ "sourceNote": "",
+ "onlineText": "https://archive.org/details/cu31924029395799",
+ "modules": [],
+ "segments": [
+  {
+   "id": "intro",
+   "locus": "Roman Catechism, Part II, The Sacraments in general",
+   "heading": "Why the pastor must explain the Sacraments",
+   "src": [
+    {
+     "cat": [
+      "II.00.p01"
+     ]
+    }
+   ],
+   "decls": [],
+   "note": "",
+   "gap": "Not formalized: exhortation and pastoral application."
+  },
+  {
+   "id": "name",
+   "locus": "Roman Catechism, Part II, The Sacraments in general",
+   "heading": "The name \"Sacrament\"",
+   "src": [
+    {
+     "cat": [
+      "II.00.p02"
+     ]
+    }
+   ],
+   "decls": [],
+   "note": "",
+   "gap": "The history of the word (mysterium, sacramentum) is not formalized."
+  },
+  {
+   "id": "definition",
+   "locus": "Roman Catechism, Part II, The Sacraments in general",
+   "heading": "What a Sacrament is: a sign of a sacred thing",
+   "src": [
+    {
+     "cat": [
+      "II.00.p03",
+      "II.00.p04",
+      "II.00.p05",
+      "II.00.p06",
+      "II.00.p07",
+      "II.00.p08"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Catechism.MarksOfASacrament",
+    "Magisteriumlib.Catechism.MarksOfASacrament.IsSacrament",
+    "Magisteriumlib.Catechism.MarksOfASacrament.isSensibleSign",
+    "Magisteriumlib.Catechism.MarksOfASacrament.signifiesSanctification",
+    "Magisteriumlib.Catechism.MarksOfASacrament.effectsSanctification",
+    "Magisteriumlib.Catechism.everySacramentHasTheFourMarks",
+    "Magisteriumlib.Catechism.aSacramentalIsNotASacrament",
+    "Magisteriumlib.Summa.TertiaPars.theSummaOnTheSacramentalSignAgreesWithRev20"
+   ],
+   "note": "The Catechism's definition (a sensible sign that signifies and effects grace, instituted by Christ) is the structure of four marks; natural and conventional signs are not modelled.",
+   "gap": ""
+  },
+  {
+   "id": "signify",
+   "locus": "Roman Catechism, Part II, The Sacraments in general",
+   "heading": "What the Sacraments signify: past, present and future",
+   "src": [
+    {
+     "cat": [
+      "II.00.p09",
+      "II.00.p10",
+      "II.00.p11",
+      "II.00.p12"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Summa.TertiaPars.TimeSignifiedByASacrament",
+    "Magisteriumlib.Catechism.MarksOfASacrament.institutedByChrist"
+   ],
+   "note": "The three times signified are read from the Summa (ST III q. 60 a. 3), which agrees with this passage.",
+   "gap": ""
+  },
+  {
+   "id": "why",
+   "locus": "Roman Catechism, Part II, The Sacraments in general",
+   "heading": "Why the Sacraments were instituted",
+   "src": [
+    {
+     "cat": [
+      "II.00.p13",
+      "II.00.p14",
+      "II.00.p15",
+      "II.00.p16",
+      "II.00.p17",
+      "II.00.p18",
+      "II.00.p19"
+     ]
+    }
+   ],
+   "decls": [],
+   "note": "",
+   "gap": "The reasons of fittingness are not formalized."
+  },
+  {
+   "id": "matter-form",
+   "locus": "Roman Catechism, Part II, The Sacraments in general",
+   "heading": "Matter and form; the ceremonies",
+   "src": [
+    {
+     "cat": [
+      "II.00.p20",
+      "II.00.p21"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Catechism.CelebrationOfASacrament.noSacramentWithoutTheMatter",
+    "Magisteriumlib.Catechism.CelebrationOfASacrament.noSacramentWithoutTheForm",
+    "Magisteriumlib.Catechism.Sacrament.matterSummary",
+    "Magisteriumlib.Catechism.Sacrament.formSummary",
+    "Magisteriumlib.Summa.TertiaPars.PartOfTheSacramentalSign",
+    "Magisteriumlib.Catechism.ComponentOfARite.everyComponentIsListed"
+   ],
+   "note": "",
+   "gap": ""
+  },
+  {
+   "id": "number",
+   "locus": "Roman Catechism, Part II, The Sacraments in general",
+   "heading": "The number of the Sacraments: seven, likened to the stages of bodily life",
+   "src": [
+    {
+     "cat": [
+      "II.00.p22",
+      "II.00.p23",
+      "II.00.p24"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Catechism.Sacrament.thereAreSevenSacraments",
+    "Magisteriumlib.Catechism.Sacrament.everySacramentIsListed",
+    "Magisteriumlib.Catechism.Sacrament.likenedTo",
+    "Magisteriumlib.Catechism.theLikenessIsOneToOne",
+    "Magisteriumlib.Catechism.Sacrament.necessity",
+    "Magisteriumlib.Catechism.onlyBaptismIsNecessaryForEveryone",
+    "Magisteriumlib.Catechism.Sacrament.isMostExcellent",
+    "Magisteriumlib.Summa.TertiaPars.theSummaOnTheNumberOfTheSacramentsAgreesWithRev20"
+   ],
+   "note": "",
+   "gap": ""
+  },
+  {
+   "id": "author",
+   "locus": "Roman Catechism, Part II, The Sacraments in general",
+   "heading": "The author and the ministers of the Sacraments",
+   "src": [
+    {
+     "cat": [
+      "II.00.p25",
+      "II.00.p26",
+      "II.00.p27"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Summa.TertiaPars.godAloneIsThePrincipalCauseOfSacramentalGrace",
+    "Magisteriumlib.Catechism.Sacrament.powerRequiredForValidity",
+    "Magisteriumlib.Catechism.CelebrationOfASacrament.noSacramentWithoutTheIntention",
+    "Magisteriumlib.Catechism.CelebrationOfASacrament.validityDoesNotDependOnTheHolinessOfTheMinister",
+    "Magisteriumlib.Catechism.CelebrationOfASacrament.validityDoesNotDependOnTheFaithOfTheMinister",
+    "Magisteriumlib.Catechism.CelebrationOfASacrament.graceDoesNotDependOnTheMinistersHolinessOrFaith"
+   ],
+   "note": "That an unworthy minister sins grievously (paragraph 27) is not formalized; validity and grace are.",
+   "gap": ""
+  },
+  {
+   "id": "grace",
+   "locus": "Roman Catechism, Part II, The Sacraments in general",
+   "heading": "The first effect: sanctifying grace",
+   "src": [
+    {
+     "cat": [
+      "II.00.p28",
+      "II.00.p29"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Catechism.CelebrationOfASacrament.aValidSacramentWithoutObstacleConfersGrace",
+    "Magisteriumlib.Catechism.CelebrationOfASacrament.anObstacleBlocksGraceNotValidity",
+    "Magisteriumlib.Summa.TertiaPars.onlyTheNewSacramentsCauseGraceExOpereOperato",
+    "Magisteriumlib.Grounding.theCausesInTheSacramentsAgreeWithTrent"
+   ],
+   "note": "",
+   "gap": ""
+  },
+  {
+   "id": "character",
+   "locus": "Roman Catechism, Part II, The Sacraments in general",
+   "heading": "The second effect: the character",
+   "src": [
+    {
+     "cat": [
+      "II.00.p30",
+      "II.00.p31"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Catechism.Sacrament.threeSacramentsImprintACharacter",
+    "Magisteriumlib.Catechism.characterIsNeverLost",
+    "Magisteriumlib.Catechism.aCharacterSacramentIsNotRepeated",
+    "Magisteriumlib.Catechism.threeCharactersAtMost",
+    "Magisteriumlib.Summa.TertiaPars.theSummaOnTheCharacterAgreesWithRev20",
+    "Magisteriumlib.Grounding.aCharacterIsAnAccidentThatRemainsWithTheSoul"
+   ],
+   "note": "",
+   "gap": ""
+  },
+  {
+   "id": "close",
+   "locus": "Roman Catechism, Part II, The Sacraments in general",
+   "heading": "Two things the pastor is to keep in view",
+   "src": [
+    {
+     "cat": [
+      "II.00.p32"
+     ]
+    }
+   ],
+   "decls": [],
+   "note": "",
+   "gap": "Not formalized: exhortation and pastoral application."
+  }
+ ]
+}

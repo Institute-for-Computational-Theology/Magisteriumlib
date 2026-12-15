@@ -1,0 +1,126 @@
+{
+ "_notice": "EXPERIMENTAL – AI generated, provided as-is, no warranty. DRAFT – NOT REVIEWED. Alignment of source passages to Lean declarations, chosen by the AI (Claude Opus 5.5) from the names, docstrings and citations in the code; in need of human review. Specified by:  Institute for Computational Theology. Copyright © 2026 Institute for Computational Theology. SPDX-License-Identifier: Apache-2.0. Distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND.",
+ "id": "RomanCatechism_PartIII_Ch02",
+ "group": "Catechism of the Council of Trent, Part III: the Decalogue",
+ "short": "III: II: the name of God",
+ "title": "Catechism of the Council of Trent, Part III: The Second Commandment",
+ "codeLabel": "the Catechism's Decalogue module, Magisteriumlib 0.75.0, with the Prima Secundae and Secunda Secundae, which formalize the moral content of the commandments",
+ "sourceLabel": "The Catechism of the Council of Trent, translated by J. Donovan (New York, Catholic Publication Society), public domain",
+ "sourceNote": "",
+ "onlineText": "https://archive.org/details/cu31924029395799",
+ "modules": [],
+ "segments": [
+  {
+   "id": "text",
+   "locus": "Roman Catechism, Part III, The Second Commandment",
+   "heading": "The text and its importance",
+   "src": [
+    {
+     "cat": [
+      "III.02.p01",
+      "III.02.p02"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Catechism.Commandment.commandmentText",
+    "Magisteriumlib.Catechism.Commandment.notTakingTheLordsNameInVain"
+   ],
+   "note": "",
+   "gap": ""
+  },
+  {
+   "id": "commands",
+   "locus": "Roman Catechism, Part III, The Second Commandment",
+   "heading": "What it commands; the names of God; how the name is honoured",
+   "src": [
+    {
+     "cat": [
+      "III.02.p03",
+      "III.02.p04",
+      "III.02.p05"
+     ]
+    }
+   ],
+   "decls": [],
+   "note": "",
+   "gap": "Not formalized."
+  },
+  {
+   "id": "oath",
+   "locus": "Roman Catechism, Part III, The Second Commandment",
+   "heading": "What an oath is; its kinds; truth, judgment and justice",
+   "src": [
+    {
+     "cat": [
+      "III.02.p06",
+      "III.02.p07",
+      "III.02.p08",
+      "III.02.p09",
+      "III.02.p10"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Summa.SecundaSecundae.vowsAndOaths"
+   ],
+   "note": "",
+   "gap": ""
+  },
+  {
+   "id": "lawful",
+   "locus": "Roman Catechism, Part III, The Second Commandment",
+   "heading": "Oaths are lawful; the words of Christ explained",
+   "src": [
+    {
+     "cat": [
+      "III.02.p11",
+      "III.02.p12"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Summa.SecundaSecundae.vowsAndOaths"
+   ],
+   "note": "",
+   "gap": ""
+  },
+  {
+   "id": "forbids",
+   "locus": "Roman Catechism, Part III, The Second Commandment",
+   "heading": "What it forbids: perjury, rash oaths, irreverence, blasphemy",
+   "src": [
+    {
+     "cat": [
+      "III.02.p13",
+      "III.02.p14"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Summa.SecundaSecundae.blasphemyIsEvilInSpecies",
+    "Magisteriumlib.Summa.SecundaSecundae.vowsAndOaths"
+   ],
+   "note": "",
+   "gap": ""
+  },
+  {
+   "id": "sanction",
+   "locus": "Roman Catechism, Part III, The Second Commandment",
+   "heading": "\"For the Lord will not hold him guiltless\"",
+   "src": [
+    {
+     "cat": [
+      "III.02.p15",
+      "III.02.p16",
+      "III.02.p17",
+      "III.02.p18"
+     ]
+    }
+   ],
+   "decls": [],
+   "note": "",
+   "gap": "Not formalized: exhortation and pastoral application."
+  }
+ ]
+}

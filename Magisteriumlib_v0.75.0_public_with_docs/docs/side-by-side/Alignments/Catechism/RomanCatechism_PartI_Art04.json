@@ -1,0 +1,192 @@
+{
+ "_notice": "EXPERIMENTAL – AI generated, provided as-is, no warranty. DRAFT – NOT REVIEWED. Alignment of source passages to Lean declarations, chosen by the AI (Claude Opus 5.5) from the names, docstrings and citations in the code; in need of human review. Specified by:  Institute for Computational Theology. Copyright © 2026 Institute for Computational Theology. SPDX-License-Identifier: Apache-2.0. Distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND.",
+ "id": "RomanCatechism_PartI_Art04",
+ "title": "Catechism of the Council of Trent, Part I, Article IV: \"Suffered under Pontius Pilate, was crucified, dead, and buried\"",
+ "codeLabel": "the Catechism modules, Magisteriumlib 0.75.0, with the Summa modules (Prima Pars, Tertia Pars and Supplement) where they formalize the same teaching",
+ "sourceLabel": "The Catechism of the Council of Trent, translated by J. Donovan (New York, Catholic Publication Society), public domain",
+ "sourceNote": "",
+ "onlineText": "https://archive.org/details/cu31924029395799",
+ "modules": [],
+ "segments": [
+  {
+   "id": "suffered",
+   "locus": "Roman Catechism, Part I, Art. IV",
+   "heading": "\"Suffered under Pontius Pilate, was crucified\": the historical fact and the suffering soul",
+   "src": [
+    {
+     "cat": [
+      "I.04.p01",
+      "I.04.p02",
+      "I.04.p03"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Catechism.HistoricalClaimsOfTheCreedDeFidePremises.sufferedUnderPontiusPilate",
+    "Magisteriumlib.Catechism.HistoricalClaimsOfTheCreedDeFidePremises.wasCrucified",
+    "Magisteriumlib.Summa.TertiaPars.theSoulOfChristInThePassion",
+    "Magisteriumlib.Summa.TertiaPars.sufferingAndVisionAtOnce",
+    "Magisteriumlib.Catechism.godSuffered",
+    "Magisteriumlib.Catechism.theDivinityDidNotSuffer",
+    "Magisteriumlib.Catechism.Incarnation.theFatherDidNotSuffer"
+   ],
+   "note": "The historical claims are primitive propositions with an empirical tag (design decision D-04), so evidence can be flagged without touching the grades.",
+   "gap": ""
+  },
+  {
+   "id": "cross",
+   "locus": "Roman Catechism, Part I, Art. IV",
+   "heading": "Why the death of the cross; figures and prophecies",
+   "src": [
+    {
+     "cat": [
+      "I.04.p04"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Summa.TertiaPars.thePassionWasNotAbsolutelyNecessary",
+    "Magisteriumlib.Summa.TertiaPars.thePassionWasNecessaryAs"
+   ],
+   "note": "",
+   "gap": "The congruity of the cross in particular and the Old Testament figures are not formalized."
+  },
+  {
+   "id": "dead",
+   "locus": "Roman Catechism, Part I, Art. IV",
+   "heading": "\"Dead\": the soul separated, the Godhead united to both",
+   "src": [
+    {
+     "cat": [
+      "I.04.p05"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Catechism.HistoricalClaimsOfTheCreedDeFidePremises.diedAndWasBuried",
+    "Magisteriumlib.Summa.TertiaPars.theUnionInTheDeathOfChrist",
+    "Magisteriumlib.Catechism.godDied"
+   ],
+   "note": "",
+   "gap": ""
+  },
+  {
+   "id": "voluntary",
+   "locus": "Roman Catechism, Part I, Art. IV",
+   "heading": "He died freely",
+   "src": [
+    {
+     "cat": [
+      "I.04.p06",
+      "I.04.p07"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Summa.TertiaPars.theCausesOfThePassion"
+   ],
+   "note": "",
+   "gap": "That Christ's death was voluntary is read only through the causes of the Passion."
+  },
+  {
+   "id": "buried",
+   "locus": "Roman Catechism, Part I, Art. IV",
+   "heading": "\"Buried\": God was buried; the body saw no corruption",
+   "src": [
+    {
+     "cat": [
+      "I.04.p08",
+      "I.04.p09"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Summa.TertiaPars.theBodyOfChristSawNoCorruption",
+    "Magisteriumlib.Catechism.godDied",
+    "Magisteriumlib.Summa.TertiaPars.christInTheThreeDays"
+   ],
+   "note": "",
+   "gap": ""
+  },
+  {
+   "id": "who",
+   "locus": "Roman Catechism, Part I, Art. IV",
+   "heading": "Who suffers, and why: the sins of all; the authors of the Passion; delivered by the Father",
+   "src": [
+    {
+     "cat": [
+      "I.04.p10",
+      "I.04.p11",
+      "I.04.p12",
+      "I.04.p13"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Catechism.Incarnation.theSonSatisfiesCondignly",
+    "Magisteriumlib.Catechism.onlyTheWordIncarnateSatisfiesCondignly",
+    "Magisteriumlib.Catechism.aMereCreatureCannotSatisfyCondignly",
+    "Magisteriumlib.Catechism.UniversalRedemption.christDiedForAll",
+    "Magisteriumlib.Summa.TertiaPars.theCausesOfThePassion"
+   ],
+   "note": "",
+   "gap": ""
+  },
+  {
+   "id": "bitterness",
+   "locus": "Roman Catechism, Part I, Art. IV",
+   "heading": "The bitterness of the Passion",
+   "src": [
+    {
+     "cat": [
+      "I.04.p14",
+      "I.04.p15"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Summa.TertiaPars.theSoulOfChristInThePassion",
+    "Magisteriumlib.Summa.TertiaPars.theDefectsChristAssumed"
+   ],
+   "note": "",
+   "gap": ""
+  },
+  {
+   "id": "fruits",
+   "locus": "Roman Catechism, Part I, Art. IV",
+   "heading": "The fruits of the Passion: deliverance, satisfaction, sacrifice, example",
+   "src": [
+    {
+     "cat": [
+      "I.04.p16",
+      "I.04.p17",
+      "I.04.p18"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Summa.TertiaPars.thePassionWorkedInFiveWays",
+    "Magisteriumlib.Summa.TertiaPars.theEffectsOfThePassionAreApplied",
+    "Magisteriumlib.Catechism.UniversalRedemption.christDiedForEachAndTheBenefitRequiresRebirth",
+    "Magisteriumlib.Catechism.Incarnation.theSonHasBothRequirementsOfCondignSatisfaction"
+   ],
+   "note": "",
+   "gap": ""
+  },
+  {
+   "id": "conclusion",
+   "locus": "Roman Catechism, Part I, Art. IV",
+   "heading": "Conclusion",
+   "src": [
+    {
+     "cat": [
+      "I.04.p19"
+     ]
+    }
+   ],
+   "decls": [],
+   "note": "",
+   "gap": "Not formalized: exhortation and pastoral application."
+  }
+ ]
+}

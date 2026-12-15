@@ -1,0 +1,184 @@
+{
+ "_notice": "EXPERIMENTAL – AI generated, provided as-is, no warranty. DRAFT – NOT REVIEWED. Alignment of source passages to Lean declarations, chosen by the AI (Claude Opus 5.5) from the names, docstrings and citations in the code; in need of human review. Specified by:  Institute for Computational Theology. Copyright © 2026 Institute for Computational Theology. SPDX-License-Identifier: Apache-2.0. Distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND.",
+ "id": "RomanCatechism_PartIII_Ch01",
+ "group": "Catechism of the Council of Trent, Part III: the Decalogue",
+ "short": "III: I: strange gods",
+ "title": "Catechism of the Council of Trent, Part III: The First Commandment",
+ "codeLabel": "the Catechism's Decalogue module, Magisteriumlib 0.75.0, with the Prima Secundae and Secunda Secundae, which formalize the moral content of the commandments",
+ "sourceLabel": "The Catechism of the Council of Trent, translated by J. Donovan (New York, Catholic Publication Society), public domain",
+ "sourceNote": "",
+ "onlineText": "https://archive.org/details/cu31924029395799",
+ "modules": [],
+ "segments": [
+  {
+   "id": "text",
+   "locus": "Roman Catechism, Part III, The First Commandment",
+   "heading": "The text of the commandment",
+   "src": [
+    {
+     "cat": [
+      "III.01.p01"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Catechism.Commandment.commandmentText",
+    "Magisteriumlib.Catechism.Commandment.noStrangeGods"
+   ],
+   "note": "",
+   "gap": ""
+  },
+  {
+   "id": "israel",
+   "locus": "Roman Catechism, Part III, The First Commandment",
+   "heading": "The Law and the people of Israel",
+   "src": [
+    {
+     "cat": [
+      "III.01.p02",
+      "III.01.p03",
+      "III.01.p04",
+      "III.01.p05",
+      "III.01.p06"
+     ]
+    }
+   ],
+   "decls": [],
+   "note": "",
+   "gap": "The history of Israel is not formalized."
+  },
+  {
+   "id": "lord",
+   "locus": "Roman Catechism, Part III, The First Commandment",
+   "heading": "\"I am the Lord thy God\"; \"who brought thee out of Egypt\"",
+   "src": [
+    {
+     "cat": [
+      "III.01.p07",
+      "III.01.p08"
+     ]
+    }
+   ],
+   "decls": [],
+   "note": "",
+   "gap": "Not formalized: exhortation and pastoral application."
+  },
+  {
+   "id": "two-fold",
+   "locus": "Roman Catechism, Part III, The First Commandment",
+   "heading": "The precept is two-fold: worship God by faith, hope and charity; no strange gods",
+   "src": [
+    {
+     "cat": [
+      "III.01.p09",
+      "III.01.p10",
+      "III.01.p11",
+      "III.01.p12"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Catechism.ObjectOfLove",
+    "Magisteriumlib.Summa.SecundaSecundae.idolatryIsTheGravestSuperstition",
+    "Magisteriumlib.Grounding.idolatryGivesToACreatureWhatIsDueToGodAlone",
+    "Magisteriumlib.Summa.SecundaSecundae.theDecalogueIsThePreceptsOfJustice"
+   ],
+   "note": "Superstition, divination and despair as sins against faith and hope are in the Summa modules on those virtues.",
+   "gap": ""
+  },
+  {
+   "id": "saints",
+   "locus": "Roman Catechism, Part III, The First Commandment",
+   "heading": "The honour and invocation of angels and saints",
+   "src": [
+    {
+     "cat": [
+      "III.01.p13",
+      "III.01.p14",
+      "III.01.p15",
+      "III.01.p16"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Catechism.PetitionaryPrayer.prayerToGodAndInvocationOfTheSaintsAreGoodInSpecies",
+    "Magisteriumlib.Summa.SecundaSecundae.hopeRestsOnGodAndOnTheSaintsAsInstruments"
+   ],
+   "note": "Relative honour (dulia) versus the worship due to God alone is not a separate type in the code.",
+   "gap": ""
+  },
+  {
+   "id": "relics",
+   "locus": "Roman Catechism, Part III, The First Commandment",
+   "heading": "Relics and miracles at the tombs of the saints",
+   "src": [
+    {
+     "cat": [
+      "III.01.p17"
+     ]
+    }
+   ],
+   "decls": [],
+   "note": "",
+   "gap": "Not formalized."
+  },
+  {
+   "id": "images",
+   "locus": "Roman Catechism, Part III, The First Commandment",
+   "heading": "\"Thou shalt not make to thyself a graven thing\": images",
+   "src": [
+    {
+     "cat": [
+      "III.01.p18",
+      "III.01.p19",
+      "III.01.p20",
+      "III.01.p21"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Summa.TertiaPars.theHonourOfAnImagePassesToThePrototype",
+    "Magisteriumlib.Summa.TertiaPars.theCultOfImagesUnderD27"
+   ],
+   "note": "D-27: the councils' wording (honour passes to the prototype) is the core; the Catechism's counting of the commandments (St. Augustine) is followed by the Commandment type.",
+   "gap": ""
+  },
+  {
+   "id": "sanction",
+   "locus": "Roman Catechism, Part III, The First Commandment",
+   "heading": "\"Mighty, jealous\": the sanction attached to the commandments",
+   "src": [
+    {
+     "cat": [
+      "III.01.p22",
+      "III.01.p23",
+      "III.01.p24",
+      "III.01.p25",
+      "III.01.p26",
+      "III.01.p27"
+     ]
+    }
+   ],
+   "decls": [],
+   "note": "",
+   "gap": "The sanction and the visiting of iniquity are not formalized."
+  },
+  {
+   "id": "hate-love",
+   "locus": "Roman Catechism, Part III, The First Commandment",
+   "heading": "\"Of them that hate me ... that love me\"",
+   "src": [
+    {
+     "cat": [
+      "III.01.p28"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Catechism.ObjectOfLove"
+   ],
+   "note": "",
+   "gap": ""
+  }
+ ]
+}

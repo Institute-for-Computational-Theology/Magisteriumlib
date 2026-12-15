@@ -1,0 +1,128 @@
+{
+ "_notice": "EXPERIMENTAL – AI generated, provided as-is, no warranty. DRAFT – NOT REVIEWED. Alignment of source passages to Lean declarations, chosen by the AI (Claude Opus 5.5) from the names, docstrings and citations in the code; in need of human review. Specified by:  Institute for Computational Theology. Copyright © 2026 Institute for Computational Theology. SPDX-License-Identifier: Apache-2.0. Distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND.",
+ "id": "RomanCatechism_PartIII_Ch05",
+ "group": "Catechism of the Council of Trent, Part III: the Decalogue",
+ "short": "III: V: killing",
+ "title": "Catechism of the Council of Trent, Part III: The Fifth Commandment",
+ "codeLabel": "the Catechism's Decalogue module, Magisteriumlib 0.75.0, with the Prima Secundae and Secunda Secundae, which formalize the moral content of the commandments",
+ "sourceLabel": "The Catechism of the Council of Trent, translated by J. Donovan (New York, Catholic Publication Society), public domain",
+ "sourceNote": "",
+ "onlineText": "https://archive.org/details/cu31924029395799",
+ "modules": [],
+ "segments": [
+  {
+   "id": "text",
+   "locus": "Roman Catechism, Part III, The Fifth Commandment",
+   "heading": "The text; why it must be explained; its two-fold obligation",
+   "src": [
+    {
+     "cat": [
+      "III.05.p01",
+      "III.05.p02",
+      "III.05.p03"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Catechism.Commandment.commandmentText",
+    "Magisteriumlib.Catechism.Commandment.notKilling"
+   ],
+   "note": "",
+   "gap": ""
+  },
+  {
+   "id": "lawful",
+   "locus": "Roman Catechism, Part III, The Fifth Commandment",
+   "heading": "What killing is not forbidden: animals, the magistrate, the just war, accident, self-defence",
+   "src": [
+    {
+     "cat": [
+      "III.05.p04",
+      "III.05.p05",
+      "III.05.p06"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Summa.SecundaSecundae.whichKillingsAreLawful",
+    "Magisteriumlib.Summa.SecundaSecundae.aWarLackingAConditionIsUnjust",
+    "Magisteriumlib.Summa.SecundaSecundae.selfDefenceAsDoubleEffect",
+    "Magisteriumlib.Summa.SecundaSecundae.aPrivatePersonMayNotIntendTheDeath"
+   ],
+   "note": "D-11 (capital punishment by circumstances) and D-24 (St. Thomas's structure of self-defence in the core, proportion in the prudential layer) govern these rows.",
+   "gap": ""
+  },
+  {
+   "id": "forbids",
+   "locus": "Roman Catechism, Part III, The Fifth Commandment",
+   "heading": "What it forbids: every person, suicide, every means; anger and hatred",
+   "src": [
+    {
+     "cat": [
+      "III.05.p07",
+      "III.05.p08"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Summa.SecundaSecundae.whichKillingsAreLawful",
+    "Magisteriumlib.Summa.SecundaSecundae.aPrivatePersonMayNotIntendTheDeath"
+   ],
+   "note": "",
+   "gap": "Anger and contumely as sins against this commandment are not formalized here."
+  },
+  {
+   "id": "enormity",
+   "locus": "Roman Catechism, Part III, The Fifth Commandment",
+   "heading": "The enormity of murder",
+   "src": [
+    {
+     "cat": [
+      "III.05.p09"
+     ]
+    }
+   ],
+   "decls": [],
+   "note": "",
+   "gap": "Not formalized: exhortation and pastoral application."
+  },
+  {
+   "id": "charity",
+   "locus": "Roman Catechism, Part III, The Fifth Commandment",
+   "heading": "What it commands: peace, charity, beneficence, love of enemies",
+   "src": [
+    {
+     "cat": [
+      "III.05.p10",
+      "III.05.p11"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Summa.SecundaSecundae.whomCharityLoves",
+    "Magisteriumlib.Summa.SecundaSecundae.theOrderOfCharity"
+   ],
+   "note": "",
+   "gap": ""
+  },
+  {
+   "id": "forgiveness",
+   "locus": "Roman Catechism, Part III, The Fifth Commandment",
+   "heading": "The forgiveness of injuries, and remedies against hatred",
+   "src": [
+    {
+     "cat": [
+      "III.05.p12",
+      "III.05.p13",
+      "III.05.p14",
+      "III.05.p15",
+      "III.05.p16"
+     ]
+    }
+   ],
+   "decls": [],
+   "note": "",
+   "gap": "Not formalized: exhortation and pastoral application."
+  }
+ ]
+}

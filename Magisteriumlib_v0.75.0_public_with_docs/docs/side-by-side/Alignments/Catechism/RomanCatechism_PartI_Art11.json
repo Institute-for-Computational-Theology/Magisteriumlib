@@ -1,0 +1,151 @@
+{
+ "_notice": "EXPERIMENTAL – AI generated, provided as-is, no warranty. DRAFT – NOT REVIEWED. Alignment of source passages to Lean declarations, chosen by the AI (Claude Opus 5.5) from the names, docstrings and citations in the code; in need of human review. Specified by:  Institute for Computational Theology. Copyright © 2026 Institute for Computational Theology. SPDX-License-Identifier: Apache-2.0. Distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND.",
+ "id": "RomanCatechism_PartI_Art11",
+ "title": "Catechism of the Council of Trent, Part I, Article XI: \"The resurrection of the body\"",
+ "codeLabel": "the Catechism modules, Magisteriumlib 0.75.0, with the Summa modules (Prima Pars, Tertia Pars and Supplement) where they formalize the same teaching",
+ "sourceLabel": "The Catechism of the Council of Trent, translated by J. Donovan (New York, Catholic Publication Society), public domain",
+ "sourceNote": "",
+ "onlineText": "https://archive.org/details/cu31924029395799",
+ "modules": [],
+ "segments": [
+  {
+   "id": "why-body",
+   "locus": "Roman Catechism, Part I, Art. XI",
+   "heading": "Why \"of the body\": the soul is immortal",
+   "src": [
+    {
+     "cat": [
+      "I.11.p01",
+      "I.11.p02"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Grounding.ResurrectionReadInTheMetaphysics.theSameSoulInformsTheRisen"
+   ],
+   "note": "",
+   "gap": ""
+  },
+  {
+   "id": "proofs",
+   "locus": "Roman Catechism, Part I, Art. XI",
+   "heading": "Proofs from Scripture, analogy and reason",
+   "src": [
+    {
+     "cat": [
+      "I.11.p03",
+      "I.11.p04",
+      "I.11.p05",
+      "I.11.p06"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Catechism.ResurrectionOfTheDead.paulsArgument",
+    "Magisteriumlib.Grounding.ResurrectionReadInTheMetaphysics.theRisenIsAMan"
+   ],
+   "note": "The argument that the soul's separation is against nature is read in the metaphysics (the risen is a man because the same soul informs a body).",
+   "gap": ""
+  },
+  {
+   "id": "all",
+   "locus": "Roman Catechism, Part I, Art. XI",
+   "heading": "All shall rise; all shall die first",
+   "src": [
+    {
+     "cat": [
+      "I.11.p07",
+      "I.11.p08",
+      "I.11.p09"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Catechism.ResurrectionOfTheDead.allWillRise"
+   ],
+   "note": "Whether those alive at the end die first is given as the more probable opinion; not formalized.",
+   "gap": ""
+  },
+  {
+   "id": "same-body",
+   "locus": "Roman Catechism, Part I, Art. XI",
+   "heading": "The same body, whole and perfect",
+   "src": [
+    {
+     "cat": [
+      "I.11.p10",
+      "I.11.p11",
+      "I.11.p12",
+      "I.11.p13",
+      "I.11.p14"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Catechism.ResurrectionOfTheDead.eachRisesWithHisOwnBody",
+    "Magisteriumlib.Catechism.ResurrectionOfTheDead.everyoneRisesWithTheBodyHeNowBears",
+    "Magisteriumlib.Summa.Supplementum.theResurrectionAgreesWithRev27"
+   ],
+   "note": "",
+   "gap": ""
+  },
+  {
+   "id": "immortal",
+   "locus": "Roman Catechism, Part I, Art. XI",
+   "heading": "Immortality for all",
+   "src": [
+    {
+     "cat": [
+      "I.11.p15"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Catechism.risenBodyIsImmortal"
+   ],
+   "note": "",
+   "gap": ""
+  },
+  {
+   "id": "gifts",
+   "locus": "Roman Catechism, Part I, Art. XI",
+   "heading": "The four gifts of the glorious body",
+   "src": [
+    {
+     "cat": [
+      "I.11.p16",
+      "I.11.p17",
+      "I.11.p18",
+      "I.11.p19"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Catechism.GiftOfTheGloriousBody",
+    "Magisteriumlib.Catechism.giftsOfTheRisenBody",
+    "Magisteriumlib.Catechism.theBlessedHaveTheFourGiftsAndTheDamnedNone",
+    "Magisteriumlib.Summa.Supplementum.giftsAsInTheSupplement",
+    "Magisteriumlib.Summa.TertiaPars.theClarityOfTheTransfiguration"
+   ],
+   "note": "The Catechism makes brightness unequal among the saints; the code records the four gifts but not their degrees.",
+   "gap": ""
+  },
+  {
+   "id": "fruit",
+   "locus": "Roman Catechism, Part I, Art. XI",
+   "heading": "Fruit of this article",
+   "src": [
+    {
+     "cat": [
+      "I.11.p20",
+      "I.11.p21",
+      "I.11.p22"
+     ]
+    }
+   ],
+   "decls": [],
+   "note": "",
+   "gap": "Not formalized: exhortation and pastoral application."
+  }
+ ]
+}

@@ -1,0 +1,155 @@
+{
+ "_notice": "EXPERIMENTAL – AI generated, provided as-is, no warranty. DRAFT – NOT REVIEWED. Alignment of source passages to Lean declarations, chosen by the AI (Claude Opus 5.5) from the names, docstrings and citations in the code; in need of human review. Specified by:  Institute for Computational Theology. Copyright © 2026 Institute for Computational Theology. SPDX-License-Identifier: Apache-2.0. Distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND.",
+ "id": "RomanCatechism_PartII_Ch02",
+ "group": "Catechism of the Council of Trent, Part II: the Sacraments",
+ "short": "II: Confirmation",
+ "title": "Catechism of the Council of Trent, Part II: Confirmation",
+ "codeLabel": "the Catechism modules, Magisteriumlib 0.75.0, with the Tertia Pars and Supplement where they formalize or check the same teaching",
+ "sourceLabel": "The Catechism of the Council of Trent, translated by J. Donovan (New York, Catholic Publication Society), public domain",
+ "sourceNote": "",
+ "onlineText": "https://archive.org/details/cu31924029395799",
+ "modules": [],
+ "segments": [
+  {
+   "id": "intro",
+   "locus": "Roman Catechism, Part II, Confirmation",
+   "heading": "Why Confirmation must be explained",
+   "src": [
+    {
+     "cat": [
+      "II.02.p01"
+     ]
+    }
+   ],
+   "decls": [],
+   "note": "",
+   "gap": "Not formalized: exhortation and pastoral application."
+  },
+  {
+   "id": "sacrament",
+   "locus": "Roman Catechism, Part II, Confirmation",
+   "heading": "The name; Confirmation is a true Sacrament distinct from Baptism",
+   "src": [
+    {
+     "cat": [
+      "II.02.p02",
+      "II.02.p03",
+      "II.02.p04"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Catechism.Sacrament.thereAreSevenSacraments",
+    "Magisteriumlib.Catechism.ConfirmationAsCelebrated.IsValid",
+    "Magisteriumlib.Summa.TertiaPars.theSummaOnConfirmationAgreesWithRev21"
+   ],
+   "note": "",
+   "gap": ""
+  },
+  {
+   "id": "matter",
+   "locus": "Roman Catechism, Part II, Confirmation",
+   "heading": "The institution and the matter: chrism consecrated by the bishop",
+   "src": [
+    {
+     "cat": [
+      "II.02.p05",
+      "II.02.p06"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Catechism.isCertainlyTheMatterOfConfirmation",
+    "Magisteriumlib.Catechism.ConfirmationAsCelebrated.noConfirmationWithoutChrism",
+    "Magisteriumlib.Catechism.OilUsedForConfirmation"
+   ],
+   "note": "",
+   "gap": "The meaning of oil and balsam is not formalized."
+  },
+  {
+   "id": "form-minister",
+   "locus": "Roman Catechism, Part II, Confirmation",
+   "heading": "The form and the minister",
+   "src": [
+    {
+     "cat": [
+      "II.02.p07",
+      "II.02.p08"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Catechism.latinFormOfConfirmation",
+    "Magisteriumlib.Catechism.WordsOfConfirmation.keepTheForm",
+    "Magisteriumlib.Catechism.MinisterOfConfirmation",
+    "Magisteriumlib.Catechism.ConfirmationAsCelebrated.aPriestWithoutFacultyDoesNotConfirm",
+    "Magisteriumlib.Catechism.ConfirmationAsCelebrated.aDyingChildConfirmedByTheParishPriest"
+   ],
+   "note": "The Catechism names the bishop as the ordinary minister; the code also models the priest with a faculty (extraordinary minister).",
+   "gap": ""
+  },
+  {
+   "id": "recipients",
+   "locus": "Roman Catechism, Part II, Confirmation",
+   "heading": "Sponsors; who are to be confirmed",
+   "src": [
+    {
+     "cat": [
+      "II.02.p09",
+      "II.02.p10",
+      "II.02.p11",
+      "II.02.p12"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Catechism.ConfirmationAsCelebrated.confirmationRequiresBaptism",
+    "Magisteriumlib.Catechism.ConfirmationAsCelebrated.aChildConfirmedByTheBishop",
+    "Magisteriumlib.Catechism.ConfirmationAsCelebrated.bothExampleConfirmationsAreValid"
+   ],
+   "note": "",
+   "gap": "Sponsors and the right age are not formalized."
+  },
+  {
+   "id": "effects",
+   "locus": "Roman Catechism, Part II, Confirmation",
+   "heading": "The effects: strength, increase of grace, the character",
+   "src": [
+    {
+     "cat": [
+      "II.02.p13",
+      "II.02.p14",
+      "II.02.p15",
+      "II.02.p16",
+      "II.02.p17"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Catechism.effectsOfConfirmation",
+    "Magisteriumlib.Catechism.EffectsOfConfirmation",
+    "Magisteriumlib.Catechism.confirmationEffectsAgreeWithTheGeneralAccount",
+    "Magisteriumlib.Catechism.ConfirmationAsCelebrated.confirmationIsNotRepeated"
+   ],
+   "note": "",
+   "gap": ""
+  },
+  {
+   "id": "ceremonies",
+   "locus": "Roman Catechism, Part II, Confirmation",
+   "heading": "The ceremonies of Confirmation",
+   "src": [
+    {
+     "cat": [
+      "II.02.p18",
+      "II.02.p19",
+      "II.02.p20"
+     ]
+    }
+   ],
+   "decls": [],
+   "note": "",
+   "gap": "Not formalized: the ceremonies are described, not modelled (the code lists kinds of rite components only)."
+  }
+ ]
+}

@@ -1,0 +1,85 @@
+{
+ "_notice": "EXPERIMENTAL – AI generated, provided as-is, no warranty. DRAFT – NOT REVIEWED. Alignment of source passages to Lean declarations, chosen by the AI (Claude Opus 5.5) from the names, docstrings and citations in the code; in need of human review. Specified by:  Institute for Computational Theology. Copyright © 2026 Institute for Computational Theology. SPDX-License-Identifier: Apache-2.0. Distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND.",
+ "id": "RomanCatechism_PartI_Art06",
+ "title": "Catechism of the Council of Trent, Part I, Article VI: \"He ascended into heaven, sitteth at the right hand of God the Father Almighty\"",
+ "codeLabel": "the Catechism modules, Magisteriumlib 0.75.0, with the Summa modules (Prima Pars, Tertia Pars and Supplement) where they formalize the same teaching",
+ "sourceLabel": "The Catechism of the Council of Trent, translated by J. Donovan (New York, Catholic Publication Society), public domain",
+ "sourceNote": "",
+ "onlineText": "https://archive.org/details/cu31924029395799",
+ "modules": [],
+ "segments": [
+  {
+   "id": "ascended",
+   "locus": "Roman Catechism, Part I, Art. VI",
+   "heading": "\"He ascended into heaven\": as man, by His own power",
+   "src": [
+    {
+     "cat": [
+      "I.06.p01",
+      "I.06.p02",
+      "I.06.p03"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Summa.TertiaPars.theExaltationOfChrist"
+   ],
+   "note": "",
+   "gap": "The Ascension has no declaration of its own in the Catechism modules; the Tertia Pars has the Ascension only as a stage of the exaltation of Christ (constructor ascended) and the Creed module as an article (ascendedIntoHeaven), with no further declaration."
+  },
+  {
+   "id": "right-hand",
+   "locus": "Roman Catechism, Part I, Art. VI",
+   "heading": "\"Sitteth at the right hand\": a figure for royal power and glory",
+   "src": [
+    {
+     "cat": [
+      "I.06.p04"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Summa.TertiaPars.theExaltationOfChrist"
+   ],
+   "note": "",
+   "gap": "The figurative reading of \"right hand\" is not formalized."
+  },
+  {
+   "id": "why",
+   "locus": "Roman Catechism, Part I, Art. VI",
+   "heading": "Why He ascended: His kingdom, our advocate, the sending of the Holy Ghost",
+   "src": [
+    {
+     "cat": [
+      "I.06.p05",
+      "I.06.p06",
+      "I.06.p07"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Summa.TertiaPars.theSonIsTheOneMediator"
+   ],
+   "note": "",
+   "gap": "Not formalized beyond Christ as the one mediator."
+  },
+  {
+   "id": "advantages",
+   "locus": "Roman Catechism, Part I, Art. VI",
+   "heading": "Advantages of the Ascension: faith, hope, love; the Church",
+   "src": [
+    {
+     "cat": [
+      "I.06.p08",
+      "I.06.p09",
+      "I.06.p10",
+      "I.06.p11"
+     ]
+    }
+   ],
+   "decls": [],
+   "note": "",
+   "gap": "Not formalized: exhortation and pastoral application."
+  }
+ ]
+}

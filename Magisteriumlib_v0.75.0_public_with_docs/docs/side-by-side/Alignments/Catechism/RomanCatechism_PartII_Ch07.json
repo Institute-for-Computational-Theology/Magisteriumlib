@@ -1,0 +1,246 @@
+{
+ "_notice": "EXPERIMENTAL – AI generated, provided as-is, no warranty. DRAFT – NOT REVIEWED. Alignment of source passages to Lean declarations, chosen by the AI (Claude Opus 5.5) from the names, docstrings and citations in the code; in need of human review. Specified by:  Institute for Computational Theology. Copyright © 2026 Institute for Computational Theology. SPDX-License-Identifier: Apache-2.0. Distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND.",
+ "id": "RomanCatechism_PartII_Ch07",
+ "group": "Catechism of the Council of Trent, Part II: the Sacraments",
+ "short": "II: Matrimony",
+ "title": "Catechism of the Council of Trent, Part II: Matrimony",
+ "codeLabel": "the Catechism modules, Magisteriumlib 0.75.0, with the Tertia Pars and Supplement where they formalize or check the same teaching",
+ "sourceLabel": "The Catechism of the Council of Trent, translated by J. Donovan (New York, Catholic Publication Society), public domain",
+ "sourceNote": "",
+ "onlineText": "https://archive.org/details/cu31924029395799",
+ "modules": [],
+ "segments": [
+  {
+   "id": "intro",
+   "locus": "Roman Catechism, Part II, Matrimony",
+   "heading": "Virginity and marriage",
+   "src": [
+    {
+     "cat": [
+      "II.07.p01"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Catechism.unityIndissolubilityAndTheBetterState"
+   ],
+   "note": "",
+   "gap": ""
+  },
+  {
+   "id": "definition",
+   "locus": "Roman Catechism, Part II, Matrimony",
+   "heading": "The name and definition of marriage; consent",
+   "src": [
+    {
+     "cat": [
+      "II.07.p02",
+      "II.07.p03",
+      "II.07.p04",
+      "II.07.p05"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Catechism.MarriageAsContracted",
+    "Magisteriumlib.Catechism.MarriageAsContracted.IsValid",
+    "Magisteriumlib.Catechism.MarriageAsContracted.consentIsMarital",
+    "Magisteriumlib.Catechism.MarriageAsContracted.excludingAnEssentialPropertyInvalidates",
+    "Magisteriumlib.Catechism.MarriageAsContracted.examplesOfMarriages"
+   ],
+   "note": "Consent in words of the present time is folded into consentIsMarital.",
+   "gap": ""
+  },
+  {
+   "id": "natural",
+   "locus": "Roman Catechism, Part II, Matrimony",
+   "heading": "Marriage as a natural contract, instituted by God",
+   "src": [
+    {
+     "cat": [
+      "II.07.p06",
+      "II.07.p07"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Catechism.MarriageAsContracted.twoUnbaptizedPersonsMarried",
+    "Magisteriumlib.Catechism.unityIndissolubilityAndTheBetterState"
+   ],
+   "note": "",
+   "gap": ""
+  },
+  {
+   "id": "ends",
+   "locus": "Roman Catechism, Part II, Matrimony",
+   "heading": "The ends of marriage",
+   "src": [
+    {
+     "cat": [
+      "II.07.p08"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Catechism.EndOfMarriage",
+    "Magisteriumlib.Catechism.EndOfMarriage.isPrimary",
+    "Magisteriumlib.Catechism.theSecondaryEndsAreSubordinate"
+   ],
+   "note": "",
+   "gap": ""
+  },
+  {
+   "id": "sacrament",
+   "locus": "Roman Catechism, Part II, Matrimony",
+   "heading": "Marriage as a Sacrament",
+   "src": [
+    {
+     "cat": [
+      "II.07.p09",
+      "II.07.p10",
+      "II.07.p11",
+      "II.07.p12"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Catechism.MarriageAsContracted.aValidMarriageOfTheBaptizedIsASacrament",
+    "Magisteriumlib.Catechism.MarriageAsContracted.isSacramentIffGeneralValidityAndForm",
+    "Magisteriumlib.Catechism.MarriageAsContracted.IsSacrament",
+    "Magisteriumlib.Summa.Supplementum.theSupplementOnMatrimonyAgreesWithRev21"
+   ],
+   "note": "",
+   "gap": ""
+  },
+  {
+   "id": "unity",
+   "locus": "Roman Catechism, Part II, Matrimony",
+   "heading": "Unity and indissolubility",
+   "src": [
+    {
+     "cat": [
+      "II.07.p13",
+      "II.07.p14"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Catechism.MarriageAsContracted.aPriorBondAlwaysInvalidates",
+    "Magisteriumlib.Catechism.aRatifiedAndConsummatedMarriageIsNeverDissolved",
+    "Magisteriumlib.Catechism.adulteryNeverDissolvesTheBond",
+    "Magisteriumlib.Catechism.civilDivorceNeverDissolvesTheBond",
+    "Magisteriumlib.Catechism.isDissolvedBy",
+    "Magisteriumlib.Catechism.solemnProfessionDissolvesAnUnconsummatedMarriage"
+   ],
+   "note": "Dissolution of an unconsummated marriage by solemn profession comes from Trent, not from this passage.",
+   "gap": ""
+  },
+  {
+   "id": "goods",
+   "locus": "Roman Catechism, Part II, Matrimony",
+   "heading": "The three blessings: offspring, faith, sacrament",
+   "src": [
+    {
+     "cat": [
+      "II.07.p15",
+      "II.07.p16",
+      "II.07.p17"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Summa.Supplementum.GoodOfMarriage",
+    "Magisteriumlib.Summa.TertiaPars.GoodOfMarriage"
+   ],
+   "note": "",
+   "gap": ""
+  },
+  {
+   "id": "duties",
+   "locus": "Roman Catechism, Part II, Matrimony",
+   "heading": "The duties of husband and wife",
+   "src": [
+    {
+     "cat": [
+      "II.07.p18"
+     ]
+    }
+   ],
+   "decls": [],
+   "note": "",
+   "gap": "Not formalized."
+  },
+  {
+   "id": "rites",
+   "locus": "Roman Catechism, Part II, Matrimony",
+   "heading": "The rites; the presence of the parish priest and witnesses",
+   "src": [
+    {
+     "cat": [
+      "II.07.p19"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Catechism.MarriageAsContracted.omittingTheCanonicalFormInvalidates",
+    "Magisteriumlib.Catechism.MarriageAsContracted.formIsSatisfied",
+    "Magisteriumlib.Catechism.MarriageAsContracted.twoCatholicsMarriedInChurch"
+   ],
+   "note": "",
+   "gap": ""
+  },
+  {
+   "id": "impediments",
+   "locus": "Roman Catechism, Part II, Matrimony",
+   "heading": "The impediments of marriage",
+   "src": [
+    {
+     "cat": [
+      "II.07.p20"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Catechism.DirimentImpediment",
+    "Magisteriumlib.Catechism.DirimentImpediment.isNeverDispensed",
+    "Magisteriumlib.Catechism.MarriageAsContracted.anIndispensableImpedimentInvalidates",
+    "Magisteriumlib.Catechism.MarriageAsContracted.addingAnImpedimentNeverValidates"
+   ],
+   "note": "",
+   "gap": ""
+  },
+  {
+   "id": "dispositions",
+   "locus": "Roman Catechism, Part II, Matrimony",
+   "heading": "Dispositions for marriage; the consent of parents",
+   "src": [
+    {
+     "cat": [
+      "II.07.p21",
+      "II.07.p22"
+     ]
+    }
+   ],
+   "decls": [],
+   "note": "",
+   "gap": "Not formalized."
+  },
+  {
+   "id": "use",
+   "locus": "Roman Catechism, Part II, Matrimony",
+   "heading": "The use of marriage",
+   "src": [
+    {
+     "cat": [
+      "II.07.p23"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Catechism.EndOfMarriage.isSubordinateTo"
+   ],
+   "note": "",
+   "gap": "Not formalized: exhortation and pastoral application."
+  }
+ ]
+}

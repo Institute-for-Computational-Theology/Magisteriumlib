@@ -1,0 +1,107 @@
+{
+ "_notice": "EXPERIMENTAL – AI generated, provided as-is, no warranty. DRAFT – NOT REVIEWED. Alignment of source passages to Lean declarations, chosen by the AI (Claude Opus 5.5) from the names, docstrings and citations in the code; in need of human review. Specified by:  Institute for Computational Theology. Copyright © 2026 Institute for Computational Theology. SPDX-License-Identifier: Apache-2.0. Distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND.",
+ "id": "RomanCatechism_PartIV_Ch03",
+ "group": "Catechism of the Council of Trent, Part IV: Prayer and the Lord's Prayer",
+ "short": "IV: 2: kingdom",
+ "title": "Catechism of the Council of Trent, Part IV: The Second Petition: \"Thy kingdom come\"",
+ "codeLabel": "the Catechism's modules on prayer and the Lord's Prayer, and their bridge, Magisteriumlib 0.75.0, with the Summa modules they cite (Prima Pars, Prima Secundae, Secunda Secundae, Tertia Pars)",
+ "sourceLabel": "The Catechism of the Council of Trent, translated by J. Donovan (New York, Catholic Publication Society), public domain",
+ "sourceNote": "",
+ "onlineText": "https://archive.org/details/cu31924029395799",
+ "modules": [],
+ "segments": [
+  {
+   "id": "importance",
+   "locus": "Roman Catechism, Part IV, The Second Petition: \"Thy kingdom come\"",
+   "heading": "The kingdom is the end of all the Gospel's preaching",
+   "src": [
+    {
+     "cat": [
+      "IV.03.p01",
+      "IV.03.p02"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Catechism.Petition.petitionText",
+    "Magisteriumlib.Catechism.Petition.thyKingdomCome",
+    "Magisteriumlib.Catechism.Petition.roleInTheOrder",
+    "Magisteriumlib.Catechism.RoleInTheOrder.attainingTheEnd"
+   ],
+   "note": "",
+   "gap": ""
+  },
+  {
+   "id": "misery",
+   "locus": "Roman Catechism, Part IV, The Second Petition: \"Thy kingdom come\"",
+   "heading": "The misery of man's condition",
+   "src": [
+    {
+     "cat": [
+      "IV.03.p03",
+      "IV.03.p04"
+     ]
+    }
+   ],
+   "decls": [],
+   "note": "",
+   "gap": "Not formalized: exhortation and pastoral application."
+  },
+  {
+   "id": "meanings",
+   "locus": "Roman Catechism, Part IV, The Second Petition: \"Thy kingdom come\"",
+   "heading": "The meanings of \"the kingdom of God\": power, providence, grace, glory",
+   "src": [
+    {
+     "cat": [
+      "IV.03.p05",
+      "IV.03.p06",
+      "IV.03.p07"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Summa.PrimaPars.allThingsAreUnderDivineProvidence",
+    "Magisteriumlib.Catechism.moreMeritMoreGlory"
+   ],
+   "note": "",
+   "gap": "The kingdoms of grace and of glory are not distinguished in the code."
+  },
+  {
+   "id": "objects",
+   "locus": "Roman Catechism, Part IV, The Second Petition: \"Thy kingdom come\"",
+   "heading": "What we pray for: the spread of the Church, conversion, Christ's reign in us",
+   "src": [
+    {
+     "cat": [
+      "IV.03.p08",
+      "IV.03.p09"
+     ]
+    }
+   ],
+   "decls": [],
+   "note": "",
+   "gap": "Not formalized."
+  },
+  {
+   "id": "how",
+   "locus": "Roman Catechism, Part IV, The Second Petition: \"Thy kingdom come\"",
+   "heading": "How to pray for the kingdom",
+   "src": [
+    {
+     "cat": [
+      "IV.03.p10",
+      "IV.03.p11",
+      "IV.03.p12",
+      "IV.03.p13"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Catechism.ThingAskedFor.eternalLife"
+   ],
+   "note": "",
+   "gap": "Not formalized: exhortation and pastoral application."
+  }
+ ]
+}

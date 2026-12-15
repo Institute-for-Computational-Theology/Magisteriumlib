@@ -1,0 +1,129 @@
+{
+ "_notice": "EXPERIMENTAL – AI generated, provided as-is, no warranty. DRAFT – NOT REVIEWED. Alignment of source passages to Lean declarations, chosen by the AI (Claude Opus 5.5) from the names, docstrings and citations in the code; in need of human review. Specified by:  Institute for Computational Theology. Copyright © 2026 Institute for Computational Theology. SPDX-License-Identifier: Apache-2.0. Distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND.",
+ "id": "RomanCatechism_PartIV_Ch07",
+ "group": "Catechism of the Council of Trent, Part IV: Prayer and the Lord's Prayer",
+ "short": "IV: 6: temptation",
+ "title": "Catechism of the Council of Trent, Part IV: The Sixth Petition: \"And lead us not into temptation\"",
+ "codeLabel": "the Catechism's modules on prayer and the Lord's Prayer, and their bridge, Magisteriumlib 0.75.0, with the Summa modules they cite (Prima Pars, Prima Secundae, Secunda Secundae, Tertia Pars)",
+ "sourceLabel": "The Catechism of the Council of Trent, translated by J. Donovan (New York, Catholic Publication Society), public domain",
+ "sourceNote": "",
+ "onlineText": "https://archive.org/details/cu31924029395799",
+ "modules": [],
+ "segments": [
+  {
+   "id": "why",
+   "locus": "Roman Catechism, Part IV, The Sixth Petition: \"And lead us not into temptation\"",
+   "heading": "Why this petition is necessary: our weakness",
+   "src": [
+    {
+     "cat": [
+      "IV.07.p01",
+      "IV.07.p02"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Catechism.Petition.petitionText",
+    "Magisteriumlib.Catechism.Petition.leadUsNotIntoTemptation",
+    "Magisteriumlib.Catechism.Petition.roleInTheOrder",
+    "Magisteriumlib.Catechism.RoleInTheOrder.removingTemptation",
+    "Magisteriumlib.Summa.SecundaSecundae.finalPerseveranceNeedsASpecialHelp"
+   ],
+   "note": "",
+   "gap": ""
+  },
+  {
+   "id": "enemies",
+   "locus": "Roman Catechism, Part IV, The Sixth Petition: \"And lead us not into temptation\"",
+   "heading": "The enemies of the soul: the world, the flesh and the devil",
+   "src": [
+    {
+     "cat": [
+      "IV.07.p03",
+      "IV.07.p04"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Summa.PrimaPars.onlyPrideAndEnvyAreInTheDemons",
+    "Magisteriumlib.Summa.PrimaPars.placesOfTheDemons"
+   ],
+   "note": "",
+   "gap": ""
+  },
+  {
+   "id": "limited",
+   "locus": "Roman Catechism, Part IV, The Sixth Petition: \"And lead us not into temptation\"",
+   "heading": "The power of the devil is limited by God",
+   "src": [
+    {
+     "cat": [
+      "IV.07.p05"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Summa.PrimaPars.theDemonsTemptButCannotCompel"
+   ],
+   "note": "",
+   "gap": ""
+  },
+  {
+   "id": "meaning",
+   "locus": "Roman Catechism, Part IV, The Sixth Petition: \"And lead us not into temptation\"",
+   "heading": "The meaning of \"temptation\" and of being led into it",
+   "src": [
+    {
+     "cat": [
+      "IV.07.p06",
+      "IV.07.p07"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Summa.PrimaPars.theDemonsTemptButCannotCompel",
+    "Magisteriumlib.Summa.PrimaPars.GodsRelationToEvil.permitsItOnly",
+    "Magisteriumlib.Catechism.theSixthPetitionAsksForTheGraceToResist"
+   ],
+   "note": "\"These, and similar passages, ... express his permission only\": God permits evil and causes none, as in the Prima Pars.",
+   "gap": ""
+  },
+  {
+   "id": "asks",
+   "locus": "Roman Catechism, Part IV, The Sixth Petition: \"And lead us not into temptation\"",
+   "heading": "What we ask: not freedom from temptation, but grace not to yield",
+   "src": [
+    {
+     "cat": [
+      "IV.07.p08"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Catechism.theSixthPetitionAsksForTheGraceToResist",
+    "Magisteriumlib.Catechism.ThingAskedFor.graceToResistTemptation"
+   ],
+   "note": "",
+   "gap": ""
+  },
+  {
+   "id": "leader",
+   "locus": "Roman Catechism, Part IV, The Sixth Petition: \"And lead us not into temptation\"",
+   "heading": "The thoughts to have: confidence, Christ our leader, the victory is God's",
+   "src": [
+    {
+     "cat": [
+      "IV.07.p09",
+      "IV.07.p10",
+      "IV.07.p11"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Summa.TertiaPars.christWasTemptedOnlyFromWithout"
+   ],
+   "note": "",
+   "gap": "Not formalized: exhortation and pastoral application."
+  }
+ ]
+}

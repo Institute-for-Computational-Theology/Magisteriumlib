@@ -1,0 +1,147 @@
+{
+ "_notice": "EXPERIMENTAL – AI generated, provided as-is, no warranty. DRAFT – NOT REVIEWED. Alignment of source passages to Lean declarations, chosen by the AI (Claude Opus 5.5) from the names, docstrings and citations in the code; in need of human review. Specified by:  Institute for Computational Theology. Copyright © 2026 Institute for Computational Theology. SPDX-License-Identifier: Apache-2.0. Distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND.",
+ "id": "RomanCatechism_PartI_Art08",
+ "title": "Catechism of the Council of Trent, Part I, Article VIII: \"I believe in the Holy Ghost\"",
+ "codeLabel": "the Catechism modules, Magisteriumlib 0.75.0, with the Summa modules (Prima Pars, Tertia Pars and Supplement) where they formalize the same teaching",
+ "sourceLabel": "The Catechism of the Council of Trent, translated by J. Donovan (New York, Catholic Publication Society), public domain",
+ "sourceNote": "",
+ "onlineText": "https://archive.org/details/cu31924029395799",
+ "modules": [],
+ "segments": [
+  {
+   "id": "intro",
+   "locus": "Roman Catechism, Part I, Art. VIII",
+   "heading": "Why this article must be taught carefully",
+   "src": [
+    {
+     "cat": [
+      "I.08.p01"
+     ]
+    }
+   ],
+   "decls": [],
+   "note": "",
+   "gap": "Not formalized: exhortation and pastoral application."
+  },
+  {
+   "id": "name",
+   "locus": "Roman Catechism, Part I, Art. VIII",
+   "heading": "The name \"Holy Ghost\"; why the third Person has no proper name",
+   "src": [
+    {
+     "cat": [
+      "I.08.p02",
+      "I.08.p03"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Summa.PrimaPars.HolyTrinityVocabulary.holyGhost",
+    "Magisteriumlib.Summa.PrimaPars.HolyTrinityDeFidePremises.onlyTheHolyGhostProceeds"
+   ],
+   "note": "St. Thomas gives the Holy Ghost the proper names Love and Gift (ST I, qq. 37-38); the Catechism says the procession has no proper name. Not modelled as a difference.",
+   "gap": ""
+  },
+  {
+   "id": "god",
+   "locus": "Roman Catechism, Part I, Art. VIII",
+   "heading": "The Holy Ghost is God, equal to the Father and the Son",
+   "src": [
+    {
+     "cat": [
+      "I.08.p04",
+      "I.08.p05",
+      "I.08.p06",
+      "I.08.p07",
+      "I.08.p08"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Catechism.TrinityInTheCreed.everyPersonIsGod",
+    "Magisteriumlib.Summa.PrimaPars.fatherSonAndHolyGhostAreEachGod",
+    "Magisteriumlib.Catechism.TrinityInTheCreed.thePersonsAreOneGod"
+   ],
+   "note": "",
+   "gap": ""
+  },
+  {
+   "id": "third-person",
+   "locus": "Roman Catechism, Part I, Art. VIII",
+   "heading": "The third Person, distinct; Lord and giver of life (Constantinople I)",
+   "src": [
+    {
+     "cat": [
+      "I.08.p09",
+      "I.08.p10"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Catechism.TrinityInTheCreed.fatherIsNotTheHolyGhost",
+    "Magisteriumlib.Catechism.TrinityInTheCreed.sonIsNotTheHolyGhost",
+    "Magisteriumlib.Catechism.TrinityInTheCreed.holyGhostProceedsFromTheFather"
+   ],
+   "note": "",
+   "gap": ""
+  },
+  {
+   "id": "procession",
+   "locus": "Roman Catechism, Part I, Art. VIII",
+   "heading": "\"Who proceedeth from the Father and the Son\", as from one principle",
+   "src": [
+    {
+     "cat": [
+      "I.08.p11"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Catechism.TrinityInTheCreed.holyGhostProceedsFromTheSon",
+    "Magisteriumlib.Summa.PrimaPars.holyGhostProceedsFromTheSon",
+    "Magisteriumlib.Summa.PrimaPars.activeSpirationIsCommonToFatherAndSon",
+    "Magisteriumlib.Grounding.passiveSpirationIsTheHolyGhostsAlone"
+   ],
+   "note": "The Filioque sits in the Catechism's Trinity class (decision D-35).",
+   "gap": ""
+  },
+  {
+   "id": "gifts",
+   "locus": "Roman Catechism, Part I, Art. VIII",
+   "heading": "The works attributed to the Holy Ghost; He is called Gift; the seven gifts",
+   "src": [
+    {
+     "cat": [
+      "I.08.p12",
+      "I.08.p13",
+      "I.08.p14"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Summa.PrimaPars.RecordedMission",
+    "Magisteriumlib.Summa.PrimaPars.theRecordedMissionsAreOfProceedingPersons"
+   ],
+   "note": "",
+   "gap": "Appropriation and the seven gifts are not formalized in the Catechism modules."
+  },
+  {
+   "id": "justification",
+   "locus": "Roman Catechism, Part I, Art. VIII",
+   "heading": "The grace of justification, His highest gift",
+   "src": [
+    {
+     "cat": [
+      "I.08.p15"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Catechism.justificationIsNotOnlyRemission",
+    "Magisteriumlib.Catechism.theFormalCauseIsOneAndInherent"
+   ],
+   "note": "",
+   "gap": ""
+  }
+ ]
+}

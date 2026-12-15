@@ -1,0 +1,172 @@
+{
+ "_notice": "EXPERIMENTAL – AI generated, provided as-is, no warranty. DRAFT – NOT REVIEWED. Alignment of source passages to Lean declarations, chosen by the AI (Claude Opus 5.5) from the names, docstrings and citations in the code; in need of human review. Specified by:  Institute for Computational Theology. Copyright © 2026 Institute for Computational Theology. SPDX-License-Identifier: Apache-2.0. Distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND.",
+ "id": "RomanCatechism_PartIV_Ch01",
+ "group": "Catechism of the Council of Trent, Part IV: Prayer and the Lord's Prayer",
+ "short": "IV: Our Father",
+ "title": "Catechism of the Council of Trent, Part IV: The Lord's Prayer: \"Our Father who art in heaven\"",
+ "codeLabel": "the Catechism's modules on prayer and the Lord's Prayer, and their bridge, Magisteriumlib 0.75.0, with the Summa modules they cite (Prima Pars, Prima Secundae, Secunda Secundae, Tertia Pars)",
+ "sourceLabel": "The Catechism of the Council of Trent, translated by J. Donovan (New York, Catholic Publication Society), public domain",
+ "sourceNote": "",
+ "onlineText": "https://archive.org/details/cu31924029395799",
+ "modules": [],
+ "segments": [
+  {
+   "id": "preface",
+   "locus": "Roman Catechism, Part IV, The Lord's Prayer: \"Our Father who art in heaven\"",
+   "heading": "The preface of the Lord's Prayer",
+   "src": [
+    {
+     "cat": [
+      "IV.01.p01"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Catechism.Petition",
+    "Magisteriumlib.Catechism.Petition.allPetitions",
+    "Magisteriumlib.Catechism.Petition.thereAreSevenPetitions",
+    "Magisteriumlib.Catechism.Petition.threeForGodFourForUs"
+   ],
+   "note": "",
+   "gap": ""
+  },
+  {
+   "id": "father",
+   "locus": "Roman Catechism, Part IV, The Lord's Prayer: \"Our Father who art in heaven\"",
+   "heading": "\"Father\": God is Father by creation",
+   "src": [
+    {
+     "cat": [
+      "IV.01.p02"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Catechism.TitleOfFatherhood",
+    "Magisteriumlib.Catechism.TitleOfFatherhood.byCreation",
+    "Magisteriumlib.Catechism.TitleOfFatherhood.holdsOfEveryMan",
+    "Magisteriumlib.Catechism.theAddressReachesTheWholeTrinity",
+    "Magisteriumlib.Catechism.everyPersonAddressedIsTheOneGod"
+   ],
+   "note": "The code adds, with ST III q. 23 a. 2, that \"Father\" in the prayer is said of the whole Trinity and appropriated to the Father; the Catechism does not raise the point.",
+   "gap": ""
+  },
+  {
+   "id": "government",
+   "locus": "Roman Catechism, Part IV, The Lord's Prayer: \"Our Father who art in heaven\"",
+   "heading": "Father by government: providence and the guardian angels",
+   "src": [
+    {
+     "cat": [
+      "IV.01.p03",
+      "IV.01.p04",
+      "IV.01.p05",
+      "IV.01.p06"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Catechism.TitleOfFatherhood.byProvidence",
+    "Magisteriumlib.Summa.PrimaPars.allThingsAreUnderDivineProvidence",
+    "Magisteriumlib.Summa.PrimaPars.StateOfAMan.hasAGuardianAngel",
+    "Magisteriumlib.Summa.PrimaPars.OpinionOnTheBeginningOfGuardianship.everyWayfarerHasAGuardian",
+    "Magisteriumlib.Summa.PrimaPars.theGuardianIsForTheWay"
+   ],
+   "note": "The Catechism gives every man a guardian \"from the hour of his birth\"; St. Thomas's guardianship from birth is the opinion everyWayfarerHasAGuardian in the Prima Pars.",
+   "gap": ""
+  },
+  {
+   "id": "never-forgets",
+   "locus": "Roman Catechism, Part IV, The Lord's Prayer: \"Our Father who art in heaven\"",
+   "heading": "God never forgets man",
+   "src": [
+    {
+     "cat": [
+      "IV.01.p07",
+      "IV.01.p08"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Summa.PrimaPars.godLovesAllThings",
+    "Magisteriumlib.Summa.PrimaPars.allThingsAreUnderDivineProvidence"
+   ],
+   "note": "",
+   "gap": ""
+  },
+  {
+   "id": "adoption",
+   "locus": "Roman Catechism, Part IV, The Lord's Prayer: \"Our Father who art in heaven\"",
+   "heading": "Father by redemption: adoption",
+   "src": [
+    {
+     "cat": [
+      "IV.01.p09"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Catechism.TitleOfFatherhood.byAdoption",
+    "Magisteriumlib.Catechism.adoptionIsTheFatherhoodOfGrace",
+    "Magisteriumlib.Summa.PrimaPars.adoptionIsCommonAndAppropriatedToTheFather"
+   ],
+   "note": "",
+   "gap": ""
+  },
+  {
+   "id": "adversity",
+   "locus": "Roman Catechism, Part IV, The Lord's Prayer: \"Our Father who art in heaven\"",
+   "heading": "Adversity is a sign of a Father's love",
+   "src": [
+    {
+     "cat": [
+      "IV.01.p10",
+      "IV.01.p11"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Summa.PrimaPars.GodsRelationToEvil.permitsItOnly"
+   ],
+   "note": "",
+   "gap": ""
+  },
+  {
+   "id": "our",
+   "locus": "Roman Catechism, Part IV, The Lord's Prayer: \"Our Father who art in heaven\"",
+   "heading": "\"Our\": the brotherhood of the faithful",
+   "src": [
+    {
+     "cat": [
+      "IV.01.p12",
+      "IV.01.p13",
+      "IV.01.p14"
+     ]
+    }
+   ],
+   "decls": [],
+   "note": "",
+   "gap": "Not formalized."
+  },
+  {
+   "id": "in-heaven",
+   "locus": "Roman Catechism, Part IV, The Lord's Prayer: \"Our Father who art in heaven\"",
+   "heading": "\"Who art in heaven\": God is everywhere",
+   "src": [
+    {
+     "cat": [
+      "IV.01.p15",
+      "IV.01.p16"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Summa.PrimaPars.giverOfExistenceIsInWhatItKeepsInBeing",
+    "Magisteriumlib.Summa.PrimaPars.giverOfExistenceIsPresentAtEveryInstantOfReceiving",
+    "Magisteriumlib.Summa.PrimaPars.IsPresentByCausingBeing"
+   ],
+   "note": "",
+   "gap": ""
+  }
+ ]
+}

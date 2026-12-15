@@ -1,0 +1,493 @@
+{
+ "_notice": "EXPERIMENTAL – AI generated, provided as-is, no warranty. DRAFT – NOT REVIEWED. Alignment of source passages to Lean declarations, chosen by the AI (Claude Opus 5.5) from the names, docstrings and citations in the code; in need of human review. Specified by:  Institute for Computational Theology. Copyright © 2026 Institute for Computational Theology. SPDX-License-Identifier: Apache-2.0. Distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND.",
+ "id": "RomanCatechism_PartII_Ch03",
+ "group": "Catechism of the Council of Trent, Part II: the Sacraments",
+ "short": "II: Eucharist",
+ "title": "Catechism of the Council of Trent, Part II: The Holy Eucharist",
+ "codeLabel": "the Catechism modules, Magisteriumlib 0.75.0, with the Tertia Pars and Supplement where they formalize or check the same teaching",
+ "sourceLabel": "The Catechism of the Council of Trent, translated by J. Donovan (New York, Catholic Publication Society), public domain",
+ "sourceNote": "",
+ "onlineText": "https://archive.org/details/cu31924029395799",
+ "modules": [],
+ "segments": [
+  {
+   "id": "intro",
+   "locus": "Roman Catechism, Part II, The Holy Eucharist",
+   "heading": "The dignity of the Eucharist",
+   "src": [
+    {
+     "cat": [
+      "II.03.p01"
+     ]
+    }
+   ],
+   "decls": [],
+   "note": "",
+   "gap": "Not formalized: exhortation and pastoral application."
+  },
+  {
+   "id": "names",
+   "locus": "Roman Catechism, Part II, The Holy Eucharist",
+   "heading": "The institution and the names of the Eucharist",
+   "src": [
+    {
+     "cat": [
+      "II.03.p02",
+      "II.03.p03",
+      "II.03.p04"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Catechism.eucharistIsMostExcellent"
+   ],
+   "note": "",
+   "gap": "The names are not formalized."
+  },
+  {
+   "id": "sacrament",
+   "locus": "Roman Catechism, Part II, The Holy Eucharist",
+   "heading": "The Eucharist is a Sacrament; how it differs from the others",
+   "src": [
+    {
+     "cat": [
+      "II.03.p05",
+      "II.03.p06",
+      "II.03.p07",
+      "II.03.p08"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Catechism.Sacrament.isMostExcellent",
+    "Magisteriumlib.Catechism.theEucharistMayBeReceivedAgain",
+    "Magisteriumlib.Catechism.theEucharistIsASacramentOfTheLiving"
+   ],
+   "note": "",
+   "gap": ""
+  },
+  {
+   "id": "signifies",
+   "locus": "Roman Catechism, Part II, The Holy Eucharist",
+   "heading": "What the Eucharist signifies",
+   "src": [
+    {
+     "cat": [
+      "II.03.p09",
+      "II.03.p10"
+     ]
+    }
+   ],
+   "decls": [],
+   "note": "",
+   "gap": "Not formalized."
+  },
+  {
+   "id": "bread",
+   "locus": "Roman Catechism, Part II, The Holy Eucharist",
+   "heading": "The matter: wheaten bread",
+   "src": [
+    {
+     "cat": [
+      "II.03.p11",
+      "II.03.p12"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Catechism.isCertainlyValidBread",
+    "Magisteriumlib.Catechism.leavenedAndUnleavenedAreBothValid",
+    "Magisteriumlib.Catechism.ConsecrationAsCelebrated.breadOfAnotherGrainIsNotValid",
+    "Magisteriumlib.Summa.TertiaPars.theSummaOnTheMatterOfTheEucharistAgreesWithRev20"
+   ],
+   "note": "",
+   "gap": ""
+  },
+  {
+   "id": "wine",
+   "locus": "Roman Catechism, Part II, The Holy Eucharist",
+   "heading": "The matter: wine mixed with water",
+   "src": [
+    {
+     "cat": [
+      "II.03.p13"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Catechism.isCertainlyValidWine",
+    "Magisteriumlib.Catechism.theWaterIsNotRequiredForValidity",
+    "Magisteriumlib.Catechism.theMixingOfWaterIsOfPrecept"
+   ],
+   "note": "",
+   "gap": ""
+  },
+  {
+   "id": "aptness",
+   "locus": "Roman Catechism, Part II, The Holy Eucharist",
+   "heading": "What the elements signify",
+   "src": [
+    {
+     "cat": [
+      "II.03.p14"
+     ]
+    }
+   ],
+   "decls": [],
+   "note": "",
+   "gap": "Not formalized."
+  },
+  {
+   "id": "form",
+   "locus": "Roman Catechism, Part II, The Holy Eucharist",
+   "heading": "The form of consecration of the bread and of the wine",
+   "src": [
+    {
+     "cat": [
+      "II.03.p15",
+      "II.03.p16",
+      "II.03.p17",
+      "II.03.p18"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Catechism.wordsOfTheRomanCanon",
+    "Magisteriumlib.Catechism.WordsOfConsecration.keepTheFormOverTheBread",
+    "Magisteriumlib.Catechism.WordsOfConsecration.keepTheFormOverTheChalice",
+    "Magisteriumlib.Catechism.ConsecrationAsCelebrated.bothConsecrationsAtMassAreValid"
+   ],
+   "note": "",
+   "gap": ""
+  },
+  {
+   "id": "three",
+   "locus": "Roman Catechism, Part II, The Holy Eucharist",
+   "heading": "The three effects of consecration",
+   "src": [
+    {
+     "cat": [
+      "II.03.p19",
+      "II.03.p20"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Catechism.factsOfThePresence",
+    "Magisteriumlib.Catechism.ConsecrationInTime.presentAtTheInstantOfConversion"
+   ],
+   "note": "",
+   "gap": ""
+  },
+  {
+   "id": "presence",
+   "locus": "Roman Catechism, Part II, The Holy Eucharist",
+   "heading": "The real presence",
+   "src": [
+    {
+     "cat": [
+      "II.03.p21",
+      "II.03.p22",
+      "II.03.p23",
+      "II.03.p24",
+      "II.03.p25",
+      "II.03.p26"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Catechism.presentUnder",
+    "Magisteriumlib.Catechism.FactsOfThePresence",
+    "Magisteriumlib.Catechism.theModeOfPresenceIsLoadBearing"
+   ],
+   "note": "The proofs from Scripture, the Fathers and the Councils are cited in the code's docstrings, not formalized.",
+   "gap": ""
+  },
+  {
+   "id": "whole",
+   "locus": "Roman Catechism, Part II, The Holy Eucharist",
+   "heading": "Christ whole and entire under each species and in each particle",
+   "src": [
+    {
+     "cat": [
+      "II.03.p27",
+      "II.03.p28"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Catechism.theWholeChristUnderEachSpecies",
+    "Magisteriumlib.Catechism.theWholeChristUnderEveryPart",
+    "Magisteriumlib.Catechism.presentByTheForceOfTheWords",
+    "Magisteriumlib.Catechism.presentByConcomitance",
+    "Magisteriumlib.Catechism.ModeOfPresence.isWholeInEachPart"
+   ],
+   "note": "",
+   "gap": ""
+  },
+  {
+   "id": "transubstantiation",
+   "locus": "Roman Catechism, Part II, The Holy Eucharist",
+   "heading": "Transubstantiation",
+   "src": [
+    {
+     "cat": [
+      "II.03.p29",
+      "II.03.p30",
+      "II.03.p31",
+      "II.03.p32",
+      "II.03.p33"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Catechism.ConsecrationInTime.breadAndBodyAreNeverPresentTogether",
+    "Magisteriumlib.Catechism.ConsecrationInTime.noGapInTheConversion",
+    "Magisteriumlib.Catechism.modeOfChristsPresenceInTheSacrament",
+    "Magisteriumlib.Summa.TertiaPars.transubstantiationIsASingularConversion"
+   ],
+   "note": "",
+   "gap": ""
+  },
+  {
+   "id": "accidents",
+   "locus": "Roman Catechism, Part II, The Holy Eucharist",
+   "heading": "The accidents remain without a subject",
+   "src": [
+    {
+     "cat": [
+      "II.03.p34",
+      "II.03.p35"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Catechism.TransubstantiationAfterConsecration.otherAccidentHasNoSubstanceAsSubject",
+    "Magisteriumlib.Catechism.TransubstantiationAfterConsecration.quantityDoesNotInhereInBodyOfChrist",
+    "Magisteriumlib.Catechism.TransubstantiationAfterConsecration.remainingQuantityIsSustainedByDivinePower",
+    "Magisteriumlib.Catechism.TransubstantiationAfterConsecration.remainingQuantityKeepsAptitudeToInhere",
+    "Magisteriumlib.Catechism.ConsecrationInTime.presenceCeasesWhenTheSpeciesAreCorrupted",
+    "Magisteriumlib.Grounding.theAccidentsOfQuestion77"
+   ],
+   "note": "The code follows St. Thomas (other accidents inhere in the quantity), which the Catechism's wording allows.",
+   "gap": ""
+  },
+  {
+   "id": "effects",
+   "locus": "Roman Catechism, Part II, The Holy Eucharist",
+   "heading": "The effects of the Eucharist",
+   "src": [
+    {
+     "cat": [
+      "II.03.p36",
+      "II.03.p37",
+      "II.03.p38",
+      "II.03.p39",
+      "II.03.p40"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Catechism.effectsOfTheEucharist",
+    "Magisteriumlib.Catechism.EffectsOfTheEucharist",
+    "Magisteriumlib.Summa.TertiaPars.theSummaOnTheEffectsOfTheEucharistAgreesWithRev20"
+   ],
+   "note": "",
+   "gap": ""
+  },
+  {
+   "id": "three-ways",
+   "locus": "Roman Catechism, Part II, The Holy Eucharist",
+   "heading": "Three ways of communicating",
+   "src": [
+    {
+     "cat": [
+      "II.03.p41"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Summa.TertiaPars.sacramentalAndSpiritualEating",
+    "Magisteriumlib.Summa.TertiaPars.LevelInTheEucharist"
+   ],
+   "note": "",
+   "gap": ""
+  },
+  {
+   "id": "dispositions",
+   "locus": "Roman Catechism, Part II, The Holy Eucharist",
+   "heading": "Dispositions for Communion",
+   "src": [
+    {
+     "cat": [
+      "II.03.p42"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Catechism.confessionMustPrecede",
+    "Magisteriumlib.Catechism.OneWhoApproaches.mayApproachWorthily"
+   ],
+   "note": "",
+   "gap": "The fast and the other preparations are discipline and are not formalized."
+  },
+  {
+   "id": "precept",
+   "locus": "Roman Catechism, Part II, The Holy Eucharist",
+   "heading": "Who must communicate, and how often; children",
+   "src": [
+    {
+     "cat": [
+      "II.03.p43",
+      "II.03.p44",
+      "II.03.p45",
+      "II.03.p46"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Summa.TertiaPars.theNecessityOfTheEucharistAgreesWithRev20"
+   ],
+   "note": "",
+   "gap": "The Easter precept and the age of first communion are discipline and are not formalized."
+  },
+  {
+   "id": "one-kind",
+   "locus": "Roman Catechism, Part II, The Holy Eucharist",
+   "heading": "The insane; communion under one kind",
+   "src": [
+    {
+     "cat": [
+      "II.03.p47",
+      "II.03.p48"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Catechism.communionUnderOneSpeciesReceivesTheWholeChrist",
+    "Magisteriumlib.Summa.TertiaPars.communionUnderOneKindAgreesWithRev20"
+   ],
+   "note": "",
+   "gap": ""
+  },
+  {
+   "id": "minister",
+   "locus": "Roman Catechism, Part II, The Holy Eucharist",
+   "heading": "The minister of the Eucharist",
+   "src": [
+    {
+     "cat": [
+      "II.03.p49"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Catechism.ConsecrationAsCelebrated.onlyAPriestConsecrates",
+    "Magisteriumlib.Catechism.ConsecrationAsCelebrated.theSameWordsSaidByALaymanConsecrateNothing",
+    "Magisteriumlib.Catechism.ConsecrationAsCelebrated.aPriestInSinConsecratesValidly",
+    "Magisteriumlib.Catechism.CelebrationOfASacrament.aLaymanCannotConfectTheEucharist",
+    "Magisteriumlib.Summa.TertiaPars.theSummaOnTheMinisterOfTheEucharistAgreesWithRev20"
+   ],
+   "note": "",
+   "gap": ""
+  },
+  {
+   "id": "sacrifice",
+   "locus": "Roman Catechism, Part II, The Holy Eucharist",
+   "heading": "The Eucharist as a sacrifice; sacrament and sacrifice differ",
+   "src": [
+    {
+     "cat": [
+      "II.03.p50",
+      "II.03.p51",
+      "II.03.p52"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Catechism.theMassIsATrueSacrifice",
+    "Magisteriumlib.Catechism.MarksOfASacrifice.IsSacrificeInTheProperSense",
+    "Magisteriumlib.Catechism.praiseAloneIsNotASacrificeInTheProperSense"
+   ],
+   "note": "",
+   "gap": ""
+  },
+  {
+   "id": "instituted",
+   "locus": "Roman Catechism, Part II, The Holy Eucharist",
+   "heading": "Instituted at the Last Supper; offered to God alone",
+   "src": [
+    {
+     "cat": [
+      "II.03.p53"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Catechism.MassAsCelebrated.thePriesthoodGivesThePowerToOffer",
+    "Magisteriumlib.Catechism.massesInHonourOfSaintsAreOfferedToGod",
+    "Magisteriumlib.Catechism.aMassInHonourOfASaint"
+   ],
+   "note": "",
+   "gap": ""
+  },
+  {
+   "id": "same",
+   "locus": "Roman Catechism, Part II, The Holy Eucharist",
+   "heading": "One and the same sacrifice as the Cross; propitiatory",
+   "src": [
+    {
+     "cat": [
+      "II.03.p54"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Catechism.theMassIsTheSameSacrificeAsTheCross",
+    "Magisteriumlib.Catechism.christIsThePrincipalPriest",
+    "Magisteriumlib.Catechism.theMassDoesNotDetractFromTheCross",
+    "Magisteriumlib.Catechism.theMassIsPropitiatory"
+   ],
+   "note": "",
+   "gap": ""
+  },
+  {
+   "id": "for-whom",
+   "locus": "Roman Catechism, Part II, The Holy Eucharist",
+   "heading": "Offered for the living and the dead",
+   "src": [
+    {
+     "cat": [
+      "II.03.p55"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Catechism.offeredForTheLivingAndTheDead",
+    "Magisteriumlib.Catechism.availsAsPropitiationFor",
+    "Magisteriumlib.Catechism.MassAsCelebrated.aMassWherePriestAloneCommunicatesIsATrueSacrifice",
+    "Magisteriumlib.Catechism.greaterDevotionNeverReceivesLess"
+   ],
+   "note": "",
+   "gap": ""
+  },
+  {
+   "id": "rites",
+   "locus": "Roman Catechism, Part II, The Holy Eucharist",
+   "heading": "The rites of the Mass",
+   "src": [
+    {
+     "cat": [
+      "II.03.p56"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Catechism.theCanonIsFreeFromError",
+    "Magisteriumlib.Catechism.factsOfTheRite"
+   ],
+   "note": "",
+   "gap": "Not formalized: the ceremonies are described, not modelled (the code lists kinds of rite components only)."
+  }
+ ]
+}

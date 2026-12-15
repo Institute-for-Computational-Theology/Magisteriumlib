@@ -1,0 +1,48 @@
+{
+ "_notice": "EXPERIMENTAL – AI generated, provided as-is, no warranty. DRAFT – NOT REVIEWED. Alignment of source passages to Lean declarations, chosen by the AI (Claude Opus 5.5) from the names, docstrings and citations in the code; in need of human review. Specified by:  Institute for Computational Theology. Copyright © 2026 Institute for Computational Theology. SPDX-License-Identifier: Apache-2.0. Distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND.",
+ "id": "RomanCatechism_PartIV_Ch09",
+ "group": "Catechism of the Council of Trent, Part IV: Prayer and the Lord's Prayer",
+ "short": "IV: Amen",
+ "title": "Catechism of the Council of Trent, Part IV: Amen",
+ "codeLabel": "the Catechism's modules on prayer and the Lord's Prayer, and their bridge, Magisteriumlib 0.75.0, with the Summa modules they cite (Prima Pars, Prima Secundae, Secunda Secundae, Tertia Pars)",
+ "sourceLabel": "The Catechism of the Council of Trent, translated by J. Donovan (New York, Catholic Publication Society), public domain",
+ "sourceNote": "",
+ "onlineText": "https://archive.org/details/cu31924029395799",
+ "modules": [],
+ "segments": [
+  {
+   "id": "fruits",
+   "locus": "Roman Catechism, Part IV, Amen",
+   "heading": "The fruits of the conclusion of the prayer",
+   "src": [
+    {
+     "cat": [
+      "IV.09.p01",
+      "IV.09.p02",
+      "IV.09.p03"
+     ]
+    }
+   ],
+   "decls": [],
+   "note": "",
+   "gap": "Not formalized: exhortation and pastoral application."
+  },
+  {
+   "id": "meaning",
+   "locus": "Roman Catechism, Part IV, Amen",
+   "heading": "The meaning of \"Amen\": God's answer, said by the priest at Mass",
+   "src": [
+    {
+     "cat": [
+      "IV.09.p04",
+      "IV.09.p05",
+      "IV.09.p06"
+     ]
+    }
+   ],
+   "decls": [],
+   "note": "",
+   "gap": "Not formalized: the code does not model \"Amen\" or the rubric that the priest says it after the Lord's Prayer at Mass."
+  }
+ ]
+}

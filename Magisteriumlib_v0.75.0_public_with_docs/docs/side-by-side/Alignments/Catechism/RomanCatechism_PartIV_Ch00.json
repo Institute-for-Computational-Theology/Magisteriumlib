@@ -1,0 +1,299 @@
+{
+ "_notice": "EXPERIMENTAL – AI generated, provided as-is, no warranty. DRAFT – NOT REVIEWED. Alignment of source passages to Lean declarations, chosen by the AI (Claude Opus 5.5) from the names, docstrings and citations in the code; in need of human review. Specified by:  Institute for Computational Theology. Copyright © 2026 Institute for Computational Theology. SPDX-License-Identifier: Apache-2.0. Distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND.",
+ "id": "RomanCatechism_PartIV_Ch00",
+ "group": "Catechism of the Council of Trent, Part IV: Prayer and the Lord's Prayer",
+ "short": "IV: Prayer",
+ "title": "Catechism of the Council of Trent, Part IV: On Prayer",
+ "codeLabel": "the Catechism's modules on prayer and the Lord's Prayer, and their bridge, Magisteriumlib 0.75.0, with the Summa modules they cite (Prima Pars, Prima Secundae, Secunda Secundae, Tertia Pars)",
+ "sourceLabel": "The Catechism of the Council of Trent, translated by J. Donovan (New York, Catholic Publication Society), public domain",
+ "sourceNote": "",
+ "onlineText": "https://archive.org/details/cu31924029395799",
+ "modules": [],
+ "segments": [
+  {
+   "id": "necessity",
+   "locus": "Roman Catechism, Part IV, On Prayer",
+   "heading": "Prayer is necessary, and commanded",
+   "src": [
+    {
+     "cat": [
+      "IV.00.p01",
+      "IV.00.p02",
+      "IV.00.p03",
+      "IV.00.p04"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Catechism.prayerIsACommandedActOfReligion",
+    "Magisteriumlib.Catechism.natureOfPrayer",
+    "Magisteriumlib.Catechism.NatureOfPrayer.isCommanded",
+    "Magisteriumlib.Catechism.NatureOfPrayer.isAnActOfReligion"
+   ],
+   "note": "The code takes the nature of prayer from ST II-II q. 83 aa. 1-3; the Catechism's own argument from Scripture is not encoded.",
+   "gap": ""
+  },
+  {
+   "id": "fruits",
+   "locus": "Roman Catechism, Part IV, On Prayer",
+   "heading": "The fruits of prayer: it honours God, opens heaven, is heard",
+   "src": [
+    {
+     "cat": [
+      "IV.00.p05",
+      "IV.00.p06",
+      "IV.00.p07",
+      "IV.00.p08"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Catechism.PetitionaryPrayer.isInfalliblyHeard",
+    "Magisteriumlib.Catechism.PetitionaryPrayer.aPrayerForTemporalGoodsIsNotInfalliblyHeard"
+   ],
+   "note": "Why prayers are sometimes unheard (IV.00.p07) matches the code's rule that a prayer for temporal goods is not infallibly heard.",
+   "gap": ""
+  },
+  {
+   "id": "virtues",
+   "locus": "Roman Catechism, Part IV, On Prayer",
+   "heading": "Prayer exercises faith and charity, and disarms God's anger",
+   "src": [
+    {
+     "cat": [
+      "IV.00.p09",
+      "IV.00.p10",
+      "IV.00.p11",
+      "IV.00.p12"
+     ]
+    }
+   ],
+   "decls": [],
+   "note": "",
+   "gap": "Not formalized: exhortation and pastoral application."
+  },
+  {
+   "id": "parts",
+   "locus": "Roman Catechism, Part IV, On Prayer",
+   "heading": "The parts of prayer: petition and thanksgiving",
+   "src": [
+    {
+     "cat": [
+      "IV.00.p13",
+      "IV.00.p14"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Catechism.KindOfPrayer",
+    "Magisteriumlib.Catechism.KindOfPrayer.petition",
+    "Magisteriumlib.Catechism.KindOfPrayer.thanksgiving",
+    "Magisteriumlib.Catechism.theTwoDivisionsAgree"
+   ],
+   "note": "",
+   "gap": ""
+  },
+  {
+   "id": "degrees",
+   "locus": "Roman Catechism, Part IV, On Prayer",
+   "heading": "The four degrees of prayer: the just, sinners, unbelievers, the obdurate",
+   "src": [
+    {
+     "cat": [
+      "IV.00.p15",
+      "IV.00.p16",
+      "IV.00.p17",
+      "IV.00.p18"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Catechism.PetitionaryPrayer.aSinnersPrayerIsHeardWithoutMerit",
+    "Magisteriumlib.Summa.PrimaSecundae.theFirstGraceCannotBeMerited"
+   ],
+   "note": "The code proves that a sinner's prayer may be heard though it does not merit; the four degrees themselves are not a type.",
+   "gap": ""
+  },
+  {
+   "id": "objects",
+   "locus": "Roman Catechism, Part IV, On Prayer",
+   "heading": "What we are to pray for",
+   "src": [
+    {
+     "cat": [
+      "IV.00.p19",
+      "IV.00.p20",
+      "IV.00.p21"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Catechism.ThingAskedFor",
+    "Magisteriumlib.Catechism.ThingAskedFor.isNecessaryForSalvation",
+    "Magisteriumlib.Catechism.PetitionaryPrayer.forThingsNecessaryForSalvation",
+    "Magisteriumlib.Catechism.everyObjectOfMeritAskedForIsNecessaryForSalvation"
+   ],
+   "note": "",
+   "gap": ""
+  },
+  {
+   "id": "for-whom",
+   "locus": "Roman Catechism, Part IV, On Prayer",
+   "heading": "For whom we are to pray: all men, pastors, princes, the good, those outside the Church",
+   "src": [
+    {
+     "cat": [
+      "IV.00.p22",
+      "IV.00.p23",
+      "IV.00.p24"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Catechism.PetitionaryPrayer.forOneself",
+    "Magisteriumlib.Catechism.PetitionaryPrayer.prayerForAnotherIsNotInfalliblyHeard",
+    "Magisteriumlib.Catechism.canPrayFor"
+   ],
+   "note": "",
+   "gap": ""
+  },
+  {
+   "id": "dead",
+   "locus": "Roman Catechism, Part IV, On Prayer",
+   "heading": "Prayers for the dead and for sinners",
+   "src": [
+    {
+     "cat": [
+      "IV.00.p25"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Catechism.canPrayFor",
+    "Magisteriumlib.Catechism.noOnePraysForTheBlessed",
+    "Magisteriumlib.Catechism.suffragesAndIntercessionUnderEveryOpinion",
+    "Magisteriumlib.Catechism.purgatoryEndsInHeaven"
+   ],
+   "note": "",
+   "gap": ""
+  },
+  {
+   "id": "ave",
+   "locus": "Roman Catechism, Part IV, On Prayer",
+   "heading": "Thanksgiving; the Angelical Salutation",
+   "src": [
+    {
+     "cat": [
+      "IV.00.p26"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Catechism.RecipientOfPrayer.blessedVirgin"
+   ],
+   "note": "",
+   "gap": "The Hail Mary itself is not encoded."
+  },
+  {
+   "id": "to-whom",
+   "locus": "Roman Catechism, Part IV, On Prayer",
+   "heading": "To whom we pray: God as giver, the saints as intercessors",
+   "src": [
+    {
+     "cat": [
+      "IV.00.p27",
+      "IV.00.p28"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Catechism.RecipientOfPrayer",
+    "Magisteriumlib.Catechism.ModeOfAddress",
+    "Magisteriumlib.Catechism.modeOfAddress",
+    "Magisteriumlib.Catechism.onlyGodIsAddressedAsGiverAndAdored",
+    "Magisteriumlib.Catechism.theSaintsMayBeInvokedUnderEveryOpinion",
+    "Magisteriumlib.Catechism.theGiverIsAddressedExactlyWhereLatriaIsDue",
+    "Magisteriumlib.Catechism.PetitionaryPrayer.aPrayerToACreatureAsGiverIsIntrinsicallyEvil",
+    "Magisteriumlib.Catechism.PetitionaryPrayer.prayerToGodAndInvocationOfTheSaintsAreGoodInSpecies"
+   ],
+   "note": "\"Have mercy on us\" to God, \"pray for us\" to the saints: the code's two modes of address. The souls in purgatory as recipients follow a disputed opinion (invokingTheSoulsInPurgatoryFollowsTheOpinion); the Catechism does not treat them.",
+   "gap": ""
+  },
+  {
+   "id": "preparation",
+   "locus": "Roman Catechism, Part IV, On Prayer",
+   "heading": "Preparation: humility, sorrow, and what hinders prayer",
+   "src": [
+    {
+     "cat": [
+      "IV.00.p29",
+      "IV.00.p30"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Catechism.PetitionaryPrayer.piously"
+   ],
+   "note": "",
+   "gap": ""
+  },
+  {
+   "id": "faith",
+   "locus": "Roman Catechism, Part IV, On Prayer",
+   "heading": "Faith and confidence; Christ our advocate; the Holy Ghost",
+   "src": [
+    {
+     "cat": [
+      "IV.00.p31"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Catechism.PetitionaryPrayer.piously",
+    "Magisteriumlib.Catechism.PetitionaryPrayer.prayerIsInGrace"
+   ],
+   "note": "",
+   "gap": ""
+  },
+  {
+   "id": "manner",
+   "locus": "Roman Catechism, Part IV, On Prayer",
+   "heading": "The manner of praying: in spirit and in truth, mental and vocal, perseveringly, in Christ's name",
+   "src": [
+    {
+     "cat": [
+      "IV.00.p32",
+      "IV.00.p33",
+      "IV.00.p34",
+      "IV.00.p35"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Catechism.PetitionaryPrayer.perseveringly",
+    "Magisteriumlib.Catechism.perseveranceIsObtainedByPrayer",
+    "Magisteriumlib.Catechism.PetitionaryPrayer.aPrayerForFinalPerseveranceIsInfalliblyHeard"
+   ],
+   "note": "",
+   "gap": ""
+  },
+  {
+   "id": "fasting-alms",
+   "locus": "Roman Catechism, Part IV, On Prayer",
+   "heading": "Prayer joined with fasting and alms-deeds",
+   "src": [
+    {
+     "cat": [
+      "IV.00.p36"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Summa.SecundaSecundae.whenAlmsgivingIsOfPrecept",
+    "Magisteriumlib.Summa.SecundaSecundae.fastingGluttonyAndDrunkenness"
+   ],
+   "note": "",
+   "gap": ""
+  }
+ ]
+}

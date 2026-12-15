@@ -1,0 +1,149 @@
+{
+ "_notice": "EXPERIMENTAL – AI generated, provided as-is, no warranty. DRAFT – NOT REVIEWED. Alignment of source passages to Lean declarations, chosen by the AI (Claude Opus 5.5) from the names, docstrings and citations in the code; in need of human review. Specified by:  Institute for Computational Theology. Copyright © 2026 Institute for Computational Theology. SPDX-License-Identifier: Apache-2.0. Distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND.",
+ "id": "RomanCatechism_PartIII_Ch07",
+ "group": "Catechism of the Council of Trent, Part III: the Decalogue",
+ "short": "III: VII: stealing",
+ "title": "Catechism of the Council of Trent, Part III: The Seventh Commandment",
+ "codeLabel": "the Catechism's Decalogue module, Magisteriumlib 0.75.0, with the Prima Secundae and Secunda Secundae, which formalize the moral content of the commandments",
+ "sourceLabel": "The Catechism of the Council of Trent, translated by J. Donovan (New York, Catholic Publication Society), public domain",
+ "sourceNote": "",
+ "onlineText": "https://archive.org/details/cu31924029395799",
+ "modules": [],
+ "segments": [
+  {
+   "id": "text",
+   "locus": "Roman Catechism, Part III, The Seventh Commandment",
+   "heading": "The text; why it must be explained",
+   "src": [
+    {
+     "cat": [
+      "III.07.p01",
+      "III.07.p02",
+      "III.07.p03",
+      "III.07.p04"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Catechism.Commandment.commandmentText",
+    "Magisteriumlib.Catechism.Commandment.notStealing"
+   ],
+   "note": "",
+   "gap": ""
+  },
+  {
+   "id": "theft",
+   "locus": "Roman Catechism, Part III, The Seventh Commandment",
+   "heading": "What theft is; rapine; the gravity of theft",
+   "src": [
+    {
+     "cat": [
+      "III.07.p05",
+      "III.07.p06",
+      "III.07.p07"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Summa.SecundaSecundae.theftAndRobbery"
+   ],
+   "note": "",
+   "gap": ""
+  },
+  {
+   "id": "kinds",
+   "locus": "Roman Catechism, Part III, The Seventh Commandment",
+   "heading": "Restitution; the kinds of theft",
+   "src": [
+    {
+     "cat": [
+      "III.07.p08",
+      "III.07.p09",
+      "III.07.p10",
+      "III.07.p11"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Summa.SecundaSecundae.theftAndRobbery"
+   ],
+   "note": "D-26 (levels of necessity) applies where the Catechism speaks of theft in need; the passage itself does not treat it.",
+   "gap": ""
+  },
+  {
+   "id": "rapine",
+   "locus": "Roman Catechism, Part III, The Seventh Commandment",
+   "heading": "Rapine: wages withheld, usury, corrupt judges, hoarding",
+   "src": [
+    {
+     "cat": [
+      "III.07.p12",
+      "III.07.p13",
+      "III.07.p14"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Summa.SecundaSecundae.theftAndRobbery",
+    "Magisteriumlib.Summa.SecundaSecundae.usuryAndItsLimits"
+   ],
+   "note": "",
+   "gap": ""
+  },
+  {
+   "id": "restitution",
+   "locus": "Roman Catechism, Part III, The Seventh Commandment",
+   "heading": "Restitution, and who are bound to it",
+   "src": [
+    {
+     "cat": [
+      "III.07.p15"
+     ]
+    }
+   ],
+   "decls": [],
+   "note": "",
+   "gap": "The classes of co-operators are not formalized."
+  },
+  {
+   "id": "alms",
+   "locus": "Roman Catechism, Part III, The Seventh Commandment",
+   "heading": "What it commands: alms-deeds and labour",
+   "src": [
+    {
+     "cat": [
+      "III.07.p16",
+      "III.07.p17",
+      "III.07.p18",
+      "III.07.p19",
+      "III.07.p20"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Summa.SecundaSecundae.whomCharityLoves"
+   ],
+   "note": "",
+   "gap": ""
+  },
+  {
+   "id": "excuses",
+   "locus": "Roman Catechism, Part III, The Seventh Commandment",
+   "heading": "Excuses for theft refuted",
+   "src": [
+    {
+     "cat": [
+      "III.07.p21",
+      "III.07.p22",
+      "III.07.p23",
+      "III.07.p24",
+      "III.07.p25"
+     ]
+    }
+   ],
+   "decls": [],
+   "note": "",
+   "gap": "Not formalized: exhortation and pastoral application."
+  }
+ ]
+}

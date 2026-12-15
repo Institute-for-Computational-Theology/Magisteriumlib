@@ -1,0 +1,106 @@
+{
+ "_notice": "EXPERIMENTAL – AI generated, provided as-is, no warranty. DRAFT – NOT REVIEWED. Alignment of source passages to Lean declarations, chosen by the AI (Claude Opus 5.5) from the names, docstrings and citations in the code; in need of human review. Specified by:  Institute for Computational Theology. Copyright © 2026 Institute for Computational Theology. SPDX-License-Identifier: Apache-2.0. Distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND.",
+ "id": "RomanCatechism_PartI_Art10",
+ "title": "Catechism of the Council of Trent, Part I, Article X: \"The forgiveness of sins\"",
+ "codeLabel": "the Catechism modules, Magisteriumlib 0.75.0, with the Summa modules (Prima Pars, Tertia Pars and Supplement) where they formalize the same teaching",
+ "sourceLabel": "The Catechism of the Council of Trent, translated by J. Donovan (New York, Catholic Publication Society), public domain",
+ "sourceNote": "",
+ "onlineText": "https://archive.org/details/cu31924029395799",
+ "modules": [],
+ "segments": [
+  {
+   "id": "power",
+   "locus": "Roman Catechism, Part I, Art. X",
+   "heading": "The Church has the power of forgiving sins",
+   "src": [
+    {
+     "cat": [
+      "I.10.p01"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Catechism.SinnerSeekingForgiveness.theChurchCanForgiveEverySinInThisLife"
+   ],
+   "note": "",
+   "gap": ""
+  },
+  {
+   "id": "baptism-penance",
+   "locus": "Roman Catechism, Part I, Art. X",
+   "heading": "Baptism forgives all; the keys for sins after Baptism; any sin, any time",
+   "src": [
+    {
+     "cat": [
+      "I.10.p02",
+      "I.10.p03"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Catechism.SinnerSeekingForgiveness.isForgiven",
+    "Magisteriumlib.Catechism.recoveryIsByPenanceNotBySecondBaptism",
+    "Magisteriumlib.Catechism.penanceIsTheSecondPlank",
+    "Magisteriumlib.Catechism.SinnerSeekingForgiveness.theSinAgainstTheHolyGhostIsForgivenWhenRepented"
+   ],
+   "note": "",
+   "gap": ""
+  },
+  {
+   "id": "ministers",
+   "locus": "Roman Catechism, Part I, Art. X",
+   "heading": "Only bishops and priests; only through the sacraments",
+   "src": [
+    {
+     "cat": [
+      "I.10.p04"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Catechism.PenanceAsCelebrated.onlyAPriestAbsolves",
+    "Magisteriumlib.Catechism.SinnerSeekingForgiveness.noForgivenessWithoutSorrow"
+   ],
+   "note": "",
+   "gap": ""
+  },
+  {
+   "id": "dignity",
+   "locus": "Roman Catechism, Part I, Art. X",
+   "heading": "The greatness of this power: God alone forgives; given to Christ as man, then to His ministers",
+   "src": [
+    {
+     "cat": [
+      "I.10.p05",
+      "I.10.p06",
+      "I.10.p07"
+     ]
+    }
+   ],
+   "decls": [],
+   "note": "",
+   "gap": "The argument from the power of God is not formalized."
+  },
+  {
+   "id": "use",
+   "locus": "Roman Catechism, Part I, Art. X",
+   "heading": "Use it, and do not presume on it",
+   "src": [
+    {
+     "cat": [
+      "I.10.p08",
+      "I.10.p09",
+      "I.10.p10"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Catechism.everyMortalSinLosesCharity",
+    "Magisteriumlib.Catechism.theFallenRiseAgainByPenanceNotByFaithAlone",
+    "Magisteriumlib.Catechism.SinnerSeekingForgiveness.noForgivenessAfterThisLife"
+   ],
+   "note": "",
+   "gap": ""
+  }
+ ]
+}

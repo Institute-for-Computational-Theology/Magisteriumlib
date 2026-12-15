@@ -1,0 +1,113 @@
+{
+ "_notice": "EXPERIMENTAL – AI generated, provided as-is, no warranty. DRAFT – NOT REVIEWED. Alignment of source passages to Lean declarations, chosen by the AI (Claude Opus 5.5) from the names, docstrings and citations in the code; in need of human review. Specified by:  Institute for Computational Theology. Copyright © 2026 Institute for Computational Theology. SPDX-License-Identifier: Apache-2.0. Distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND.",
+ "id": "RomanCatechism_PartIV_Ch04",
+ "group": "Catechism of the Council of Trent, Part IV: Prayer and the Lord's Prayer",
+ "short": "IV: 3: will",
+ "title": "Catechism of the Council of Trent, Part IV: The Third Petition: \"Thy will be done\"",
+ "codeLabel": "the Catechism's modules on prayer and the Lord's Prayer, and their bridge, Magisteriumlib 0.75.0, with the Summa modules they cite (Prima Pars, Prima Secundae, Secunda Secundae, Tertia Pars)",
+ "sourceLabel": "The Catechism of the Council of Trent, translated by J. Donovan (New York, Catholic Publication Society), public domain",
+ "sourceNote": "",
+ "onlineText": "https://archive.org/details/cu31924029395799",
+ "modules": [],
+ "segments": [
+  {
+   "id": "why",
+   "locus": "Roman Catechism, Part IV, The Third Petition: \"Thy will be done\"",
+   "heading": "Why we pray that his will be done: fallen nature",
+   "src": [
+    {
+     "cat": [
+      "IV.04.p01",
+      "IV.04.p02",
+      "IV.04.p03",
+      "IV.04.p04",
+      "IV.04.p05"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Catechism.Petition.petitionText",
+    "Magisteriumlib.Catechism.Petition.thyWillBeDone",
+    "Magisteriumlib.Catechism.EffectsOfBaptism.concupiscenceRemains",
+    "Magisteriumlib.Summa.PrimaSecundae.ConditionsOfAgency.concupiscenceDoesNotCauseInvoluntariness"
+   ],
+   "note": "\"Sin, that is the incentive to sin, dwells in the flesh\": concupiscence remains in the justified, as in the Baptism module.",
+   "gap": ""
+  },
+  {
+   "id": "will-of-sign",
+   "locus": "Roman Catechism, Part IV, The Third Petition: \"Thy will be done\"",
+   "heading": "\"Will\" means the will of sign: what God commands",
+   "src": [
+    {
+     "cat": [
+      "IV.04.p06"
+     ]
+    }
+   ],
+   "decls": [],
+   "note": "",
+   "gap": "The distinction of God's will of good pleasure and will of sign (ST I q. 19 a. 12) is not encoded."
+  },
+  {
+   "id": "asks",
+   "locus": "Roman Catechism, Part IV, The Third Petition: \"Thy will be done\"",
+   "heading": "What we ask: grace to obey, and detestation of the works of the flesh",
+   "src": [
+    {
+     "cat": [
+      "IV.04.p07",
+      "IV.04.p08",
+      "IV.04.p09",
+      "IV.04.p10",
+      "IV.04.p11",
+      "IV.04.p12"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Catechism.Petition.roleInTheOrder",
+    "Magisteriumlib.Catechism.RoleInTheOrder.meansDirectly",
+    "Magisteriumlib.Catechism.ThingAskedFor.increaseOfGrace",
+    "Magisteriumlib.Summa.PrimaSecundae.noMeritoriousWorkWithoutGraceInAnyState"
+   ],
+   "note": "",
+   "gap": ""
+  },
+  {
+   "id": "as-in-heaven",
+   "locus": "Roman Catechism, Part IV, The Third Petition: \"Thy will be done\"",
+   "heading": "\"On earth as it is in heaven\"",
+   "src": [
+    {
+     "cat": [
+      "IV.04.p13",
+      "IV.04.p14"
+     ]
+    }
+   ],
+   "decls": [],
+   "note": "",
+   "gap": "Not formalized."
+  },
+  {
+   "id": "thanks",
+   "locus": "Roman Catechism, Part IV, The Third Petition: \"Thy will be done\"",
+   "heading": "Thanksgiving, humility and resignation to God's will",
+   "src": [
+    {
+     "cat": [
+      "IV.04.p15",
+      "IV.04.p16",
+      "IV.04.p17",
+      "IV.04.p18",
+      "IV.04.p19"
+     ]
+    }
+   ],
+   "decls": [],
+   "note": "",
+   "gap": "Not formalized: exhortation and pastoral application."
+  }
+ ]
+}

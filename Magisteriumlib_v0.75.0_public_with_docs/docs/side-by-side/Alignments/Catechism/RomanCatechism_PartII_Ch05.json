@@ -1,0 +1,190 @@
+{
+ "_notice": "EXPERIMENTAL – AI generated, provided as-is, no warranty. DRAFT – NOT REVIEWED. Alignment of source passages to Lean declarations, chosen by the AI (Claude Opus 5.5) from the names, docstrings and citations in the code; in need of human review. Specified by:  Institute for Computational Theology. Copyright © 2026 Institute for Computational Theology. SPDX-License-Identifier: Apache-2.0. Distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND.",
+ "id": "RomanCatechism_PartII_Ch05",
+ "group": "Catechism of the Council of Trent, Part II: the Sacraments",
+ "short": "II: Extreme Unction",
+ "title": "Catechism of the Council of Trent, Part II: Extreme Unction",
+ "codeLabel": "the Catechism modules, Magisteriumlib 0.75.0, with the Tertia Pars and Supplement where they formalize or check the same teaching",
+ "sourceLabel": "The Catechism of the Council of Trent, translated by J. Donovan (New York, Catholic Publication Society), public domain",
+ "sourceNote": "",
+ "onlineText": "https://archive.org/details/cu31924029395799",
+ "modules": [],
+ "segments": [
+  {
+   "id": "intro",
+   "locus": "Roman Catechism, Part II, Extreme Unction",
+   "heading": "Why Extreme Unction should be explained often",
+   "src": [
+    {
+     "cat": [
+      "II.05.p01"
+     ]
+    }
+   ],
+   "decls": [],
+   "note": "",
+   "gap": "Not formalized: exhortation and pastoral application."
+  },
+  {
+   "id": "name",
+   "locus": "Roman Catechism, Part II, Extreme Unction",
+   "heading": "The name of Extreme Unction",
+   "src": [
+    {
+     "cat": [
+      "II.05.p02"
+     ]
+    }
+   ],
+   "decls": [],
+   "note": "",
+   "gap": "Not formalized."
+  },
+  {
+   "id": "sacrament",
+   "locus": "Roman Catechism, Part II, Extreme Unction",
+   "heading": "Extreme Unction is a true Sacrament",
+   "src": [
+    {
+     "cat": [
+      "II.05.p03"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Catechism.Sacrament.thereAreSevenSacraments",
+    "Magisteriumlib.Catechism.ExtremeUnctionAsCelebrated.IsValid",
+    "Magisteriumlib.Summa.Supplementum.theSupplementOnExtremeUnctionAgreesWithRev21"
+   ],
+   "note": "",
+   "gap": ""
+  },
+  {
+   "id": "matter-form",
+   "locus": "Roman Catechism, Part II, Extreme Unction",
+   "heading": "Matter and form",
+   "src": [
+    {
+     "cat": [
+      "II.05.p04",
+      "II.05.p05"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Catechism.isCertainlyTheMatterOfExtremeUnction",
+    "Magisteriumlib.Catechism.OilUsedForAnointing",
+    "Magisteriumlib.Catechism.WordsOfAnointing.keepTheForm"
+   ],
+   "note": "Why the form is a prayer (the bodily effect is not always given) matches extremeUnctionHealsTheSoulAndSometimesTheBody.",
+   "gap": ""
+  },
+  {
+   "id": "rites",
+   "locus": "Roman Catechism, Part II, Extreme Unction",
+   "heading": "The rites",
+   "src": [
+    {
+     "cat": [
+      "II.05.p06"
+     ]
+    }
+   ],
+   "decls": [],
+   "note": "",
+   "gap": "Not formalized: the ceremonies are described, not modelled (the code lists kinds of rite components only)."
+  },
+  {
+   "id": "institution",
+   "locus": "Roman Catechism, Part II, Extreme Unction",
+   "heading": "Instituted by Christ, promulgated by St. James",
+   "src": [
+    {
+     "cat": [
+      "II.05.p07"
+     ]
+    }
+   ],
+   "decls": [],
+   "note": "",
+   "gap": "Cited, not formalized."
+  },
+  {
+   "id": "recipient",
+   "locus": "Roman Catechism, Part II, Extreme Unction",
+   "heading": "Who may receive it; the parts anointed; when it may be repeated",
+   "src": [
+    {
+     "cat": [
+      "II.05.p08",
+      "II.05.p09",
+      "II.05.p10"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Catechism.ExtremeUnctionAsCelebrated.notForADangerFromAnOutwardCauseAlone",
+    "Magisteriumlib.Catechism.ExtremeUnctionAsCelebrated.notForOneWhoHasNeverHadTheUseOfReason",
+    "Magisteriumlib.Catechism.CauseOfDangerOfDeath",
+    "Magisteriumlib.Catechism.WayOfAnointing",
+    "Magisteriumlib.Catechism.theSingleAnointingSufficesInNecessity",
+    "Magisteriumlib.Catechism.ExtremeUnctionAsCelebrated.notRepeatedInTheSameDanger",
+    "Magisteriumlib.Catechism.ExtremeUnctionAsCelebrated.mayBeRepeatedInANewDanger"
+   ],
+   "note": "",
+   "gap": ""
+  },
+  {
+   "id": "dispositions",
+   "locus": "Roman Catechism, Part II, Extreme Unction",
+   "heading": "Dispositions of the sick person",
+   "src": [
+    {
+     "cat": [
+      "II.05.p11"
+     ]
+    }
+   ],
+   "decls": [],
+   "note": "",
+   "gap": "Not formalized (confession and communion first is discipline)."
+  },
+  {
+   "id": "minister",
+   "locus": "Roman Catechism, Part II, Extreme Unction",
+   "heading": "The minister: a priest",
+   "src": [
+    {
+     "cat": [
+      "II.05.p12"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Catechism.ExtremeUnctionAsCelebrated.onlyAPriestAnoints"
+   ],
+   "note": "",
+   "gap": ""
+  },
+  {
+   "id": "effects",
+   "locus": "Roman Catechism, Part II, Extreme Unction",
+   "heading": "The effects of Extreme Unction",
+   "src": [
+    {
+     "cat": [
+      "II.05.p13",
+      "II.05.p14"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Catechism.extremeUnctionHealsTheSoulAndSometimesTheBody",
+    "Magisteriumlib.Catechism.effectsOfExtremeUnction",
+    "Magisteriumlib.Summa.Supplementum.EffectOfExtremeUnctionInTheSupplement"
+   ],
+   "note": "",
+   "gap": ""
+  }
+ ]
+}

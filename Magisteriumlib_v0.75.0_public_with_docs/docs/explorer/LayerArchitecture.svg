@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="800" viewBox="0 0 1100 800">
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#3a4256"/></marker><marker id="arrowRed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8c1c2b"/></marker></defs>
+<rect x="0" y="0" width="1100" height="800" fill="#ffffff"/>
+<text x="40" y="24" font-size="13" font-weight="500" fill="#5d6577" text-anchor="start" font-family="'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif">Layer architecture of Magisteriumlib 0.75.0 (arrows: “imports”; numbers: import lines between modules)</text>
+<rect x="60" y="40" width="300" height="96" rx="6" fill="#f6f7f9" stroke="#8a93a6" stroke-width="1.2"/>
+<text x="74" y="64" font-size="15" font-weight="600" fill="#1b1f2a" text-anchor="start" font-family="'IBM Plex Serif', Georgia, serif">Comparative library</text>
+<text x="74" y="84" font-size="11.5" font-weight="400" fill="#5d6577" text-anchor="start" font-family="'IBM Plex Mono', Menlo, monospace">lean_lib MagisteriumlibComparative</text>
+<text x="74" y="103" font-size="11.5" font-weight="400" fill="#3a4256" text-anchor="start" font-family="'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif">condemned moral systems, side by side (D-03)</text>
+<text x="74" y="122" font-size="11.5" font-weight="400" fill="#5d6577" text-anchor="start" font-family="'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif">4 modules · 39 declarations · 0 records</text>
+<rect x="640" y="40" width="400" height="96" rx="6" fill="#f6f7f9" stroke="#8a93a6" stroke-width="1.2"/>
+<text x="654" y="64" font-size="15" font-weight="600" fill="#1b1f2a" text-anchor="start" font-family="'IBM Plex Serif', Georgia, serif">Post-conciliar comparison</text>
+<text x="654" y="84" font-size="11.5" font-weight="400" fill="#5d6577" text-anchor="start" font-family="'IBM Plex Mono', Menlo, monospace">lean_lib MagisteriumlibPostConciliar</text>
+<text x="654" y="103" font-size="11.5" font-weight="400" fill="#3a4256" text-anchor="start" font-family="'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif">Vatican II and later, compared with the core (D-12)</text>
+<text x="654" y="122" font-size="11.5" font-weight="400" fill="#5d6577" text-anchor="start" font-family="'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif">6 modules · 176 declarations · 0 records</text>
+<rect x="60" y="236" width="320" height="96" rx="6" fill="#f6f7f9" stroke="#8a93a6" stroke-width="1.2"/>
+<text x="74" y="260" font-size="15" font-weight="600" fill="#1b1f2a" text-anchor="start" font-family="'IBM Plex Serif', Georgia, serif">Prudential layer</text>
+<text x="74" y="280" font-size="11.5" font-weight="400" fill="#5d6577" text-anchor="start" font-family="'IBM Plex Mono', Menlo, monospace">lean_lib MagisteriumlibPrudential</text>
+<text x="74" y="299" font-size="11.5" font-weight="400" fill="#3a4256" text-anchor="start" font-family="'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif">conscience, moral systems, cases, discipline</text>
+<text x="74" y="318" font-size="11.5" font-weight="400" fill="#5d6577" text-anchor="start" font-family="'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif">11 modules · 330 declarations · 0 records</text>
+<rect x="420" y="236" width="320" height="96" rx="6" fill="#f6f7f9" stroke="#8a93a6" stroke-width="1.2"/>
+<text x="434" y="260" font-size="15" font-weight="600" fill="#1b1f2a" text-anchor="start" font-family="'IBM Plex Serif', Georgia, serif">Evidence layer</text>
+<text x="434" y="280" font-size="11.5" font-weight="400" fill="#5d6577" text-anchor="start" font-family="'IBM Plex Mono', Menlo, monospace">lean_lib MagisteriumlibEvidence</text>
+<text x="434" y="299" font-size="11.5" font-weight="400" fill="#3a4256" text-anchor="start" font-family="'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif">evidence records and flagged conflicts (D-04)</text>
+<text x="434" y="318" font-size="11.5" font-weight="400" fill="#5d6577" text-anchor="start" font-family="'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif">4 modules · 54 declarations · 0 records</text>
+<rect x="780" y="236" width="280" height="96" rx="6" fill="#f6f7f9" stroke="#8a93a6" stroke-width="1.2"/>
+<text x="794" y="260" font-size="15" font-weight="600" fill="#1b1f2a" text-anchor="start" font-family="'IBM Plex Serif', Georgia, serif">Tension log</text>
+<text x="794" y="280" font-size="11.5" font-weight="400" fill="#5d6577" text-anchor="start" font-family="'IBM Plex Mono', Menlo, monospace">lean_lib MagisteriumlibTensionLog</text>
+<text x="794" y="299" font-size="11.5" font-weight="400" fill="#3a4256" text-anchor="start" font-family="'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif">entries naming the prudential layer</text>
+<text x="794" y="318" font-size="11.5" font-weight="400" fill="#5d6577" text-anchor="start" font-family="'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif">2 modules · 8 declarations · 0 records</text>
+<rect x="40" y="432" width="1020" height="300" rx="8" fill="#eef1f8" stroke="#1e2a66" stroke-width="2"/>
+<text x="56" y="460" font-size="17" font-weight="600" fill="#1e2a66" text-anchor="start" font-family="'IBM Plex Serif', Georgia, serif">Core library (classical, monotonic)</text>
+<text x="56" y="480" font-size="11.5" font-weight="400" fill="#3a4256" text-anchor="start" font-family="'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif">lean_lib Magisteriumlib · pre-conciliar sources only, Roman Catechism the only catechism (D-08, D-12)</text>
+<rect x="56" y="496" width="188" height="74" rx="5" fill="#ffffff" stroke="#9aa6c8"/>
+<text x="68" y="520" font-size="13.5" font-weight="600" fill="#1b1f2a" text-anchor="start" font-family="'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif">Metaphysics and logic</text>
+<text x="68" y="540" font-size="11" font-weight="400" fill="#5d6577" text-anchor="start" font-family="'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif">24 modules · 538 declarations</text>
+<text x="68" y="558" font-size="11.5" font-weight="400" fill="#5d6577" text-anchor="start" font-family="'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif">272 teaching records</text>
+<rect x="256" y="496" width="188" height="74" rx="5" fill="#ffffff" stroke="#9aa6c8"/>
+<text x="268" y="520" font-size="13.5" font-weight="600" fill="#1b1f2a" text-anchor="start" font-family="'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif">Summa Theologiae</text>
+<text x="268" y="540" font-size="11" font-weight="400" fill="#5d6577" text-anchor="start" font-family="'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif">52 modules · 3,753 declarations</text>
+<text x="268" y="558" font-size="11.5" font-weight="400" fill="#5d6577" text-anchor="start" font-family="'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif">1,555 teaching records</text>
+<rect x="456" y="496" width="188" height="74" rx="5" fill="#ffffff" stroke="#9aa6c8"/>
+<text x="468" y="520" font-size="13.5" font-weight="600" fill="#1b1f2a" text-anchor="start" font-family="'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif">Roman Catechism</text>
+<text x="468" y="540" font-size="11" font-weight="400" fill="#5d6577" text-anchor="start" font-family="'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif">29 modules · 1,301 declarations</text>
+<text x="468" y="558" font-size="11.5" font-weight="400" fill="#5d6577" text-anchor="start" font-family="'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif">508 teaching records</text>
+<rect x="656" y="496" width="188" height="74" rx="5" fill="#ffffff" stroke="#9aa6c8"/>
+<text x="668" y="520" font-size="13.5" font-weight="600" fill="#1b1f2a" text-anchor="start" font-family="'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif">Registry: records, grades</text>
+<text x="668" y="540" font-size="11" font-weight="400" fill="#5d6577" text-anchor="start" font-family="'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif">149 modules · 470 declarations</text>
+<text x="668" y="558" font-size="11.5" font-weight="400" fill="#5d6577" text-anchor="start" font-family="'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif">0 teaching records</text>
+<rect x="856" y="496" width="188" height="74" rx="5" fill="#ffffff" stroke="#9aa6c8"/>
+<text x="868" y="520" font-size="13.5" font-weight="600" fill="#1b1f2a" text-anchor="start" font-family="'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif">Consistency models</text>
+<text x="868" y="540" font-size="11" font-weight="400" fill="#5d6577" text-anchor="start" font-family="'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif">26 modules · 478 declarations</text>
+<text x="868" y="558" font-size="11.5" font-weight="400" fill="#5d6577" text-anchor="start" font-family="'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif">254 teaching records</text>
+<rect x="56" y="584" width="188" height="74" rx="5" fill="#ffffff" stroke="#9aa6c8"/>
+<text x="68" y="608" font-size="13.5" font-weight="600" fill="#1b1f2a" text-anchor="start" font-family="'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif">Bridges (D-32)</text>
+<text x="68" y="628" font-size="11" font-weight="400" fill="#5d6577" text-anchor="start" font-family="'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif">15 modules · 242 declarations</text>
+<text x="68" y="646" font-size="11.5" font-weight="400" fill="#5d6577" text-anchor="start" font-family="'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif">89 teaching records</text>
+<rect x="256" y="584" width="188" height="74" rx="5" fill="#ffffff" stroke="#9aa6c8"/>
+<text x="268" y="608" font-size="13.5" font-weight="600" fill="#1b1f2a" text-anchor="start" font-family="'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif">Grounding (D-32)</text>
+<text x="268" y="628" font-size="11" font-weight="400" fill="#5d6577" text-anchor="start" font-family="'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif">12 modules · 221 declarations</text>
+<text x="268" y="646" font-size="11.5" font-weight="400" fill="#5d6577" text-anchor="start" font-family="'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif">107 teaching records</text>
+<rect x="456" y="584" width="188" height="74" rx="5" fill="#ffffff" stroke="#9aa6c8"/>
+<text x="468" y="608" font-size="13.5" font-weight="600" fill="#1b1f2a" text-anchor="start" font-family="'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif">De fide world (D-41)</text>
+<text x="468" y="628" font-size="11" font-weight="400" fill="#5d6577" text-anchor="start" font-family="'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif">1 module · 82 declarations</text>
+<text x="468" y="646" font-size="11.5" font-weight="400" fill="#5d6577" text-anchor="start" font-family="'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif">1 teaching record</text>
+<rect x="656" y="584" width="188" height="74" rx="5" fill="#ffffff" stroke="#9aa6c8"/>
+<text x="668" y="608" font-size="13.5" font-weight="600" fill="#1b1f2a" text-anchor="start" font-family="'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif">Condemned propositions</text>
+<text x="668" y="628" font-size="11" font-weight="400" fill="#5d6577" text-anchor="start" font-family="'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif">2 modules · 294 declarations</text>
+<text x="668" y="646" font-size="11.5" font-weight="400" fill="#5d6577" text-anchor="start" font-family="'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif">0 teaching records</text>
+<rect x="856" y="584" width="188" height="74" rx="5" fill="#ffffff" stroke="#9aa6c8"/>
+<text x="868" y="608" font-size="13.5" font-weight="600" fill="#1b1f2a" text-anchor="start" font-family="'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif">Library root</text>
+<text x="868" y="628" font-size="11" font-weight="400" fill="#5d6577" text-anchor="start" font-family="'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif">1 module · 0 declarations</text>
+<text x="868" y="646" font-size="11.5" font-weight="400" fill="#5d6577" text-anchor="start" font-family="'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif">0 teaching records</text>
+<rect x="56" y="686" width="988" height="34" rx="4" fill="#e7f4ec" stroke="#1f7a4a"/>
+<text x="70" y="708" font-size="12.5" font-weight="600" fill="#1f7a4a" text-anchor="start" font-family="'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif">✓ Checked: no core module imports an outer layer, directly or indirectly (311 core modules walked).</text>
+<path d="M210,136 L210,236" fill="none" stroke="#3a4256" stroke-width="1.6" marker-end="url(#arrow)"/>
+<rect x="195.0" y="176.0" width="30" height="18" rx="9" fill="#ffffff" stroke="#3a4256" stroke-width="0.8"/>
+<text x="210.0" y="189.5" font-size="11" font-weight="600" fill="#3a4256" text-anchor="middle" font-family="'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif">1</text>
+<path d="M580,332 L580,432" fill="none" stroke="#3a4256" stroke-width="1.6" marker-end="url(#arrow)"/>
+<rect x="565.0" y="372.0" width="30" height="18" rx="9" fill="#ffffff" stroke="#3a4256" stroke-width="0.8"/>
+<text x="580.0" y="385.5" font-size="11" font-weight="600" fill="#3a4256" text-anchor="middle" font-family="'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif">1</text>
+<path d="M1040,100 L1080,100 L1080,600 L1060,600" fill="none" stroke="#3a4256" stroke-width="1.6" marker-end="url(#arrow)"/>
+<rect x="1055.0" y="590.0" width="30" height="18" rx="9" fill="#ffffff" stroke="#3a4256" stroke-width="0.8"/>
+<text x="1070.0" y="603.5" font-size="11" font-weight="600" fill="#3a4256" text-anchor="middle" font-family="'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif">8</text>
+<path d="M760,136 L640,236" fill="none" stroke="#3a4256" stroke-width="1.6" marker-end="url(#arrow)"/>
+<rect x="685.0" y="176.0" width="30" height="18" rx="9" fill="#ffffff" stroke="#3a4256" stroke-width="0.8"/>
+<text x="700.0" y="189.5" font-size="11" font-weight="600" fill="#3a4256" text-anchor="middle" font-family="'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif">2</text>
+<path d="M680,136 L360,236" fill="none" stroke="#3a4256" stroke-width="1.6" marker-end="url(#arrow)"/>
+<rect x="505.0" y="176.0" width="30" height="18" rx="9" fill="#ffffff" stroke="#3a4256" stroke-width="0.8"/>
+<text x="520.0" y="189.5" font-size="11" font-weight="600" fill="#3a4256" text-anchor="middle" font-family="'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif">4</text>
+<path d="M210,332 L210,432" fill="none" stroke="#3a4256" stroke-width="1.6" marker-end="url(#arrow)"/>
+<rect x="195.0" y="372.0" width="30" height="18" rx="9" fill="#ffffff" stroke="#3a4256" stroke-width="0.8"/>
+<text x="210.0" y="385.5" font-size="11" font-weight="600" fill="#3a4256" text-anchor="middle" font-family="'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif">10</text>
+<path d="M920,332 L920,432" fill="none" stroke="#3a4256" stroke-width="1.6" marker-end="url(#arrow)"/>
+<rect x="905.0" y="372.0" width="30" height="18" rx="9" fill="#ffffff" stroke="#3a4256" stroke-width="0.8"/>
+<text x="920.0" y="385.5" font-size="11" font-weight="600" fill="#3a4256" text-anchor="middle" font-family="'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif">1</text>
+<path d="M860,236 L860,196 L300,196 L300,236" fill="none" stroke="#3a4256" stroke-width="1.6" marker-end="url(#arrow)"/>
+<rect x="285.0" y="206.0" width="30" height="18" rx="9" fill="#ffffff" stroke="#3a4256" stroke-width="0.8"/>
+<text x="300.0" y="219.5" font-size="11" font-weight="600" fill="#3a4256" text-anchor="middle" font-family="'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif">3</text>
+<text x="40" y="774" font-size="11" font-weight="400" fill="#5d6577" text-anchor="start" font-family="'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif">Generated from the compiled Lean code by explorer/Tools/build_explorer_data.py. EXPERIMENTAL – AI generated, provided as-is, no warranty. Draft in need of human review.</text>
+<text x="40" y="790" font-size="11" font-weight="400" fill="#5d6577" text-anchor="start" font-family="'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif">Specified by:  Institute for Computational Theology. Generated by Claude Opus 5.5. © 2026 Institute for Computational Theology. Apache-2.0.</text>
+</svg>

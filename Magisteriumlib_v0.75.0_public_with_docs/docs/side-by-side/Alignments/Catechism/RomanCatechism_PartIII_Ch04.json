@@ -1,0 +1,122 @@
+{
+ "_notice": "EXPERIMENTAL – AI generated, provided as-is, no warranty. DRAFT – NOT REVIEWED. Alignment of source passages to Lean declarations, chosen by the AI (Claude Opus 5.5) from the names, docstrings and citations in the code; in need of human review. Specified by:  Institute for Computational Theology. Copyright © 2026 Institute for Computational Theology. SPDX-License-Identifier: Apache-2.0. Distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND.",
+ "id": "RomanCatechism_PartIII_Ch04",
+ "group": "Catechism of the Council of Trent, Part III: the Decalogue",
+ "short": "III: IV: parents",
+ "title": "Catechism of the Council of Trent, Part III: The Fourth Commandment",
+ "codeLabel": "the Catechism's Decalogue module, Magisteriumlib 0.75.0, with the Prima Secundae and Secunda Secundae, which formalize the moral content of the commandments",
+ "sourceLabel": "The Catechism of the Council of Trent, translated by J. Donovan (New York, Catholic Publication Society), public domain",
+ "sourceNote": "",
+ "onlineText": "https://archive.org/details/cu31924029395799",
+ "modules": [],
+ "segments": [
+  {
+   "id": "text",
+   "locus": "Roman Catechism, Part III, The Fourth Commandment",
+   "heading": "The text; the second table and its relation to the first",
+   "src": [
+    {
+     "cat": [
+      "III.04.p01",
+      "III.04.p02",
+      "III.04.p03",
+      "III.04.p04"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Catechism.Commandment.commandmentText",
+    "Magisteriumlib.Catechism.Commandment.honouringFatherAndMother",
+    "Magisteriumlib.Catechism.Commandment.table",
+    "Magisteriumlib.Summa.SecundaSecundae.theOrderOfCharity"
+   ],
+   "note": "",
+   "gap": ""
+  },
+  {
+   "id": "who",
+   "locus": "Roman Catechism, Part III, The Fourth Commandment",
+   "heading": "\"Honour\": who are meant by father and mother",
+   "src": [
+    {
+     "cat": [
+      "III.04.p05",
+      "III.04.p06"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Summa.SecundaSecundae.pietyAnswersJustice",
+    "Magisteriumlib.Summa.SecundaSecundae.pietyAgreesWithTheCatalogue"
+   ],
+   "note": "",
+   "gap": ""
+  },
+  {
+   "id": "how",
+   "locus": "Roman Catechism, Part III, The Fourth Commandment",
+   "heading": "How parents are to be honoured, in life and after death",
+   "src": [
+    {
+     "cat": [
+      "III.04.p07",
+      "III.04.p08"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Summa.SecundaSecundae.pietyAnswersJustice"
+   ],
+   "note": "",
+   "gap": ""
+  },
+  {
+   "id": "rulers",
+   "locus": "Roman Catechism, Part III, The Fourth Commandment",
+   "heading": "Honour due to pastors, princes and magistrates; an unjust command is not to be obeyed",
+   "src": [
+    {
+     "cat": [
+      "III.04.p09",
+      "III.04.p10"
+     ]
+    }
+   ],
+   "decls": [],
+   "note": "",
+   "gap": "Not formalized."
+  },
+  {
+   "id": "reward",
+   "locus": "Roman Catechism, Part III, The Fourth Commandment",
+   "heading": "The reward promised: length of days",
+   "src": [
+    {
+     "cat": [
+      "III.04.p11",
+      "III.04.p12"
+     ]
+    }
+   ],
+   "decls": [],
+   "note": "",
+   "gap": "Not formalized."
+  },
+  {
+   "id": "parents",
+   "locus": "Roman Catechism, Part III, The Fourth Commandment",
+   "heading": "The punishment of undutiful children; the duties of parents",
+   "src": [
+    {
+     "cat": [
+      "III.04.p13",
+      "III.04.p14"
+     ]
+    }
+   ],
+   "decls": [],
+   "note": "",
+   "gap": "Not formalized: exhortation and pastoral application."
+  }
+ ]
+}

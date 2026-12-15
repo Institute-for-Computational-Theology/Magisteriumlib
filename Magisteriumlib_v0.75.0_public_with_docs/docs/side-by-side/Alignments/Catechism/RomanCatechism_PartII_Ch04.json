@@ -1,0 +1,425 @@
+{
+ "_notice": "EXPERIMENTAL – AI generated, provided as-is, no warranty. DRAFT – NOT REVIEWED. Alignment of source passages to Lean declarations, chosen by the AI (Claude Opus 5.5) from the names, docstrings and citations in the code; in need of human review. Specified by:  Institute for Computational Theology. Copyright © 2026 Institute for Computational Theology. SPDX-License-Identifier: Apache-2.0. Distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND.",
+ "id": "RomanCatechism_PartII_Ch04",
+ "group": "Catechism of the Council of Trent, Part II: the Sacraments",
+ "short": "II: Penance",
+ "title": "Catechism of the Council of Trent, Part II: Penance",
+ "codeLabel": "the Catechism modules, Magisteriumlib 0.75.0, with the Tertia Pars and Supplement where they formalize or check the same teaching",
+ "sourceLabel": "The Catechism of the Council of Trent, translated by J. Donovan (New York, Catholic Publication Society), public domain",
+ "sourceNote": "",
+ "onlineText": "https://archive.org/details/cu31924029395799",
+ "modules": [],
+ "segments": [
+  {
+   "id": "intro",
+   "locus": "Roman Catechism, Part II, Penance",
+   "heading": "The necessity of Penance: the second plank",
+   "src": [
+    {
+     "cat": [
+      "II.04.p01"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Catechism.penanceIsTheSecondPlank"
+   ],
+   "note": "",
+   "gap": ""
+  },
+  {
+   "id": "meanings",
+   "locus": "Roman Catechism, Part II, Penance",
+   "heading": "The meanings of the word penance",
+   "src": [
+    {
+     "cat": [
+      "II.04.p02",
+      "II.04.p03"
+     ]
+    }
+   ],
+   "decls": [],
+   "note": "",
+   "gap": "Not formalized."
+  },
+  {
+   "id": "virtue",
+   "locus": "Roman Catechism, Part II, Penance",
+   "heading": "Penance as a virtue",
+   "src": [
+    {
+     "cat": [
+      "II.04.p04",
+      "II.04.p05",
+      "II.04.p06"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Summa.TertiaPars.penanceAsAVirtueAgreesWithRev21",
+    "Magisteriumlib.Summa.TertiaPars.KindOfPenance"
+   ],
+   "note": "",
+   "gap": "The steps to the virtue (paragraph 6) are not formalized."
+  },
+  {
+   "id": "sacrament",
+   "locus": "Roman Catechism, Part II, Penance",
+   "heading": "Penance as a sacrament, and one that may be repeated",
+   "src": [
+    {
+     "cat": [
+      "II.04.p07",
+      "II.04.p08",
+      "II.04.p09",
+      "II.04.p10"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Catechism.Sacrament.thereAreSevenSacraments",
+    "Magisteriumlib.Catechism.Sacrament.mayBeReceivedAgain"
+   ],
+   "note": "",
+   "gap": ""
+  },
+  {
+   "id": "matter",
+   "locus": "Roman Catechism, Part II, Penance",
+   "heading": "The matter: the acts of the penitent",
+   "src": [
+    {
+     "cat": [
+      "II.04.p11"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Catechism.PenanceAsCelebrated.actsOfThePenitentAreSufficient",
+    "Magisteriumlib.Summa.TertiaPars.PartOfPenance",
+    "Magisteriumlib.Summa.TertiaPars.theSummaOnThePartsOfPenanceAgreesWithRev21"
+   ],
+   "note": "",
+   "gap": ""
+  },
+  {
+   "id": "form",
+   "locus": "Roman Catechism, Part II, Penance",
+   "heading": "The form: I absolve thee",
+   "src": [
+    {
+     "cat": [
+      "II.04.p12"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Catechism.WordsOfAbsolution.keepTheForm",
+    "Magisteriumlib.Catechism.theAddedPrayersAreNotEssential",
+    "Magisteriumlib.Catechism.SorrowForSin.reconcilesBeforeTheSacrament"
+   ],
+   "note": "",
+   "gap": ""
+  },
+  {
+   "id": "rites",
+   "locus": "Roman Catechism, Part II, Penance",
+   "heading": "The rites of Penance",
+   "src": [
+    {
+     "cat": [
+      "II.04.p13"
+     ]
+    }
+   ],
+   "decls": [],
+   "note": "",
+   "gap": "Not formalized: the ceremonies are described, not modelled (the code lists kinds of rite components only)."
+  },
+  {
+   "id": "effects",
+   "locus": "Roman Catechism, Part II, Penance",
+   "heading": "The effects of Penance",
+   "src": [
+    {
+     "cat": [
+      "II.04.p14"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Catechism.effectsOfPenance",
+    "Magisteriumlib.Catechism.EffectsOfPenance",
+    "Magisteriumlib.Summa.TertiaPars.theSummaOnTheEffectsOfPenanceAgreesWithRev21"
+   ],
+   "note": "",
+   "gap": "That no sin is beyond the power of Penance is stated in the docstrings, not as a theorem."
+  },
+  {
+   "id": "parts",
+   "locus": "Roman Catechism, Part II, Penance",
+   "heading": "The parts of Penance: contrition, confession, satisfaction",
+   "src": [
+    {
+     "cat": [
+      "II.04.p15"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Summa.TertiaPars.PartOfPenance",
+    "Magisteriumlib.Summa.TertiaPars.theSummaOnThePartsOfPenanceAgreesWithRev21"
+   ],
+   "note": "",
+   "gap": ""
+  },
+  {
+   "id": "contrition",
+   "locus": "Roman Catechism, Part II, Penance",
+   "heading": "Contrition: definition, degree, qualities",
+   "src": [
+    {
+     "cat": [
+      "II.04.p16",
+      "II.04.p17",
+      "II.04.p18",
+      "II.04.p19",
+      "II.04.p20",
+      "II.04.p21",
+      "II.04.p22",
+      "II.04.p23"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Catechism.SorrowForSin",
+    "Magisteriumlib.Catechism.SorrowForSin.isPerfectContrition",
+    "Magisteriumlib.Catechism.SorrowForSin.perfectContritionSufficesForTheSacrament",
+    "Magisteriumlib.Catechism.SorrowForSin.aMerelyNaturalSorrowDoesNotSuffice",
+    "Magisteriumlib.Catechism.SorrowForSin.noSorrowSufficesWithoutThePurposeOfAmendment",
+    "Magisteriumlib.Catechism.MotiveOfSorrow",
+    "Magisteriumlib.Summa.Supplementum.contritionIsForOnesOwnActualSins",
+    "Magisteriumlib.Summa.Supplementum.theSupplementOnContritionAgreesWithRev21"
+   ],
+   "note": "Restitution and forgiving others (paragraph 20) are not formalized as conditions.",
+   "gap": ""
+  },
+  {
+   "id": "confession-why",
+   "locus": "Roman Catechism, Part II, Penance",
+   "heading": "Confession: why it is needed when contrition is rare",
+   "src": [
+    {
+     "cat": [
+      "II.04.p24",
+      "II.04.p25",
+      "II.04.p26",
+      "II.04.p27"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Catechism.SorrowForSin.attritionSufficesOnlyWithinTheSacrament",
+    "Magisteriumlib.Catechism.PenanceAsCelebrated.theAttritePenitentIsAbsolved",
+    "Magisteriumlib.Catechism.PenanceAsCelebrated.anAttritePenitentAbsolved"
+   ],
+   "note": "The Catechism's point that the attrite are forgiven through the keys is the theorem on attrition within the sacrament.",
+   "gap": ""
+  },
+  {
+   "id": "confession-nature",
+   "locus": "Roman Catechism, Part II, Penance",
+   "heading": "The nature and institution of confession",
+   "src": [
+    {
+     "cat": [
+      "II.04.p28",
+      "II.04.p29",
+      "II.04.p30",
+      "II.04.p31"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Catechism.ConfessionOfSins"
+   ],
+   "note": "",
+   "gap": "The institution by Christ is cited, not formalized."
+  },
+  {
+   "id": "who-when",
+   "locus": "Roman Catechism, Part II, Penance",
+   "heading": "Who must confess, and when",
+   "src": [
+    {
+     "cat": [
+      "II.04.p32"
+     ]
+    }
+   ],
+   "decls": [],
+   "note": "",
+   "gap": "The yearly precept and the age are discipline and are not formalized."
+  },
+  {
+   "id": "integrity",
+   "locus": "Roman Catechism, Part II, Penance",
+   "heading": "Integrity of confession, and its other qualities",
+   "src": [
+    {
+     "cat": [
+      "II.04.p33",
+      "II.04.p34",
+      "II.04.p35",
+      "II.04.p36",
+      "II.04.p37",
+      "II.04.p38"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Catechism.ConfessionOfSins.concealingAMortalSinDestroysIntegrity",
+    "Magisteriumlib.Catechism.ConfessionOfSins.forgottenSinsDoNotDestroyIntegrity",
+    "Magisteriumlib.Catechism.ConfessionOfSins.venialSinsNeedNotBeConfessed",
+    "Magisteriumlib.Catechism.ConfessionOfSins.isFormallyIntegral",
+    "Magisteriumlib.Catechism.PenanceAsCelebrated.aConcealedMortalSinMakesTheConfessionInvalid"
+   ],
+   "note": "Circumstances that change the species (paragraph 34) are not modelled.",
+   "gap": ""
+  },
+  {
+   "id": "minister",
+   "locus": "Roman Catechism, Part II, Penance",
+   "heading": "The minister of Penance",
+   "src": [
+    {
+     "cat": [
+      "II.04.p39"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Catechism.PenanceAsCelebrated.onlyAPriestAbsolves",
+    "Magisteriumlib.Catechism.PenanceAsCelebrated.noAbsolutionWithoutJurisdiction",
+    "Magisteriumlib.Catechism.PenanceAsCelebrated.anyPriestAbsolvesInDangerOfDeath",
+    "Magisteriumlib.Catechism.PenanceAsCelebrated.aConfessorInSinAbsolvesValidly"
+   ],
+   "note": "",
+   "gap": ""
+  },
+  {
+   "id": "seal",
+   "locus": "Roman Catechism, Part II, Penance",
+   "heading": "The seal of confession",
+   "src": [
+    {
+     "cat": [
+      "II.04.p40"
+     ]
+    }
+   ],
+   "decls": [],
+   "note": "",
+   "gap": "Not formalized."
+  },
+  {
+   "id": "confessor",
+   "locus": "Roman Catechism, Part II, Penance",
+   "heading": "Advice to the confessor",
+   "src": [
+    {
+     "cat": [
+      "II.04.p41",
+      "II.04.p42",
+      "II.04.p43",
+      "II.04.p44",
+      "II.04.p45"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Catechism.PenanceAsCelebrated.noAbsolutionWithoutThePurposeOfAmendment"
+   ],
+   "note": "",
+   "gap": "Not formalized: exhortation and pastoral application."
+  },
+  {
+   "id": "satisfaction",
+   "locus": "Roman Catechism, Part II, Penance",
+   "heading": "Satisfaction: its meanings; the satisfaction of Christ",
+   "src": [
+    {
+     "cat": [
+      "II.04.p46",
+      "II.04.p47",
+      "II.04.p48",
+      "II.04.p49"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Summa.Supplementum.theSupplementOnSatisfactionAgreesWithRev21",
+    "Magisteriumlib.Summa.Supplementum.WorkOfSatisfaction"
+   ],
+   "note": "",
+   "gap": ""
+  },
+  {
+   "id": "necessity",
+   "locus": "Roman Catechism, Part II, Penance",
+   "heading": "Why satisfaction is needed after the guilt is forgiven",
+   "src": [
+    {
+     "cat": [
+      "II.04.p50",
+      "II.04.p51",
+      "II.04.p52",
+      "II.04.p53",
+      "II.04.p54"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Catechism.penanceRemitsGuiltButSatisfactionRemains"
+   ],
+   "note": "",
+   "gap": ""
+  },
+  {
+   "id": "works",
+   "locus": "Roman Catechism, Part II, Penance",
+   "heading": "Prayer, fasting and alms; afflictions; satisfying for another",
+   "src": [
+    {
+     "cat": [
+      "II.04.p55",
+      "II.04.p56",
+      "II.04.p57"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Summa.Supplementum.WorkOfSatisfaction"
+   ],
+   "note": "",
+   "gap": "Satisfaction for another through the communion of saints is not formalized."
+  },
+  {
+   "id": "restitution",
+   "locus": "Roman Catechism, Part II, Penance",
+   "heading": "Restitution and the imposing of penance",
+   "src": [
+    {
+     "cat": [
+      "II.04.p58",
+      "II.04.p59"
+     ]
+    }
+   ],
+   "decls": [],
+   "note": "",
+   "gap": "Restitution is not formalized in the Catechism modules."
+  }
+ ]
+}

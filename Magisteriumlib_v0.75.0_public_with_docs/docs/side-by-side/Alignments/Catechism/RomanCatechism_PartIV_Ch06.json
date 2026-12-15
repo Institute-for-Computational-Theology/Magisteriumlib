@@ -1,0 +1,151 @@
+{
+ "_notice": "EXPERIMENTAL – AI generated, provided as-is, no warranty. DRAFT – NOT REVIEWED. Alignment of source passages to Lean declarations, chosen by the AI (Claude Opus 5.5) from the names, docstrings and citations in the code; in need of human review. Specified by:  Institute for Computational Theology. Copyright © 2026 Institute for Computational Theology. SPDX-License-Identifier: Apache-2.0. Distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND.",
+ "id": "RomanCatechism_PartIV_Ch06",
+ "group": "Catechism of the Council of Trent, Part IV: Prayer and the Lord's Prayer",
+ "short": "IV: 5: forgive",
+ "title": "Catechism of the Council of Trent, Part IV: The Fifth Petition: \"Forgive us our debts, as we also forgive our debtors\"",
+ "codeLabel": "the Catechism's modules on prayer and the Lord's Prayer, and their bridge, Magisteriumlib 0.75.0, with the Summa modules they cite (Prima Pars, Prima Secundae, Secunda Secundae, Tertia Pars)",
+ "sourceLabel": "The Catechism of the Council of Trent, translated by J. Donovan (New York, Catholic Publication Society), public domain",
+ "sourceNote": "",
+ "onlineText": "https://archive.org/details/cu31924029395799",
+ "modules": [],
+ "segments": [
+  {
+   "id": "summary",
+   "locus": "Roman Catechism, Part IV, The Fifth Petition: \"Forgive us our debts, as we also forgive our debtors\"",
+   "heading": "This petition sums up the fruit of the Passion",
+   "src": [
+    {
+     "cat": [
+      "IV.06.p01",
+      "IV.06.p02"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Catechism.Petition.petitionText",
+    "Magisteriumlib.Catechism.Petition.forgiveUsOurTrespasses",
+    "Magisteriumlib.Catechism.Petition.roleInTheOrder",
+    "Magisteriumlib.Catechism.RoleInTheOrder.removingSin",
+    "Magisteriumlib.Catechism.ThingAskedFor.forgivenessOfSins"
+   ],
+   "note": "",
+   "gap": ""
+  },
+  {
+   "id": "dispositions",
+   "locus": "Roman Catechism, Part IV, The Fifth Petition: \"Forgive us our debts, as we also forgive our debtors\"",
+   "heading": "Dispositions: acknowledgment of sin and sorrow",
+   "src": [
+    {
+     "cat": [
+      "IV.06.p03",
+      "IV.06.p04",
+      "IV.06.p05",
+      "IV.06.p06",
+      "IV.06.p07"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Catechism.theJustPrayTheFifthPetitionTruly",
+    "Magisteriumlib.Catechism.SinnerSeekingForgiveness.noForgivenessWithoutSorrow"
+   ],
+   "note": "The Council of Milevis (Carthage 418) canon quoted here, that the saints say \"forgive us our debts\" in truth and not only in humility, is the code's theJustPrayTheFifthPetitionTruly (cited there from Trent VI, ch. 11).",
+   "gap": ""
+  },
+  {
+   "id": "hope",
+   "locus": "Roman Catechism, Part IV, The Fifth Petition: \"Forgive us our debts, as we also forgive our debtors\"",
+   "heading": "Hope of pardon",
+   "src": [
+    {
+     "cat": [
+      "IV.06.p08"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Catechism.SinnerSeekingForgiveness.theChurchCanForgiveEverySinInThisLife",
+    "Magisteriumlib.Catechism.SinnerSeekingForgiveness.isForgiven"
+   ],
+   "note": "",
+   "gap": ""
+  },
+  {
+   "id": "debts",
+   "locus": "Roman Catechism, Part IV, The Fifth Petition: \"Forgive us our debts, as we also forgive our debtors\"",
+   "heading": "\"Debts\" are sins; mortal sins need the Sacrament of Penance",
+   "src": [
+    {
+     "cat": [
+      "IV.06.p09",
+      "IV.06.p10"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Summa.PrimaSecundae.aTemporalDebtMayRemainAfterForgiveness",
+    "Magisteriumlib.Catechism.SinnerSeekingForgiveness.sacramentOfForgiveness",
+    "Magisteriumlib.Catechism.EffectsOfTheEucharist.remitsVenialSins"
+   ],
+   "note": "",
+   "gap": ""
+  },
+  {
+   "id": "as-we-forgive",
+   "locus": "Roman Catechism, Part IV, The Fifth Petition: \"Forgive us our debts, as we also forgive our debtors\"",
+   "heading": "\"As we also forgive\": a comparison and a condition",
+   "src": [
+    {
+     "cat": [
+      "IV.06.p11",
+      "IV.06.p12"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Catechism.whoeverDoesNotForgiveIsNotForgiven",
+    "Magisteriumlib.Catechism.theFifthPetitionIsAnswered"
+   ],
+   "note": "",
+   "gap": ""
+  },
+  {
+   "id": "lingering",
+   "locus": "Roman Catechism, Part IV, The Fifth Petition: \"Forgive us our debts, as we also forgive our debtors\"",
+   "heading": "When the feeling of injury lingers; praying the petition while not yet forgiving",
+   "src": [
+    {
+     "cat": [
+      "IV.06.p13",
+      "IV.06.p14"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Catechism.whoeverDoesNotForgiveIsNotForgiven"
+   ],
+   "note": "The Catechism's answer that one prays in the name of the whole Church, and for the grace to forgive, is not encoded.",
+   "gap": ""
+  },
+  {
+   "id": "fruitfully",
+   "locus": "Roman Catechism, Part IV, The Fifth Petition: \"Forgive us our debts, as we also forgive our debtors\"",
+   "heading": "How to pray this petition fruitfully: penance, the Eucharist, alms",
+   "src": [
+    {
+     "cat": [
+      "IV.06.p15"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Catechism.EffectsOfTheEucharist.remitsVenialSins",
+    "Magisteriumlib.Summa.SecundaSecundae.whenAlmsgivingIsOfPrecept"
+   ],
+   "note": "",
+   "gap": "Not formalized: exhortation and pastoral application."
+  }
+ ]
+}

@@ -1,0 +1,120 @@
+{
+ "_notice": "EXPERIMENTAL – AI generated, provided as-is, no warranty. DRAFT – NOT REVIEWED. Alignment of source passages to Lean declarations, chosen by the AI (Claude Opus 5.5) from the names, docstrings and citations in the code; in need of human review. Specified by:  Institute for Computational Theology. Copyright © 2026 Institute for Computational Theology. SPDX-License-Identifier: Apache-2.0. Distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND.",
+ "id": "RomanCatechism_PartIII_Ch03",
+ "group": "Catechism of the Council of Trent, Part III: the Decalogue",
+ "short": "III: III: the Sabbath",
+ "title": "Catechism of the Council of Trent, Part III: The Third Commandment",
+ "codeLabel": "the Catechism's Decalogue module, Magisteriumlib 0.75.0, with the Prima Secundae and Secunda Secundae, which formalize the moral content of the commandments",
+ "sourceLabel": "The Catechism of the Council of Trent, translated by J. Donovan (New York, Catholic Publication Society), public domain",
+ "sourceNote": "",
+ "onlineText": "https://archive.org/details/cu31924029395799",
+ "modules": [],
+ "segments": [
+  {
+   "id": "text",
+   "locus": "Roman Catechism, Part III, The Third Commandment",
+   "heading": "The text and the importance of the commandment",
+   "src": [
+    {
+     "cat": [
+      "III.03.p01",
+      "III.03.p02",
+      "III.03.p03"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Catechism.Commandment.commandmentText",
+    "Magisteriumlib.Catechism.Commandment.keepingHolyTheSabbath"
+   ],
+   "note": "",
+   "gap": ""
+  },
+  {
+   "id": "lords-day",
+   "locus": "Roman Catechism, Part III, The Third Commandment",
+   "heading": "How it agrees with and differs from the others: the Sabbath is ceremonial, worship is natural law",
+   "src": [
+    {
+     "cat": [
+      "III.03.p04",
+      "III.03.p05"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Summa.PrimaSecundae.theDecalogueRemainsSaveTheDayOfTheSabbath",
+    "Magisteriumlib.Summa.PrimaSecundae.everyCommandmentHasANaturalLawPrecept"
+   ],
+   "note": "The Summa's theorem says the same: every precept of the Decalogue remains except the fixing of the Sabbath day.",
+   "gap": ""
+  },
+  {
+   "id": "sabbath",
+   "locus": "Roman Catechism, Part III, The Third Commandment",
+   "heading": "The meaning of \"Sabbath\"; the seventh day; the spiritual and the celestial Sabbath",
+   "src": [
+    {
+     "cat": [
+      "III.03.p06",
+      "III.03.p07",
+      "III.03.p08",
+      "III.03.p09"
+     ]
+    }
+   ],
+   "decls": [],
+   "note": "",
+   "gap": "Not formalized."
+  },
+  {
+   "id": "feasts",
+   "locus": "Roman Catechism, Part III, The Third Commandment",
+   "heading": "The Lord's day and the feasts of the Church",
+   "src": [
+    {
+     "cat": [
+      "III.03.p10",
+      "III.03.p11"
+     ]
+    }
+   ],
+   "decls": [],
+   "note": "",
+   "gap": "Discipline; not formalized."
+  },
+  {
+   "id": "no-work",
+   "locus": "Roman Catechism, Part III, The Third Commandment",
+   "heading": "\"Thou shalt do no work on it\"",
+   "src": [
+    {
+     "cat": [
+      "III.03.p12",
+      "III.03.p13"
+     ]
+    }
+   ],
+   "decls": [],
+   "note": "",
+   "gap": "Servile work and its exceptions are not formalized."
+  },
+  {
+   "id": "keeping",
+   "locus": "Roman Catechism, Part III, The Third Commandment",
+   "heading": "How Sundays and holydays are to be kept; why the commandment matters",
+   "src": [
+    {
+     "cat": [
+      "III.03.p14",
+      "III.03.p15",
+      "III.03.p16"
+     ]
+    }
+   ],
+   "decls": [],
+   "note": "",
+   "gap": "Not formalized: exhortation and pastoral application."
+  }
+ ]
+}

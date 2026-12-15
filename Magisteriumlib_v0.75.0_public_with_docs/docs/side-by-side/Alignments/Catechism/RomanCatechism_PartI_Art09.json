@@ -1,0 +1,165 @@
+{
+ "_notice": "EXPERIMENTAL – AI generated, provided as-is, no warranty. DRAFT – NOT REVIEWED. Alignment of source passages to Lean declarations, chosen by the AI (Claude Opus 5.5) from the names, docstrings and citations in the code; in need of human review. Specified by:  Institute for Computational Theology. Copyright © 2026 Institute for Computational Theology. SPDX-License-Identifier: Apache-2.0. Distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND.",
+ "id": "RomanCatechism_PartI_Art09",
+ "title": "Catechism of the Council of Trent, Part I, Article IX: \"I believe the Holy Catholic Church\"",
+ "codeLabel": "the Catechism modules, Magisteriumlib 0.75.0, with the Summa modules (Prima Pars, Tertia Pars and Supplement) where they formalize the same teaching",
+ "sourceLabel": "The Catechism of the Council of Trent, translated by J. Donovan (New York, Catholic Publication Society), public domain",
+ "sourceNote": "",
+ "onlineText": "https://archive.org/details/cu31924029395799",
+ "modules": [],
+ "segments": [
+  {
+   "id": "why",
+   "locus": "Roman Catechism, Part I, Art. IX",
+   "heading": "Why this article must be taught: heresy",
+   "src": [
+    {
+     "cat": [
+      "I.09.p01"
+     ]
+    }
+   ],
+   "decls": [],
+   "note": "",
+   "gap": "The definition of a heretic (pertinacity against the Church's authority) is not formalized here."
+  },
+  {
+   "id": "name",
+   "locus": "Roman Catechism, Part I, Art. IX",
+   "heading": "The word \"Church\" and its figures",
+   "src": [
+    {
+     "cat": [
+      "I.09.p02",
+      "I.09.p03",
+      "I.09.p04"
+     ]
+    }
+   ],
+   "decls": [],
+   "note": "",
+   "gap": "The meaning of the name and the figures (house, flock, spouse, body) are not formalized."
+  },
+  {
+   "id": "parts",
+   "locus": "Roman Catechism, Part I, Art. IX",
+   "heading": "Church triumphant and militant; the good and the bad; who are outside",
+   "src": [
+    {
+     "cat": [
+      "I.09.p05",
+      "I.09.p06",
+      "I.09.p07"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Catechism.StateOfTheChurch.stateAfterDeath",
+    "Magisteriumlib.Catechism.TheChurch.IsMember",
+    "Magisteriumlib.Catechism.TheChurch.aSinnerWhoKeepsTheFaithRemainsAMember"
+   ],
+   "note": "The Catechism names two parts (triumphant, militant); the code also has the Church suffering, as later in the same Catechism and at Florence.",
+   "gap": ""
+  },
+  {
+   "id": "one",
+   "locus": "Roman Catechism, Part I, Art. IX",
+   "heading": "The first mark: unity; the visible head",
+   "src": [
+    {
+     "cat": [
+      "I.09.p08",
+      "I.09.p09",
+      "I.09.p10"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Catechism.TheChurchDeFidePremises.theChurchHasEveryMark",
+    "Magisteriumlib.Catechism.MarkOfTheChurch.fourMarksEachAMotiveOfCredibility"
+   ],
+   "note": "",
+   "gap": "The primacy of Peter's successor is not a declaration of the Catechism modules."
+  },
+  {
+   "id": "holy-catholic",
+   "locus": "Roman Catechism, Part I, Art. IX",
+   "heading": "The marks of holiness and catholicity",
+   "src": [
+    {
+     "cat": [
+      "I.09.p11",
+      "I.09.p12"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Catechism.TheChurchDeFidePremises.theChurchHasEveryMark",
+    "Magisteriumlib.Catechism.TheChurch.everyoneSavedIsAMemberOrUnitedByDesire",
+    "Magisteriumlib.Catechism.TheChurchDeFidePremises.noSalvationOutsideTheChurch"
+   ],
+   "note": "",
+   "gap": ""
+  },
+  {
+   "id": "apostolic",
+   "locus": "Roman Catechism, Part I, Art. IX",
+   "heading": "The mark of apostolicity; she cannot err in faith or morals; figures",
+   "src": [
+    {
+     "cat": [
+      "I.09.p13",
+      "I.09.p14",
+      "I.09.p15"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Catechism.MarkOfTheChurch.isAMotiveOfCredibility",
+    "Magisteriumlib.Catechism.DefiningAct.isIrreformable"
+   ],
+   "note": "The code states infallibility for definitions (Vatican I), later than the Catechism.",
+   "gap": ""
+  },
+  {
+   "id": "article-of-faith",
+   "locus": "Roman Catechism, Part I, Art. IX",
+   "heading": "How the Church is an article of faith; \"believe the Church\", not \"in\"",
+   "src": [
+    {
+     "cat": [
+      "I.09.p16",
+      "I.09.p17"
+     ]
+    }
+   ],
+   "decls": [],
+   "note": "",
+   "gap": "Not formalized."
+  },
+  {
+   "id": "communion",
+   "locus": "Roman Catechism, Part I, Art. IX",
+   "heading": "\"The communion of saints\": the sacraments, prayer, members of one body",
+   "src": [
+    {
+     "cat": [
+      "I.09.p18",
+      "I.09.p19",
+      "I.09.p20",
+      "I.09.p21",
+      "I.09.p22"
+     ]
+    }
+   ],
+   "decls": [
+    "Magisteriumlib.Catechism.canPrayFor",
+    "Magisteriumlib.Catechism.suffragesAndIntercessionUnderEveryOpinion",
+    "Magisteriumlib.Catechism.noOnePraysForTheBlessed",
+    "Magisteriumlib.Catechism.theSettledCasesAgreeUnderBothOpinions"
+   ],
+   "note": "",
+   "gap": ""
+  }
+ ]
+}
